@@ -1,0 +1,162 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet"><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:8.9pt/1.4 'DM Sans',sans-serif;color:#1C1C1E;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;overflow:hidden;break-after:page;display:grid;grid-template-columns:68mm 1fr}
+aside{background:#1C1C1E;color:#F4F4F4;padding:12mm 7mm 8mm 9mm;position:relative;overflow:hidden}
+aside:before{content:"";position:absolute;width:90mm;height:90mm;left:-30mm;top:-30mm;border-radius:50%;background:radial-gradient(circle,#D58A94,rgba(213,138,148,0) 68%)}
+aside:after{content:"";position:absolute;width:70mm;height:70mm;right:-30mm;bottom:20mm;border-radius:50%;background:radial-gradient(circle,#2BB5A8,rgba(43,181,168,0) 68%);opacity:.7}
+aside>*{position:relative}
+.ph{width:32mm;height:35mm;border-radius:6mm;object-fit:cover;object-position:50% 15%;border:1.2mm solid rgba(255,255,255,.25);display:block;margin-bottom:5mm}
+h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:1}
+h1{font-size:26pt}
+.role{color:#D58A94;font-weight:700;margin:2mm 0 0;font-size:9.5pt}
+aside h2{font-size:11pt;margin:5mm 0 2mm;color:#fff}
+aside p,aside li{margin:0;font-size:8.3pt;color:#D9D9DE}
+aside ul{list-style:none;margin:0;padding:0;display:grid;gap:1.2mm}
+.lang{display:flex;justify-content:space-between}
+.lang b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:1.3mm}
+.chips span{border:0.3mm solid rgba(255,255,255,.3);border-radius:99px;padding:.4mm 2mm;font-size:7.6pt;color:#fff}
+main{padding:12mm 11mm 8mm 10mm;background:#F4F4F4}
+.top{font-size:10pt;line-height:1.45;margin:0 0 3mm;font-weight:500}
+.top b{color:#B0606C}
+main h2{font-size:13pt;margin:4mm 0 2mm;display:flex;gap:2mm;align-items:center}
+main h2:after{content:"";flex:1;height:.3mm;background:#D58A94;opacity:.6}
+.job{display:grid;grid-template-columns:20mm 1fr;gap:3mm;margin-bottom:1.4mm}
+.job time{font-weight:700;color:#B0606C;font-size:8.6pt}
+.job b{display:block;font-size:9.4pt}
+.job small{color:#6A6A70;font-weight:500}
+.job p{margin:.3mm 0 0;font-size:8.6pt}
+.wins{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5mm}
+.w{border-radius:4mm;padding:2.4mm 3.2mm}
+.w .k{font-family:'Anton',sans-serif;font-size:15pt;line-height:1}
+.w p{margin:.6mm 0 0;font-size:8.2pt;line-height:1.4}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5mm 5mm;font-size:8.3pt}
+.sk b{display:block;color:#B0606C;font-size:8.6pt}
+.foot{margin-top:3mm;font-size:8.4pt;color:#6A6A70}
+
+.page:last-child{break-after:auto}
+aside .lf li{display:block}
+aside .lf b{color:#fff;display:block;font-size:8pt;margin-bottom:.4mm;text-transform:uppercase;letter-spacing:.06em;color:#D58A94}
+aside .grp{margin-bottom:2mm}aside .grp b{display:block;color:#fff;font-size:8pt;margin-bottom:1mm}
+.pn{position:absolute;bottom:6mm;right:11mm;font-size:7.5pt;color:#9a9aa0}
+main{position:relative}
+.job ul{margin:.6mm 0 0;padding-left:3.6mm;font-size:8.5pt}.job li{margin:.2mm 0}
+.case{display:grid;grid-template-columns:22mm 1fr;gap:3mm;margin-bottom:2.4mm;align-items:start}
+.case .k{font-family:'Anton',sans-serif;font-size:16pt;line-height:1;border-radius:3.5mm;padding:2.2mm 1mm;text-align:center}
+.case b{display:block;font-size:9.4pt}.case p{margin:.4mm 0 0;font-size:8.5pt}.case p i{font-style:normal;font-weight:700;color:#B0606C}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm;font-size:8.4pt;margin-bottom:2mm}
+.ba div{background:#fff;border-radius:3mm;padding:2mm 3mm}.ba b{display:block;color:#B0606C}
+.quote{background:#fff;border-left:1.2mm solid #D58A94;border-radius:3mm;padding:3mm 4mm;font-size:8.6pt;line-height:1.5;margin:0}
+.quote footer{margin-top:1.5mm;font-weight:700;font-size:8.2pt}
+.sk2{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 5mm}
+.sk2 div{font-size:8.4pt}.sk2 b{display:block;color:#B0606C;font-size:9pt;margin-bottom:.6mm}.sk2 ul{margin:0;padding-left:3.6mm}
+.tr{display:grid;grid-template-columns:1fr 1fr;gap:1.6mm 5mm;font-size:8.4pt}.tr b{color:#1C1C1E}
+.cl{font-size:8.5pt;line-height:1.55;margin:0}
+main{display:flex;flex-direction:column}
+.cta3{margin-top:auto;margin-bottom:6mm;background:#1C1C1E;color:#fff;border-radius:4mm;padding:4mm 5mm;display:flex;justify-content:space-between;align-items:center;gap:4mm}.cta3 b{white-space:nowrap;font-family:Anton,sans-serif;font-weight:400;font-size:16pt;text-transform:uppercase;color:#D58A94}.cta3 span{font-size:9pt}
+</style></head><body><div class="page"><aside><img class="ph" src="{{REKA}}">
+<h1>Réka<br>Tóth</h1><p class="role">Marketing · Project management · Events & travel</p>
+<h2>Contact</h2><ul><li>w.tothreka@outlook.hu</li><li>+36 30 529 1443</li><li>linkedin.com/in/rekatoth11</li><li>instagram.com/contentpoet</li><li>contentpoet.hu</li><li><a href="https://calendly.com/contentpoet/meeting" style="color:#D58A94;font-weight:700;text-decoration:none">📅 Book a call: calendly.com/contentpoet/meeting</a></li></ul>
+<h2>Looking for</h2><ul class="lf"><li><b>Work type</b>Full-time or freelance</li><li><b>Roles</b>Marketing, project management, sales, event management, creative roles</li><li><b>Location</b>Remote · Budapest · Székesfehérvár · Dunaújváros</li></ul>
+<h2>Languages</h2><ul><li class="lang">Hungarian <b>Native</b></li><li class="lang">English <b>C1</b></li><li class="lang">Russian <b>B2</b></li><li class="lang">Croatian <b>A2</b></li></ul>
+<h2>Education</h2><ul><li><b style="color:#fff">BA Slavic Studies</b>, Eötvös Loránd University (ELTE), Sept 2020 – 2024. Russian major, Croatian minor. CEEPUS+ scholarship, University of Zagreb, half a year from Feb 2022.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">Eötvös József Collegium</b>, from Sept 2020. The elite college for ELTE's top 1%: the only one admitted of 30 applicants, and the only member among 52 Russian majors in my year.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">BSc Tourism & Catering</b>, Corvinus University of Budapest, Sept 2018 – 2023. Event organising and tourism marketing.</li></ul>
+</aside><main>
+<p class="top">I am a marketer who also runs the projects that marketing depends on: events, rallies, launches and the systems behind them. I connect <b>strategy</b>, <b>execution</b> and <b>technology</b>, so ideas turn into results. Since 2020 I have owned the whole chain from strategy to reporting for 15+ brands, and since July 2025 I have worked full time on rally and GPS-adventure brands.</p>
+<h2>Experience</h2>
+<div class="job"><time>Jul 2025 – now</time><div><b>Full-time marketing</b><small>Balkan Trophy · Legend Rally · Wenna · Routon</small><ul>
+<li>Social media and content across several brands; built and run the websites balkantrophy.hu, grandgt.eu and wenna.hu.</li>
+<li>One stats dashboard for all WordPress sites (Analytics + Search Console, hourly refresh) and one content studio for every profile of every brand.</li>
+<li>Designed and priced a roadbook and race-management app: itinerary, check-in and results.</li>
+<li>Events up to ~200 people over 2 days; a 12-day offroad rally for 80 people across 3 countries and 10 hotels.</li></ul></div></div>
+<div class="job"><time>Jul 2026 – now</time><div><b>Founder, Along</b><small>along.hu · my own idea</small><p>GPS-guided walking dates for couples in Budapest, running on the Routon app. Concept, brand, voice, EN/HU copy, walks, website and partnerships, built from zero; bundles, gift codes and a wedding kit.</p></div></div>
+<div class="job"><time>2020 – now</time><div><b>Self-employed marketing specialist</b><small>Content Poet, my one-person marketing agency</small><ul>
+<li>Content, strategy, campaigns, creatives, clients and deadlines, all on one desk.</li>
+<li>Dibook: built the marketing system and a micro-influencer community; 3× site traffic in four months.</li>
+<li>Clients include Weborigo (since Jan 2022), Zyntern (Aug 2024 – May 2025), Improwww Marketing Agency, Mark My Professor, Femik, Local Hero Tour (CIB Bank), Cruise Plus, Albániamagyarul, Telemeteor, MyFashion Debrecen.</li></ul></div></div>
+<div class="job"><time>Jan 2024 – May 2025</time><div><b>Marketing manager</b><small>Beasy Marketing Agency</small><p>Marketing manager at a marketing agency.</p></div></div>
+<div class="job"><time>Apr 2022 – Dec 2023</time><div><b>Virtual assistant</b><small>Remote</small><p>Admin, digital marketing and client support, all remote.</p></div></div>
+<div class="job"><time>2021</time><div><b>Junior marketing manager</b><small>Corvinus Innovation Research Centre</small><p>Online and offline marketing, reports, and a nationwide entrepreneurship competition.</p></div></div>
+<div class="job"><time>From Feb 2020</time><div><b>Marketing</b><small>OKTONDI</small><p>When COVID stopped live events, I moved into marketing work.</p></div></div>
+<div class="job"><time>Oct 2018 – 2022</time><div><b>Marketing, then HR</b><small>Corvinus Tourism Club (CTC), student organisation</small><p>Led marketing for 2 years, then HR. A guerrilla campaign on campus doubled membership and made CTC the fastest-growing student organisation.</p></div></div>
+<div class="job"><time>Jul 2018 – Jan 2020</time><div><b>Event organiser</b><small>City of Székesfehérvár, official events team</small><p>The city's big events and MOL Aréna Sóstó stadium: company days for 1,000+ people, small executive gatherings and workshops, birthday parties for the football players. Organised the 1st Videostreamer Day in Székesfehérvár.</p></div></div>
+
+<span class="pn">1 / 3</span></main></div><div class="page"><aside>
+<h1 style="font-size:20pt">Réka Tóth</h1><p class="role">Full CV · page 2</p>
+<h2>Software</h2>
+<div class="grp"><b>Design & video</b><div class="chips"><span>Canva</span><span>Figma</span><span>Photoshop</span><span>CapCut</span></div></div>
+<div class="grp"><b>Web</b><div class="chips"><span>WordPress</span><span>Elementor</span><span>Wix</span></div></div>
+<div class="grp"><b>Ads, data & SEO</b><div class="chips"><span>Google Ads</span><span>Google Analytics 4</span><span>Search Console</span><span>Semrush</span><span>Windsor.ai</span></div></div>
+<div class="grp"><b>Social</b><div class="chips"><span>Meta Business Suite</span><span>Instagram</span><span>Facebook</span><span>TikTok</span><span>Pinterest</span></div></div>
+<div class="grp"><b>Email & conversion</b><div class="chips"><span>Brevo</span><span>MailerLite</span><span>ActiveCampaign</span><span>OptiMonk</span></div></div>
+<div class="grp"><b>Work</b><div class="chips"><span>Google Workspace</span><span>Notion</span><span>Trello</span></div></div>
+<div class="grp"><b>AI tools</b><div class="chips"><span>Claude</span><span>ChatGPT</span><span>Meow Apps</span><span>FLTR</span></div></div>
+<h2>Awards & talks</h2><ul>
+<li>🏆 Most creative product development award, Zyntern competition (with the Corvinus Tourism Club team): a Tinder-style swipe app helping blue-collar workers find jobs</li>
+<li>🥉 3rd place, 2020 Utazás+ Kiállítás, Student Professional Day: my joint pavilion design for MUISZ and its 52 members</li>
+<li>🏨 Nov 2019: won a hotel management simulation (team of 3, Hotel Karos Spa)</li>
+<li>🎤 Nov 2024: talk on employer branding, HVG Állásbörze</li>
+<li>🎤 Dec 2024: „Karriertuning profilból”, commissioned by the European Parliament</li></ul>
+<h2>Websites I built</h2><ul><li>balkantrophy.hu</li><li>along.hu</li><li>grandgt.eu</li><li>wenna.hu</li></ul>
+</aside><main>
+<h2 style="margin-top:0">Case studies</h2>
+<div class="case"><div class="k" style="background:#9ED9C3">3×</div><div><b>Dibook: growing an e-book platform</b><p><i>Challenge:</i> sales to grow and no marketing team. <i>What I did:</i> became the marketing team, built the system from scratch, then grew a micro-influencer community that got people talking about the books. <i>Result:</i> 3× site traffic in four months, year on year; sales went up too.</p></div></div>
+<div class="case"><div class="k" style="background:#B9A4F2">ESA</div><div><b>European Space Agency: STEM careers for girls</b><p><i>Challenge:</i> too few women choose STEM careers. <i>What I did:</i> wrote a communication plan promoting STEM careers among women, built around reaching them in secondary school. <i>Result:</i> a complete plan, delivered to ESA.</p></div></div>
+<div class="case"><div class="k" style="background:#D58A94">2×</div><div><b>CTC: a guerrilla campaign</b><p><i>Challenge:</i> one student club among many, competing for the same students. <i>What I did:</i> planned and ran a guerrilla campaign on campus that people actually stopped for. <i>Result:</i> membership doubled; fastest-growing student organisation.</p></div></div>
+<div class="case"><div class="k" style="background:#F6B48F">~200</div><div><b>Big crowds, long routes</b><p>A 2-day event for nearly 200 people, and a 12-day offroad rally for 80 people across 3 countries and 10 hotels. Every room, route and timetable in place.</p></div></div>
+<div class="case"><div class="k" style="background:#F7D070">310K</div><div><b>Pinterest bonus round</b><p>Goal: 10,000 impressions in 100 days. Hit it in 20 days, finished on 310,000.</p></div></div>
+<div class="case"><div class="k" style="background:#9ED9C3">Da Vinci</div><div><b>Da Vinci Decoded (test task)</b><p>For TestIT × Hungarian National Museum, I invented the event and its whole marketing, posters included.</p></div></div>
+<h2>I optimise things</h2>
+<p style="margin:0 0 2mm;font-size:8.6pt"><b style="color:#B0606C">25 hours saved every week</b> on a single project. Automated so far: content production, email sorting, a sales bot, CRM, event check-in and full event management.</p>
+<div class="ba"><div><b>Stats: site by site → one dashboard</b>All WordPress sites in one dashboard pulling Analytics and Search Console, refreshed hourly.</div>
+<div><b>Posting: profile by profile → one studio</b>Every profile of every brand planned and posted in one place.</div>
+<div><b>Rally admin by hand → one app</b>Designed and priced a roadbook and race-management app: itinerary, check-in, results.</div>
+<div><b>Along: idea → live product</b>Walks, brand, website, gift codes and a wedding kit, built from zero.</div></div>
+<h2>In their words</h2>
+<blockquote class="quote">I've worked with Reka as a teammate on a few projects, and I honestly haven't met many people with her level of dedication. One example of many: while working with a client, she painted her nails the same color as the brand so that when she held the products in reels and posts, everything looked natural rather than photoshopped. No one asked her to do that—she simply cared enough to notice the detail. She's constantly learning, engaging in creative discussions, and finding ways to get better. If you're looking for someone who gets things done and never settles for "yeah, that's good enough," I can't think of anyone I'd rather have in my corner than Reka.<footer>Khaled Adel · teammate at WebOrigo and fellow freelancer</footer></blockquote>
+<span class="pn">2 / 3</span></main></div><div class="page"><aside>
+<h1 style="font-size:20pt">Réka Tóth</h1><p class="role">Full CV · page 3</p>
+<h2>Off the clock</h2><ul>
+<li><b style="color:#fff">In the saddle.</b> Two years as part-owner of a racing stable: ran 3 trotters at Kincsem Park, several wins, one horse won three in a row; imported horses from Sweden.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">On stage.</b> Hungarian folk dancer for 24+ years. Represented Hungary abroad several times, including an international contest in Zakopane (2017, 52 countries) and Paralia, Greece (2018). Solo awards: my year's most successful dancer, and winner of a solo dance contest.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">20 countries.</b> France, Italy, Netherlands, Luxembourg, Germany, Austria, Switzerland (lived there 6 weeks), Slovakia, Poland, Sweden, Russia, Türkiye, Croatia (lived in Zagreb), Slovenia, Serbia, Bulgaria, Romania, Albania, North Macedonia, Greece.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">Coworkers.</b> Benji the dog and Lucifer the snake.</li>
+<li style="margin-top:1.2mm"><b style="color:#fff">Where it started.</b> At 14 I spent my Saturdays in my mum's marketing and e-commerce lectures at EDUTUS.</li></ul>
+<h2>Driving licence</h2><ul><li>Category B: happy to drive to the event, the client or the rally stage.</li></ul>
+<h2>Marketing, even in a contest</h2><ul><li>In 2019 our Corvinus Tourism Club team of 3 entered a hotel management simulation purely to promote the club. We ran Hotel Karos Spa (bookings, events, daily challenges), won, and used the win to get the hotel's CEO to hold a workshop on hotel management systems for our members.</li></ul>
+<h2>Strategy first</h2><ul><li>Chess player's mindset: plan the strategy, then make the move.</li></ul>
+</aside><main>
+<h2 style="margin-top:0">Skills</h2>
+<div class="sk2">
+<div><b>Marketing & content</b><ul><li>Multi-brand social media: Instagram, Facebook, TikTok, Pinterest</li><li>Content planning and posting calendars</li><li>Copywriting and creative writing, EN and HU</li><li>Brand voice and storytelling</li><li>Micro-influencer and community building</li><li>Guerrilla and seasonal campaigns</li><li>Email marketing and pop-ups</li></ul></div>
+<div><b>Web & data</b><ul><li>Running several brand websites on WordPress</li><li>Landing pages and site copy</li><li>SEO basics and keyword research</li><li>Google Analytics and Search Console</li><li>Stats dashboards and monthly reports</li><li>Turning numbers into next steps</li></ul></div>
+<div><b>Projects, events & travel</b><ul><li>Project management, start to finish</li><li>City events, festivals, stadium events</li><li>Rally and motorsport event operations</li><li>Travel organising, from one person to big groups</li><li>Personal and virtual assistant work</li><li>Client and partner coordination</li></ul></div>
+<div><b>Product & AI</b><ul><li>AI tools and AI-assisted workflow automation</li><li>No-code app and product design</li><li>UX for event tools: itineraries, check-in, results</li><li>Pricing and product planning</li><li>Visual design and layouts</li></ul></div>
+</div>
+<h2>The human side</h2>
+<div class="tr">
+<div><b>Fast learner.</b> Two universities at the same time; a new client's tools by Monday.</div>
+<div><b>Quick to adapt.</b> Agency, startup, rally team, my own brand: I find my feet fast.</div>
+<div><b>Resourceful.</b> No budget, no team, no template: still 3× traffic.</div>
+<div><b>Systems thinker.</b> I see how the pieces connect, then wire them together.</div>
+<div><b>An ear for languages.</b> Hungarian, English, Russian, Croatian.</div>
+<div><b>Creative problem solver.</b> A blank page is my favourite brief.</div>
+</div>
+<h2>Clients & brands</h2>
+<p class="cl">Balkan Trophy · Legend Rally · Wenna · Routon · Grand GT · Dibook · Weborigo · Zyntern · Improwww Marketing Agency · Mark My Professor · Femik · Local Hero Tour (CIB Bank) · Cruise Plus · Albániamagyarul · Telemeteor · MyFashion Debrecen · Beasy · Corvinus Innovation Research Centre · Telekom PlayIT Show · Snowattack · Budapest Comic Con · European Space Agency (communication plan)</p>
+<h2>Side quests that levelled me up</h2>
+<div class="tr">
+<div><b>🗺️ Tour guide.</b> Public speaking, plus cultural and historical know-how.</div>
+<div><b>🛍️ Shop assistant.</b> Sales in Russian, Croatian and English.</div>
+<div><b>🍸 Bartender.</b> Calm customer service in a busy, prestigious cultural venue.</div>
+<div><b>🎪 Event planner.</b> Organising and project management, start to finish.</div>
+</div>
+<h2>My own idea: Along</h2>
+<p class="cl">GPS-guided walking experiences for couples: a question at every stop, a few hours that are only yours. I came up with it and built it from zero: brand, voice, walks and website. Couples pick a route, open the free Routon app and hunt GPS stops across Budapest. Bundles, gift codes and even a wedding kit. <b>along.hu</b></p>
+<h2>Work samples</h2>
+<p class="cl">Rally posters (Kiskunsági Kaland / Routon), a 14-piece Instagram Stories series for Telemeteor eSIM, Dibook TikToks, a MyFashion winter ad, Da Vinci Decoded posters, Along brand visuals and four live websites. See them all at <b>contentpoet.hu</b>.</p>
+<div class="cta3"><b>Let's talk.</b><span>Book a call: <a href="https://calendly.com/contentpoet/meeting" style="color:#fff;font-weight:700">calendly.com/contentpoet/meeting</a><br>w.tothreka@outlook.hu · +36 30 529 1443 · contentpoet.hu</span></div>
+<span class="pn">3 / 3</span></main></div></body></html>
