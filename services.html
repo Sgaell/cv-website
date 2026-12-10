@@ -850,6 +850,74 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
  .s-hero h1{text-wrap:balance}
 }
 .s-mq{margin-left:0!important;margin-right:0!important;transform:skewY(-1.6deg)!important}
+
+/* nav: never compress or overlap (long HU labels) */
+nav.glass .logo,#navl a,.nav-r>*{flex-shrink:0}
+nav.glass .logo{overflow:visible}
+.nav-r .sbtn:has(~.qa) .st,.nav-r .sbtn:has(~.qa) kbd{display:none!important}
+.nav-r .sbtn:has(~.qa){width:44px;padding:0;justify-content:center}
+@media (min-width:1600px){nav.glass{width:min(1480px,calc(100% - 48px))}}
+
+@media (min-width:1181px){nav.glass{width:min(1480px,calc(100% - 32px))}}
+@media (min-width:1181px) and (max-width:1599px){html[lang=hu] #navl{gap:2px!important}html[lang=hu] #navl a{padding-inline:9px!important}html[lang=hu] nav.glass{padding-left:18px}}
+
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] .nav-r{gap:6px!important}html[lang=hu] .nav-r>.pill{padding-inline:15px!important}html[lang=hu] #navl a{padding-inline:7px!important}html[lang=hu] .nav-r .qa a{padding-inline:9px!important}}
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] #navl a{font-size:14px!important;padding-inline:6px!important}}
+
+/*HU*/
+/* Hungarian typography: natural hyphenation in running text, balanced headings, no mid-word breaks in display type */
+:lang(hu) body{overflow-wrap:break-word}
+/* hyphenation only inside narrow tiles, where a long compound would otherwise spill */
+:lang(hu) :is(.tstats span,.medal span,.cloth span,.badge .top span,.pbi b,.stats small,.tr .t b,.tag){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) h5,:lang(hu) .pill,:lang(hu) nav a,:lang(hu) .sec-h *,:lang(hu) h1 *,:lang(hu) h2 *,:lang(hu) h3 *{-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) summary,:lang(hu) summary>span,:lang(hu) .smp b,:lang(hu) .oc-a h3{text-wrap:balance}
+:lang(hu) p,:lang(hu) dd,:lang(hu) li{text-wrap:pretty}
+/* outlined / uppercase display type: room for Ő Ű accents */
+:lang(hu) .hero h1,:lang(hu) .s-hero h1,:lang(hu) .p-hero h1{line-height:.94;padding-top:.04em}
+:lang(hu) .sec-h h2{line-height:1.04}
+/* languages list: “Anyanyelv” is longer than “Native” */
+:lang(hu) .lang{grid-template-columns:96px minmax(0,1fr) auto}
+/* hero stats: Hungarian labels need two columns on phones */
+:lang(hu) .hero .stats small{letter-spacing:.02em!important}
+@media (max-width:767px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important;padding:18px 8px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+ :lang(hu) .hero .stats small{font-size:10px!important}
+}
+@media (min-width:901px) and (max-width:1279px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+}
+@media (max-width:900px){.bizpath .bz{white-space:normal!important;font-size:14.5px!important}}
+/* services: problem cards and long service names */
+@media (max-width:767px){
+ :lang(hu) .pbi b{font-size:14.5px;line-height:1.25}
+ :lang(hu) .s-card h3{font-size:min(26px,7.4vw)}
+}
+@media (max-width:480px){:lang(hu) :is(.tr .t p,.smp.one span){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+@media (max-width:900px){.hero .bizpath{width:100%;max-width:560px}}
+
+:lang(hu) .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+:lang(hu) .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+:lang(hu) .tstats b{min-width:22px;font-size:28px}
+:lang(hu) .tstats span{margin-top:0;font-size:13.5px;-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) .cloth span{-webkit-hyphens:manual;hyphens:manual}
+@media (max-width:480px){:lang(hu) .cloth span{font-size:13.5px}}
+
+@media (min-width:901px){:lang(hu) .hero h1{font-size:clamp(54px,6.4vw,110px)!important}:lang(hu) .hero h1>span:first-child{white-space:nowrap}}
+
+:lang(hu) .cta h2{font-size:clamp(56px,7vw,112px)}
+@media (max-width:767px){:lang(hu) .cta h2{font-size:min(17vw,84px)}}
+:lang(hu) .pbi span,:lang(hu) .pbi p{text-wrap:pretty}
+
+@media (max-width:767px){
+ .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+ .tstats b{min-width:22px;font-size:28px}
+ .tstats span{margin-top:0;font-size:13.5px}
+ :is(.medal span,.tr .t b,.tr .t p,.web .inf b){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+}
+/*/HU*/
 /*/MOB*/
 
 
@@ -1270,7 +1338,7 @@ nav ul .mqa{display:none}
     <div class="s-pk rv"><div class="pkh"><span class="pke">Fixed monthly packages</span><h3>Two everyday services, <b>clear prices</b></h3><span class="pks">⚖️ Priced at the Hungarian market average</span></div><div class="pkg"><a class="pkc c0" href="social-media.html"><span class="ic" aria-hidden="true">📱</span><b class="nm">Social media management</b><span class="ds">Content, design, community and reports on Facebook, Instagram, TikTok or LinkedIn.</span><span class="pr"><small>from</small><strong>79,000 HUF</strong><small>/ month</small></span><span class="go">See packages <i aria-hidden="true">→</i></span></a><a class="pkc c1" href="ppc.html"><span class="ic" aria-hidden="true">🎯</span><b class="nm">PPC management</b><span class="ds">Google Ads and Meta Ads, set up properly and optimised every week.</span><span class="pr"><small>from</small><strong>89,000 HUF</strong><small>/ month</small></span><span class="go">See packages <i aria-hidden="true">→</i></span></a></div></div>
     <h3 class="s-wh rv">Ways to work together</h3>
     <div class="s-ways"><div class="s-way rv w0"><div class="top"><span class="no">01</span><div class="e" aria-hidden="true">🎯</div></div><div class="viz" aria-hidden="true"><svg viewBox="0 0 200 40"><line class="tk" x1="14" y1="20" x2="186" y2="20"/><line class="pg" x1="14" y1="20" x2="186" y2="20"/><circle cx="14" cy="20" r="7"/><circle class="mv" cx="14" cy="20" r="6"/><path class="fl" d="M184 6 V30 M184 6 L198 11 L184 16"/></svg></div><b>Project-based</b><span>A clear goal with a start and a finish, from one automation to a full system.</span></div><div class="s-way rv w1"><div class="top"><span class="no">02</span><div class="e" aria-hidden="true">🧭</div></div><div class="viz" aria-hidden="true"><svg viewBox="0 0 200 40"><circle class="r1" cx="100" cy="20" r="6"/><circle class="r2" cx="100" cy="20" r="6"/><circle class="r3" cx="100" cy="20" r="6"/><circle cx="100" cy="20" r="7"/><line class="tk" x1="20" y1="20" x2="78" y2="20"/><line class="tk" x1="122" y1="20" x2="180" y2="20"/></svg></div><b>Advisory</b><span>An outside view on your processes, marketing or tools, with concrete next steps.</span></div><div class="s-way rv w2"><div class="top"><span class="no">03</span><div class="e" aria-hidden="true">🤝</div></div><div class="viz" aria-hidden="true"><svg viewBox="0 0 200 40"><path class="tk" d="M100 20 C 80 0, 52 0, 52 20 S 80 40, 100 20 S 148 0, 148 20 S 120 40, 100 20"/><path class="lp" d="M100 20 C 80 0, 52 0, 52 20 S 80 40, 100 20 S 148 0, 148 20 S 120 40, 100 20"/></svg></div><b>Long-term contractor</b><span>Ongoing support as part of your team, invoiced through my own business.</span></div></div>
-    <figure class="kudos s-kud rv"><span class="lbl">In their words</span><blockquote><p>I’ve worked with Reka as a teammate on a few projects, and I honestly haven’t met many people with her level of dedication.</p><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” <mark>I can’t think of anyone I’d rather have in my corner than Reka.</mark></p></blockquote><footer><div class="av" aria-hidden="true">KA</div><div><b>Khaled Adel</b><span>Teammate at WebOrigo and fellow freelancer · <a href="https://bltdifferent.com" target="_blank" rel="noopener">bltdifferent.com</a></span></div></footer></figure>
+    <figure class="kudos s-kud rv"><span class="lbl">In their words</span><blockquote lang="en"><p>I’ve worked with Reka as a teammate on a few projects, and I honestly haven’t met many people with her level of dedication.</p><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” <mark>I can’t think of anyone I’d rather have in my corner than Reka.</mark></p></blockquote><footer><div class="av" aria-hidden="true">KA</div><div><b>Khaled Adel</b><span>Teammate at WebOrigo and fellow freelancer · <a href="https://bltdifferent.com" target="_blank" rel="noopener">bltdifferent.com</a></span></div></footer></figure>
   </div>
 </section>
 
@@ -1294,7 +1362,7 @@ nav ul .mqa{display:none}
         </div>
         <div class="row">
           <label>Company or brand<input name="co" autocomplete="organization"></label>
-          <label>Website<small>(optional)</small><input name="web" type="url" inputmode="url" placeholder="https://"></label>
+          <label>Website <small>(optional)</small><input name="web" type="url" inputmode="url" placeholder="https://"></label>
         </div>
         <label>About your business *<textarea name="biz" required placeholder="What do you do, who are your customers, how big is the team?"></textarea></label>
         <label>Current challenges<textarea name="ch" placeholder="Where does the time go? What feels manual, slow or messy?"></textarea></label>

@@ -843,6 +843,74 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
  .s-hero h1{text-wrap:balance}
 }
 .s-mq{margin-left:0!important;margin-right:0!important;transform:skewY(-1.6deg)!important}
+
+/* nav: never compress or overlap (long HU labels) */
+nav.glass .logo,#navl a,.nav-r>*{flex-shrink:0}
+nav.glass .logo{overflow:visible}
+.nav-r .sbtn:has(~.qa) .st,.nav-r .sbtn:has(~.qa) kbd{display:none!important}
+.nav-r .sbtn:has(~.qa){width:44px;padding:0;justify-content:center}
+@media (min-width:1600px){nav.glass{width:min(1480px,calc(100% - 48px))}}
+
+@media (min-width:1181px){nav.glass{width:min(1480px,calc(100% - 32px))}}
+@media (min-width:1181px) and (max-width:1599px){html[lang=hu] #navl{gap:2px!important}html[lang=hu] #navl a{padding-inline:9px!important}html[lang=hu] nav.glass{padding-left:18px}}
+
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] .nav-r{gap:6px!important}html[lang=hu] .nav-r>.pill{padding-inline:15px!important}html[lang=hu] #navl a{padding-inline:7px!important}html[lang=hu] .nav-r .qa a{padding-inline:9px!important}}
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] #navl a{font-size:14px!important;padding-inline:6px!important}}
+
+/*HU*/
+/* Hungarian typography: natural hyphenation in running text, balanced headings, no mid-word breaks in display type */
+:lang(hu) body{overflow-wrap:break-word}
+/* hyphenation only inside narrow tiles, where a long compound would otherwise spill */
+:lang(hu) :is(.tstats span,.medal span,.cloth span,.badge .top span,.pbi b,.stats small,.tr .t b,.tag){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) h5,:lang(hu) .pill,:lang(hu) nav a,:lang(hu) .sec-h *,:lang(hu) h1 *,:lang(hu) h2 *,:lang(hu) h3 *{-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) summary,:lang(hu) summary>span,:lang(hu) .smp b,:lang(hu) .oc-a h3{text-wrap:balance}
+:lang(hu) p,:lang(hu) dd,:lang(hu) li{text-wrap:pretty}
+/* outlined / uppercase display type: room for Ő Ű accents */
+:lang(hu) .hero h1,:lang(hu) .s-hero h1,:lang(hu) .p-hero h1{line-height:.94;padding-top:.04em}
+:lang(hu) .sec-h h2{line-height:1.04}
+/* languages list: “Anyanyelv” is longer than “Native” */
+:lang(hu) .lang{grid-template-columns:96px minmax(0,1fr) auto}
+/* hero stats: Hungarian labels need two columns on phones */
+:lang(hu) .hero .stats small{letter-spacing:.02em!important}
+@media (max-width:767px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important;padding:18px 8px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+ :lang(hu) .hero .stats small{font-size:10px!important}
+}
+@media (min-width:901px) and (max-width:1279px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+}
+@media (max-width:900px){.bizpath .bz{white-space:normal!important;font-size:14.5px!important}}
+/* services: problem cards and long service names */
+@media (max-width:767px){
+ :lang(hu) .pbi b{font-size:14.5px;line-height:1.25}
+ :lang(hu) .s-card h3{font-size:min(26px,7.4vw)}
+}
+@media (max-width:480px){:lang(hu) :is(.tr .t p,.smp.one span){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+@media (max-width:900px){.hero .bizpath{width:100%;max-width:560px}}
+
+:lang(hu) .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+:lang(hu) .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+:lang(hu) .tstats b{min-width:22px;font-size:28px}
+:lang(hu) .tstats span{margin-top:0;font-size:13.5px;-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) .cloth span{-webkit-hyphens:manual;hyphens:manual}
+@media (max-width:480px){:lang(hu) .cloth span{font-size:13.5px}}
+
+@media (min-width:901px){:lang(hu) .hero h1{font-size:clamp(54px,6.4vw,110px)!important}:lang(hu) .hero h1>span:first-child{white-space:nowrap}}
+
+:lang(hu) .cta h2{font-size:clamp(56px,7vw,112px)}
+@media (max-width:767px){:lang(hu) .cta h2{font-size:min(17vw,84px)}}
+:lang(hu) .pbi span,:lang(hu) .pbi p{text-wrap:pretty}
+
+@media (max-width:767px){
+ .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+ .tstats b{min-width:22px;font-size:28px}
+ .tstats span{margin-top:0;font-size:13.5px}
+ :is(.medal span,.tr .t b,.tr .t p,.web .inf b){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+}
+/*/HU*/
 /*/MOB*/
 
 
@@ -1403,15 +1471,15 @@ nav ul .mqa{display:none}
   <div class="wrap">
     <div>
       <div class="s-eye"><i aria-hidden="true"></i>Közösségi média kezelés</div>
-      <h1><span>Közösségi média,</span><span class="t">tervezve</span><span class="o">és mérve</span></h1>
-      <p class="s-tag">Rendszeres, márkához illő tartalom, amely érdeklődőket hoz, nem csak lájkokat.</p>
-      <p class="s-sub">Megtervezem, megírom, megtervezem a vizuálokat, közzéteszem és riportolok, így a közösségi médiád minden héten fut, a te idődből pedig nem vesz el. 2020 óta 15+ márka, a hazai piaci átlagárakon.</p>
+      <h1><span>Közösségi média,</span><span class="t">tervezve</span><span class="o">és mérve</span></h1>
+      <p class="s-tag">Rendszeres, márkához illő tartalom, amely érdeklődőket hoz, nem csak lájkokat.</p>
+      <p class="s-sub">Megtervezem és megírom a posztokat, elkészítem a vizuálokat, közzéteszem őket, és havonta riportot küldök. Így a közösségi médiád minden héten működik, és nem a te idődet viszi el. 2020 óta 15+ márkával dolgoztam, a hazai piaci átlagárakon.</p>
       <div class="ctas"><a class="pill rose" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ingyenes 15 perces hívás →</a><a class="pill ghost" href="#packages">Csomagok megtekintése</a></div>
     </div>
     <aside class="p-sum glass" aria-label="Havi csomagok">
       <p class="ah">Havidíj, ÁFA nélkül</p>
       <a href="#t-start"><b>Start</b><span>79 000 Ft</span></a><a href="#t-growth"><b>Growth</b><span>159 000 Ft</span></a><a href="#t-pro"><b>Pro</b><span>389 000 Ft</span></a>
-      <div class="avg"><i aria-hidden="true">⚖️</i>A hazai piaci átlaghoz igazítva (2026. december)</div>
+      <div class="avg"><i aria-hidden="true">⚖️</i>A hazai piaci átlaghoz igazítva (2026. december)</div>
     </aside>
   </div>
 </header>
@@ -1420,55 +1488,55 @@ nav ul .mqa{display:none}
   <div class="wrap">
     <div class="p-pbx rv">
     <div class="sec-h"><h2>Ami általában <b>elcsúszik</b></h2></div>
-    <div class="p-pb"><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🕳️</i><b>Hetek poszt nélkül</b><span>Amikor sok a munka, a közösségi média esik ki elsőként.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🎲</i><b>Esetleges tartalom</b><span>Posztok terv, hangnem és cél nélkül, így semmi nem épül egymásra.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">❓</i><b>Nem tudod, mi működik</b><span>Jönnek-mennek a lájkok, de senki nem nézi, melyik poszt hoz érdeklődőt.</span></div></div>
-    <p class="p-res"><span class="ok" aria-hidden="true">✓</span><span>Amit helyette kapsz: havi tervet, amit jóváhagysz, a márkádhoz illő posztokat, és riportot arról, mi a következő lépés.</span></p>
+    <div class="p-pb"><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🕳️</i><b>Hetek poszt nélkül</b><span>Amikor sok a munka, a közösségi média esik ki elsőként.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🎲</i><b>Esetleges tartalom</b><span>Posztok terv, hangnem és cél nélkül, így semmi nem épül egymásra.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">❓</i><b>Nem tudod, mi működik</b><span>Jönnek-mennek a lájkok, de senki nem nézi, melyik poszt hoz érdeklődőt.</span></div></div>
+    <p class="p-res"><span class="ok" aria-hidden="true">✓</span><span>Amit helyette kapsz: havi tervet, amit jóváhagysz, a márkádhoz illő posztokat, és riportot arról, mi a következő lépés.</span></p>
     </div>
   </div>
 </section>
 <section class="band" id="packages" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><h2>Havi <b>csomagok</b></h2><p>Végleges havidíjak: alanyi adómentes vagyok, ezért ÁFA nem jön hozzá. A hirdetési költséget közvetlenül a Metának vagy a TikToknak fizeted, az árak nem tartalmazzák.</p></div>
-    <div class="p-tiers"><article class="p-t rv" id="t-start"><h3>Start</h3><p class="who">Kisvállalkozásoknak, akik rendszeresen szeretnének megjelenni.</p><div class="pr">79 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>1 platform (Facebook vagy Instagram)</li><li>Havi 8 poszt + 4 story</li><li>Szövegírás + design a márkád stílusában</li><li>Előre jóváhagyott tartalomnaptár</li><li>Ütemezés és közzététel</li><li>Rövid havi riport</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv pop" id="t-growth"><span class="bdg">Legnépszerűbb</span><h3>Growth</h3><p class="who">Márkáknak, akik két platformon akarnak nőni.</p><div class="pr">159 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>2 platform (pl. Facebook + Instagram)</li><li>Havi 12 poszt + 8 story + 2 Reels</li><li>Havi tartalomstratégia + naptár</li><li>Közösségkezelés hétköznap</li><li>2 poszt kiemelése (a keret külön)</li><li>Havi riport javaslatokkal</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv" id="t-pro"><h3>Pro</h3><p class="who">Vállalkozásoknak, akiknél a közösségi média valódi értékesítési csatorna.</p><div class="pr">389 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>Akár 3 platform (TikTok vagy LinkedIn is)</li><li>20 poszt + 4 Reels/TikTok + napi story</li><li>Negyedéves stratégia + havi tervező hívás</li><li>Közösségkezelés a hét minden napján</li><li>Meta hirdetéskezelés 300 000 Ft költésig</li><li>Részletes riport + versenytárs-figyelés</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article></div>
+    <div class="sec-h rv"><h2>Havi <b>csomagok</b></h2><p>Végleges havidíjak: alanyi adómentes vagyok, ezért ÁFA nem jön hozzá. A hirdetési költséget közvetlenül a Metának vagy a TikToknak fizeted, az árak nem tartalmazzák.</p></div>
+    <div class="p-tiers"><article class="p-t rv" id="t-start"><h3>Start</h3><p class="who">Kisvállalkozásoknak, akik rendszeresen szeretnének megjelenni.</p><div class="pr">79 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>1 platform (Facebook vagy Instagram)</li><li>Havi 8 poszt + 4 story</li><li>Szövegírás + design a márkád stílusában</li><li>Előre jóváhagyott tartalomnaptár</li><li>Ütemezés és közzététel</li><li>Rövid havi riport</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv pop" id="t-growth"><span class="bdg">Legnépszerűbb</span><h3>Growth</h3><p class="who">Márkáknak, akik két platformon akarnak nőni.</p><div class="pr">159 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>2 platform (pl. Facebook + Instagram)</li><li>Havi 12 poszt + 8 story + 2 Reels</li><li>Havi tartalomstratégia + naptár</li><li>Közösségkezelés hétköznap</li><li>2 poszt kiemelése (a keret külön)</li><li>Havi riport javaslatokkal</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv" id="t-pro"><h3>Pro</h3><p class="who">Vállalkozásoknak, akiknél a közösségi média valódi értékesítési csatorna.</p><div class="pr">389 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><ul><li>Akár 3 platform (TikTok vagy LinkedIn is)</li><li>20 poszt + 4 Reels/TikTok + napi story</li><li>Negyedéves stratégia + havi tervező hívás</li><li>Közösségkezelés a hét minden napján</li><li>Meta hirdetéskezelés 300 000 Ft költésig</li><li>Részletes riport + versenytárs-figyelés</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article></div>
     
     <div class="sec-h rv" style="margin-top:clamp(56px,7vw,96px)"><h2>Minden csomagban <b>benne van</b></h2></div>
-    <div class="p-inc"><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🎨</i><b>Design a márkád stílusában</b><span>10 éve napi Canva-használó vagyok, minden poszt egységes lesz.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">✍️</i><b>Szöveg magyarul és angolul</b><span>Marketinges írja, nem fordító.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">⚙️</i><b>Automatizálva, ahol érdemes</b><span>Az ütemezés és a riport rendszerben fut, így a keret a tartalomra megy.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">📈</i><b>Átlátható számok</b><span>Mindig látod, mit posztoltunk és mit hozott.</span></div></div>
+    <div class="p-inc"><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🎨</i><b>Design a márkád stílusában</b><span>10 éve napi Canva-használó vagyok, minden poszt egységes lesz.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">✍️</i><b>Szöveg magyarul és angolul</b><span>Marketinges írja, nem fordító.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">⚙️</i><b>Automatizálva, ahol érdemes</b><span>Az ütemezés és a riport rendszerben fut, így a keret a tartalomra megy.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">📈</i><b>Átlátható számok</b><span>Mindig látod, mit posztoltunk és mit hozott.</span></div></div>
   </div>
 </section>
 <section class="band" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv"><h2>Így <b>működik</b></h2></div>
-    <ol class="p-steps"><li class="rv"><span>01</span><b>Kickoff hívás</b><p>45 perc a vállalkozásodról, az ügyfeleidről, az ajánlatodról és a céljaidról.</p></li><li class="rv"><span>02</span><b>Stratégia és naptár</b><p>Elkészítem a tartalomtervet és az első hónap naptárát jóváhagyásra.</p></li><li class="rv"><span>03</span><b>Tartalom és közzététel</b><p>Szöveg, design és ütemezés minden héten. Te jóváhagyod, én posztolok.</p></li><li class="rv"><span>04</span><b>Riport és fejlesztés</b><p>Havi riport arról, mi működött, és mit változtatunk.</p></li></ol>
+    <ol class="p-steps"><li class="rv"><span>01</span><b>Kickoff hívás</b><p>45 perc a vállalkozásodról, az ügyfeleidről, az ajánlatodról és a céljaidról.</p></li><li class="rv"><span>02</span><b>Stratégia és naptár</b><p>Elkészítem a tartalomtervet és az első hónap naptárát jóváhagyásra.</p></li><li class="rv"><span>03</span><b>Tartalom és közzététel</b><p>Szöveg, design és ütemezés minden héten. Te jóváhagyod, én posztolok.</p></li><li class="rv"><span>04</span><b>Riport és fejlesztés</b><p>Havi riport arról, mi működött, és mit változtatunk.</p></li></ol>
     <div class="sec-h rv" style="margin-top:clamp(56px,7vw,96px)"><h2>Ki <b>mit</b> csinál</h2></div>
-    <div class="p-rs"><span class="hs" aria-hidden="true">🤝</span><div class="rv you"><h3>Te</h3><ul><li>Jóváhagyod a havi naptárat (kb. 30 perc)</li><li>Küldesz fotókat, termékhíreket, ajánlatokat</li><li>A hirdetési keretet közvetlenül a Metának vagy a TikToknak fizeted</li><li>Megválaszolod azokat az ügyfélkérdéseket, amelyekhez te kellesz</li></ul></div><div class="rv me"><h3>Én</h3><ul><li>Stratégia, tartalomterv és naptár</li><li>Szövegírás és design a márkád stílusában</li><li>Ütemezés, közzététel és közösségkezelés (csomag szerint)</li><li>Havi riport és javaslatok</li></ul></div></div>
+    <div class="p-rs"><span class="hs" aria-hidden="true">🤝</span><div class="rv you"><h3>Te</h3><ul><li>Jóváhagyod a havi naptárat (kb. 30 perc)</li><li>Küldesz fotókat, termékhíreket, ajánlatokat</li><li>A hirdetési keretet közvetlenül a Metának vagy a TikToknak fizeted</li><li>Megválaszolod azokat az ügyfélkérdéseket, amelyekhez te kellesz</li></ul></div><div class="rv me"><h3>Én</h3><ul><li>Stratégia, tartalomterv és naptár</li><li>Szövegírás és design a márkád stílusában</li><li>Ütemezés, közzététel és közösségkezelés (csomag szerint)</li><li>Havi riport és javaslatok</li></ul></div></div>
     
   </div>
 </section>
 <section class="band" id="proof" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><h2>Bizonyíték, <b>nem ígéret</b></h2></div>
-    <div class="p-pf"><div class="rv"><b>3×</b><span>Dibook: négy hónap alatt háromszoros forgalom, egyszemélyes marketingcsapatként</span></div><div class="rv"><b>310K</b><span>Pinterest-megjelenés 100 nap alatt, 10 000-es cél mellett</span></div><div class="rv"><b>15+</b><span>márka 2020 óta, e-kereskedelemtől a rendezvényeken át az utazásig</span></div></div>
-    <blockquote class="p-q rv"><span class="qm" aria-hidden="true">“</span><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” I can’t think of anyone I’d rather have in my corner than Reka.</p><cite>Khaled Adel, csapattárs a WebOrigónál</cite></blockquote>
-    <p class="p-note rv">Az eredmény a piacodtól, az ajánlatodtól és a keretedtől függ. Az első hívás után reális várakozásokat mondok.</p>
+    <div class="sec-h rv"><h2>Bizonyíték, <b>nem ígéret</b></h2></div>
+    <div class="p-pf"><div class="rv"><b>3×</b><span>Dibook: négy hónap alatt háromszoros forgalom, egyszemélyes marketingcsapatként</span></div><div class="rv"><b>310K</b><span>Pinterest-megjelenés 100 nap alatt, 10 000-es cél mellett</span></div><div class="rv"><b>15+</b><span>márka 2020 óta, e-kereskedelemtől a rendezvényeken át az utazásig</span></div></div>
+    <blockquote class="p-q rv" lang="en"><span class="qm" aria-hidden="true">“</span><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” I can’t think of anyone I’d rather have in my corner than Reka.</p><cite>Khaled Adel, csapattárs a WebOrigónál</cite></blockquote>
+    <p class="p-note rv">Az eredmény a piacodtól, az ajánlatodtól és a keretedtől függ. Az első hívás után reális várakozásokat mondok.</p>
   </div>
 </section>
 <section class="band" id="extras" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv"><h2>Kiegészítők és <b>egyszeri munkák</b></h2></div>
-    <div class="p-ex"><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>Közösségi média audit</b><span>Profilok átnézése: mi működik, mit érdemes javítani, írásos teendőlistával.</span><strong>79 000 Ft-tól</strong></div><div class="rv tag t1"><i class="hole" aria-hidden="true"></i><b>Tartalomstratégia</b><span>Célközönség, tartalmi pillérek, hangnem és 3 havi tartalomterv.</span><strong>149 000 Ft-tól</strong></div><div class="rv tag t2"><i class="hole" aria-hidden="true"></i><b>Extra poszt</b><span>Megírva és megtervezve, a csomagon felül.</span><strong>8 000 Ft</strong></div><div class="rv tag t3"><i class="hole" aria-hidden="true"></i><b>Reels / TikTok videó</b><span>Ötlet, vágás, feliratok és zene.</span><strong>25 000 Ft</strong></div><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>Óradíjas munka</b><span>Tanácsadás, oktatás vagy bármi, ami nem fér a csomagba.</span><strong>12 000 Ft / óra</strong></div></div>
+    <div class="p-ex"><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>Profilátvilágítás</b><span>Profilok átnézése: mi működik, mit érdemes javítani, írásos teendőlistával.</span><strong>79 000 Ft-tól</strong></div><div class="rv tag t1"><i class="hole" aria-hidden="true"></i><b>Tartalomstratégia</b><span>Célközönség, tartalmi pillérek, hangnem és 3 havi tartalomterv.</span><strong>149 000 Ft-tól</strong></div><div class="rv tag t2"><i class="hole" aria-hidden="true"></i><b>Extra poszt</b><span>Megírva és megtervezve, a csomagon felül.</span><strong>8 000 Ft</strong></div><div class="rv tag t3"><i class="hole" aria-hidden="true"></i><b>Reels / TikTok videó</b><span>Ötlet, vágás, feliratok és zene.</span><strong>25 000 Ft</strong></div><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>Óradíjas munka</b><span>Tanácsadás, oktatás vagy bármi, ami nem fér a csomagba.</span><strong>12 000 Ft / óra</strong></div></div>
   </div>
 </section>
 <section class="band" id="faq" style="padding-top:0;padding-bottom:clamp(80px,9vw,136px)">
   <div class="wrap">
     <div class="p-fq">
-      <div class="fql rv"><div class="sec-h"><h2>Jó <b>tudni</b></h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>Maradt kérdésed?</b><p>Kérdezz bátran, érthetően válaszolok.</p><a class="pill" href="#contact">Kérdezek →</a></div></div>
-      <div class="p-faq"><details class="rv"><summary><span class="qn" aria-hidden="true">01</span><span class="qt">Milyen eredményre számíthatok?</span></summary><p>Az első hónapokban rendszeresebb jelenlétre és tisztább adatokra. Az elérés és az érdeklődők száma a piacodtól és az ajánlatodtól függ, ezért nem ígérek olyan számokat, amelyeket nem én irányítok.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">02</span><span class="qt">Miért nem ügynökség?</span></summary><p>Közvetlenül azzal dolgozol, aki a munkát végzi, account manager nélkül, szabadúszó áron.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">03</span><span class="qt">Benne van a hirdetési költség?</span></summary><p>Nem. A hirdetési keret közvetlenül a kártyádról megy a Metának vagy a TikToknak. Az én díjam csak a munkát fedi.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">04</span><span class="qt">Van minimális időtartam?</span></summary><p>3 hónap. A közösségi médiának idő kell, utána havonta, 30 napos felmondással folytatható.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">05</span><span class="qt">Jön az árakra ÁFA?</span></summary><p>Nem. Alanyi adómentes vagyok, így a feltüntetett ár a végösszeg, ennyit fizetsz.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">06</span><span class="qt">Mire van szükséged tőlem?</span></summary><p>Egy 45 perces kickoff, hozzáférés a fiókokhoz, fotók vagy termékinfók. A többit intézem, a naptárat jóváhagyásra küldöm.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">07</span><span class="qt">Lehet keverni a csomagokat?</span></summary><p>Igen. Ha egyik sem illik pontosan, egy rövid hívás után egyedi ajánlatot adok.</p></details></div>
+      <div class="fql rv"><div class="sec-h"><h2>Jó <b>tudni</b></h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>Maradt kérdésed?</b><p>Kérdezz bátran, érthetően válaszolok.</p><a class="pill" href="#contact">Kérdezz bátran →</a></div></div>
+      <div class="p-faq"><details class="rv"><summary><span class="qn" aria-hidden="true">01</span><span class="qt">Milyen eredményre számíthatok?</span></summary><p>Az első hónapokban rendszeresebb jelenlétre és tisztább adatokra. Az elérés és az érdeklődők száma a piacodtól és az ajánlatodtól függ, ezért nem ígérek olyan számokat, amelyeket nem én irányítok.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">02</span><span class="qt">Miért nem ügynökség?</span></summary><p>Közvetlenül azzal dolgozol, aki a munkát végzi, account manager nélkül, szabadúszó áron.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">03</span><span class="qt">Benne van a hirdetési költség?</span></summary><p>Nem. A hirdetési keret közvetlenül a kártyádról megy a Metának vagy a TikToknak. Az én díjam csak a munkát fedi.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">04</span><span class="qt">Van minimális időtartam?</span></summary><p>3 hónap. A közösségi médiának idő kell, utána havonta, 30 napos felmondással folytatható.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">05</span><span class="qt">Jön az árakra ÁFA?</span></summary><p>Nem. Alanyi adómentes vagyok, így a feltüntetett ár a végösszeg, ennyit fizetsz.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">06</span><span class="qt">Mire van szükséged tőlem?</span></summary><p>Egy 45 perces kickoff, hozzáférés a fiókokhoz, fotók vagy termékinfók. A többit intézem, a naptárat jóváhagyásra küldöm.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">07</span><span class="qt">Lehet keverni a csomagokat?</span></summary><p>Igen. Ha egyik sem illik pontosan, egy rövid hívás után egyedi ajánlatot adok.</p></details></div>
     </div>
   </div>
 </section>
 <section class="band p-cta" id="contact">
   <div class="blobs" aria-hidden="true"><div class="blob b4" style="opacity:.5"></div></div>
   <div class="wrap">
-    <div><h2>Beszéljünk a <b>közösségi médiádról</b></h2><p>Mesélj, hol tartasz most és hova szeretnél eljutni. Az első hívás ingyenes, és őszinte tanácsot kapsz, akkor is, ha kiderül, hogy nincs rám szükséged.</p><a class="sib" href="hirdeteskezeles.html">Hirdetéskezelés →</a></div>
+    <div><h2>Beszéljünk a <b>közösségi médiádról</b></h2><p>Mesélj, hol tartasz most és hova szeretnél eljutni. Az első hívás ingyenes, és őszinte tanácsot kapsz, akkor is, ha kiderül, hogy nincs rám szükséged.</p><a class="sib" href="hirdeteskezeles.html">Hirdetéskezelés →</a></div>
     <div class="bt"><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">15 perces hívás foglalása →</a><a class="pill gh" href="szolgaltatasok.html#contact">Üzenet küldése</a></div>
   </div>
 </section>

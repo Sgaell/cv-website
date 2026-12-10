@@ -843,6 +843,74 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
  .s-hero h1{text-wrap:balance}
 }
 .s-mq{margin-left:0!important;margin-right:0!important;transform:skewY(-1.6deg)!important}
+
+/* nav: never compress or overlap (long HU labels) */
+nav.glass .logo,#navl a,.nav-r>*{flex-shrink:0}
+nav.glass .logo{overflow:visible}
+.nav-r .sbtn:has(~.qa) .st,.nav-r .sbtn:has(~.qa) kbd{display:none!important}
+.nav-r .sbtn:has(~.qa){width:44px;padding:0;justify-content:center}
+@media (min-width:1600px){nav.glass{width:min(1480px,calc(100% - 48px))}}
+
+@media (min-width:1181px){nav.glass{width:min(1480px,calc(100% - 32px))}}
+@media (min-width:1181px) and (max-width:1599px){html[lang=hu] #navl{gap:2px!important}html[lang=hu] #navl a{padding-inline:9px!important}html[lang=hu] nav.glass{padding-left:18px}}
+
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] .nav-r{gap:6px!important}html[lang=hu] .nav-r>.pill{padding-inline:15px!important}html[lang=hu] #navl a{padding-inline:7px!important}html[lang=hu] .nav-r .qa a{padding-inline:9px!important}}
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] #navl a{font-size:14px!important;padding-inline:6px!important}}
+
+/*HU*/
+/* Hungarian typography: natural hyphenation in running text, balanced headings, no mid-word breaks in display type */
+:lang(hu) body{overflow-wrap:break-word}
+/* hyphenation only inside narrow tiles, where a long compound would otherwise spill */
+:lang(hu) :is(.tstats span,.medal span,.cloth span,.badge .top span,.pbi b,.stats small,.tr .t b,.tag){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) h5,:lang(hu) .pill,:lang(hu) nav a,:lang(hu) .sec-h *,:lang(hu) h1 *,:lang(hu) h2 *,:lang(hu) h3 *{-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) summary,:lang(hu) summary>span,:lang(hu) .smp b,:lang(hu) .oc-a h3{text-wrap:balance}
+:lang(hu) p,:lang(hu) dd,:lang(hu) li{text-wrap:pretty}
+/* outlined / uppercase display type: room for Ő Ű accents */
+:lang(hu) .hero h1,:lang(hu) .s-hero h1,:lang(hu) .p-hero h1{line-height:.94;padding-top:.04em}
+:lang(hu) .sec-h h2{line-height:1.04}
+/* languages list: “Anyanyelv” is longer than “Native” */
+:lang(hu) .lang{grid-template-columns:96px minmax(0,1fr) auto}
+/* hero stats: Hungarian labels need two columns on phones */
+:lang(hu) .hero .stats small{letter-spacing:.02em!important}
+@media (max-width:767px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important;padding:18px 8px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+ :lang(hu) .hero .stats small{font-size:10px!important}
+}
+@media (min-width:901px) and (max-width:1279px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+}
+@media (max-width:900px){.bizpath .bz{white-space:normal!important;font-size:14.5px!important}}
+/* services: problem cards and long service names */
+@media (max-width:767px){
+ :lang(hu) .pbi b{font-size:14.5px;line-height:1.25}
+ :lang(hu) .s-card h3{font-size:min(26px,7.4vw)}
+}
+@media (max-width:480px){:lang(hu) :is(.tr .t p,.smp.one span){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+@media (max-width:900px){.hero .bizpath{width:100%;max-width:560px}}
+
+:lang(hu) .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+:lang(hu) .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+:lang(hu) .tstats b{min-width:22px;font-size:28px}
+:lang(hu) .tstats span{margin-top:0;font-size:13.5px;-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) .cloth span{-webkit-hyphens:manual;hyphens:manual}
+@media (max-width:480px){:lang(hu) .cloth span{font-size:13.5px}}
+
+@media (min-width:901px){:lang(hu) .hero h1{font-size:clamp(54px,6.4vw,110px)!important}:lang(hu) .hero h1>span:first-child{white-space:nowrap}}
+
+:lang(hu) .cta h2{font-size:clamp(56px,7vw,112px)}
+@media (max-width:767px){:lang(hu) .cta h2{font-size:min(17vw,84px)}}
+:lang(hu) .pbi span,:lang(hu) .pbi p{text-wrap:pretty}
+
+@media (max-width:767px){
+ .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+ .tstats b{min-width:22px;font-size:28px}
+ .tstats span{margin-top:0;font-size:13.5px}
+ :is(.medal span,.tr .t b,.tr .t p,.web .inf b){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+}
+/*/HU*/
 /*/MOB*/
 
 
@@ -1404,14 +1472,14 @@ nav ul .mqa{display:none}
     <div>
       <div class="s-eye"><i aria-hidden="true"></i>Hirdetéskezelés (PPC)</div>
       <h1><span>Hirdetések,</span><span class="t">átlátható</span><span class="o">számokkal</span></h1>
-      <p class="s-tag">Google Ads és Meta hirdetések, megtervezve, mérve és hetente optimalizálva.</p>
-      <p class="s-sub">Stratégia, kampányfelépítés, konverziómérés, kreatívok, tesztelés és érthető riportok. Mindig tudod, mennyit költesz hirdetésre, mennyit fizetsz nekem, és mit hozott.</p>
+      <p class="s-tag">Google Ads és Meta hirdetések, megtervezve, mérve és hetente optimalizálva.</p>
+      <p class="s-sub">Stratégia, kampányfelépítés, konverziómérés, kreatívok, tesztelés és érthető riportok. Mindig tudod, mennyit költesz hirdetésre, mennyit fizetsz nekem, és mit hozott.</p>
       <div class="ctas"><a class="pill rose" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ingyenes 15 perces hívás →</a><a class="pill ghost" href="#packages">Csomagok megtekintése</a></div>
     </div>
     <aside class="p-sum glass" aria-label="Havi csomagok">
       <p class="ah">Havidíj, ÁFA nélkül</p>
       <a href="#t-start"><b>Start</b><span>89 000 Ft</span></a><a href="#t-growth"><b>Growth</b><span>159 000 Ft</span></a><a href="#t-scale"><b>Scale</b><span>249 000 Ft</span></a>
-      <div class="avg"><i aria-hidden="true">⚖️</i>A hazai piaci átlaghoz igazítva (2026. december)</div>
+      <div class="avg"><i aria-hidden="true">⚖️</i>A hazai piaci átlaghoz igazítva (2026. december)</div>
     </aside>
   </div>
 </header>
@@ -1419,56 +1487,56 @@ nav ul .mqa{display:none}
 <section class="band" id="problems">
   <div class="wrap">
     <div class="p-pbx rv">
-    <div class="sec-h"><h2>Miért <b>tűnik el</b> a hirdetési keret</h2></div>
-    <div class="p-pb"><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">📡</i><b>Hibás vagy hiányzó mérés</b><span>Mért konverziók nélkül senki sem tudja, melyik hirdetés hoz ügyfelet.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🔁</i><b>Beállítod és elfelejted</b><span>A kampányok hónapokig futnak tesztelés és optimalizálás nélkül.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🧾</i><b>Átláthatatlan költségek</b><span>Összemosódik a hirdetési költés és a kezelési díj, így rejtve marad a valódi költség.</span></div></div>
-    <p class="p-res"><span class="ok" aria-hidden="true">✓</span><span>Amit helyette kapsz: indulás előtt ellenőrzött mérést, rendszeres optimalizálást, és olyan riportot, amely külön mutatja a hirdetési költést, a díjamat és az eredményt.</span></p>
+    <div class="sec-h"><h2>Miért <b>tűnik el</b> a hirdetési keret</h2></div>
+    <div class="p-pb"><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">📡</i><b>Hibás vagy hiányzó mérés</b><span>Mért konverziók nélkül senki sem tudja, melyik hirdetés hoz ügyfelet.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🔁</i><b>Beállítod és elfelejted</b><span>A kampányok hónapokig futnak tesztelés és optimalizálás nélkül.</span></div><div><span class="x" aria-hidden="true">✕</span><i aria-hidden="true">🧾</i><b>Átláthatatlan költségek</b><span>Összemosódik a hirdetési költés és a kezelési díj, így rejtve marad a valódi költség.</span></div></div>
+    <p class="p-res"><span class="ok" aria-hidden="true">✓</span><span>Amit helyette kapsz: indulás előtt ellenőrzött mérést, rendszeres optimalizálást, és olyan riportot, amely külön mutatja a hirdetési költést, a díjamat és az eredményt.</span></p>
     </div>
   </div>
 </section>
 <section class="band" id="packages" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><h2>Havi <b>csomagok</b></h2><p>Végleges havi kezelési díjak a havi hirdetési kereted alapján. Alanyi adómentes vagyok, ezért ÁFA nem jön hozzá. A hirdetési költséget közvetlenül a Google-nek vagy a Metának fizeted.</p></div>
-    <div class="p-tiers"><article class="p-t rv" id="t-start"><h3>Start</h3><p class="who">Havi hirdetési keret 300 000 Ft-ig</p><div class="pr">89 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 99 000 Ft</p><ul><li>1 platform: Google Ads vagy Meta</li><li>Legfeljebb 2 kampány</li><li>Konverziómérés beállítása (GA4, pixel)</li><li>Kulcsszó- / közönségkutatás</li><li>Optimalizálás kéthetente</li><li>Havi riport</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv pop" id="t-growth"><span class="bdg">Legnépszerűbb</span><h3>Growth</h3><p class="who">Havi keret 300 000 – 1 000 000 Ft</p><div class="pr">159 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 219 000 Ft</p><ul><li>Google Ads + Meta együtt</li><li>Legfeljebb 5 kampány, remarketinggel</li><li>Hirdetésszöveg + kreatívok Metára</li><li>Hirdetések és landing oldalak A/B tesztje</li><li>Heti optimalizálás</li><li>Havi riport + 30 perces átbeszélés</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv" id="t-scale"><h3>Scale</h3><p class="who">Havi keret 1 000 000 – 2 500 000 Ft</p><div class="pr">249 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 389 000 Ft</p><ul><li>Google Ads + Meta Ads</li><li>Korlátlan kampány, teljes funnel</li><li>Havi kreatívtesztek</li><li>Élő riport-dashboard</li><li>Heti több optimalizálás</li><li>Havi stratégiai hívás + negyedéves terv</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article></div>
-    <p class="p-above rv">Havonta 2 500 000 Ft felett költesz? A kezelési díj a hirdetési költés 10%-a (a piaci sáv 10–20%).</p>
+    <div class="sec-h rv"><h2>Havi <b>csomagok</b></h2><p>Végleges havi kezelési díjak a havi hirdetési kereted alapján. Alanyi adómentes vagyok, ezért ÁFA nem jön hozzá. A hirdetési költséget közvetlenül a Google-nek vagy a Metának fizeted.</p></div>
+    <div class="p-tiers"><article class="p-t rv" id="t-start"><h3>Start</h3><p class="who">Havi hirdetési keret 300 000 Ft-ig</p><div class="pr">89 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 99 000 Ft</p><ul><li>1 platform: Google Ads vagy Meta</li><li>Legfeljebb 2 kampány</li><li>Konverziómérés beállítása (GA4, pixel)</li><li>Kulcsszó- / közönségkutatás</li><li>Optimalizálás kéthetente</li><li>Havi riport</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv pop" id="t-growth"><span class="bdg">Legnépszerűbb</span><h3>Growth</h3><p class="who">Havi keret 300 000 – 1 000 000 Ft</p><div class="pr">159 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 219 000 Ft</p><ul><li>Google Ads + Meta együtt</li><li>Legfeljebb 5 kampány, remarketinggel</li><li>Hirdetésszöveg + kreatívok Metára</li><li>Hirdetések és landing oldalak A/B tesztje</li><li>Heti optimalizálás</li><li>Havi riport + 30 perces átbeszélés</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article><article class="p-t rv" id="t-scale"><h3>Scale</h3><p class="who">Havi keret 1 000 000 – 2 500 000 Ft</p><div class="pr">249 000 Ft</div><span class="per">/ hó, ÁFA nélkül</span><p class="su">+ Egyszeri beállítás: 389 000 Ft</p><ul><li>Google Ads + Meta Ads</li><li>Korlátlan kampány, teljes funnel</li><li>Havi kreatívtesztek</li><li>Élő riport-dashboard</li><li>Heti több optimalizálás</li><li>Havi stratégiai hívás + negyedéves terv</li></ul><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">Ezt választom →</a></article></div>
+    <p class="p-above rv">Havonta 2 500 000 Ft felett költesz? A kezelési díj a hirdetési költés 10%-a (a piaci sáv 10–20%).</p>
     <div class="sec-h rv" style="margin-top:clamp(56px,7vw,96px)"><h2>Minden csomagban <b>benne van</b></h2></div>
-    <div class="p-inc"><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🎯</i><b>Először a mérés</b><span>Egy kampány sem indul el, amíg a konverziók mérése nem pontos.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🧾</i><b>A te fiókod, a te adataid</b><span>A hirdetési fiókok a te nevedre szólnak, bármikor viheted mindet.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🤖</i><b>Automatizált riportok</b><span>Az adatok maguktól futnak a riportba, így az időm az optimalizálásra megy.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">💬</i><b>Érthető riportok</b><span>Mi történt, miért, és mi a következő lépés. Szakzsargon nélkül.</span></div></div>
+    <div class="p-inc"><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🎯</i><b>Először a mérés</b><span>Egy kampány sem indul el, amíg a konverziók mérése nem pontos.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🧾</i><b>A te fiókod, a te adataid</b><span>A hirdetési fiókok a te nevedre szólnak, bármikor viheted mindet.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">🤖</i><b>Automatizált riportok</b><span>Az adatok maguktól futnak a riportba, így az időm az optimalizálásra megy.</span></div><div class="rv"><span class="stamp" aria-hidden="true">✓</span><i aria-hidden="true">💬</i><b>Érthető riportok</b><span>Mi történt, miért, és mi a következő lépés. Szakzsargon nélkül.</span></div></div>
   </div>
 </section>
 <section class="band" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv"><h2>Így <b>működik</b></h2></div>
-    <ol class="p-steps"><li class="rv"><span>01</span><b>Audit és célok</b><p>Átnézem a fiókot, a weboldalt és a mérést, és megállapodunk a célokban és a keretben.</p></li><li class="rv"><span>02</span><b>Mérés és beállítás</b><p>Először a konverziómérés (GA4, Meta pixel), utána a kampányok és a kreatívok.</p></li><li class="rv"><span>03</span><b>Indulás és tesztelés</b><p>Elindulnak a kampányok, a hirdetéseket és közönségeket egymással szemben teszteljük.</p></li><li class="rv"><span>04</span><b>Optimalizálás és riport</b><p>Csomagtól függően heti vagy kétheti optimalizálás, és havi riport a következő lépésekkel.</p></li></ol>
+    <ol class="p-steps"><li class="rv"><span>01</span><b>Audit és célok</b><p>Átnézem a fiókot, a weboldalt és a mérést, és megállapodunk a célokban és a keretben.</p></li><li class="rv"><span>02</span><b>Mérés és beállítás</b><p>Először a konverziómérés (GA4, Meta pixel), utána a kampányok és a kreatívok.</p></li><li class="rv"><span>03</span><b>Indulás és tesztelés</b><p>Elindulnak a kampányok, a hirdetéseket és közönségeket egymással szemben teszteljük.</p></li><li class="rv"><span>04</span><b>Optimalizálás és riport</b><p>Csomagtól függően heti vagy kétheti optimalizálás, és havi riport a következő lépésekkel.</p></li></ol>
     <div class="sec-h rv" style="margin-top:clamp(56px,7vw,96px)"><h2>Ki <b>mit</b> csinál</h2></div>
-    <div class="p-rs"><span class="hs" aria-hidden="true">🤝</span><div class="rv you"><h3>Te</h3><ul><li>A hirdetési költést közvetlenül a Google-nek vagy a Metának fizeted a saját kártyádról</li><li>Hozzáférést adsz a hirdetési fiókokhoz, a weboldalhoz és az analitikához</li><li>Jóváhagyod a kampánytervet és a kreatívokat</li><li>Kezeled a hirdetésekből érkező érdeklődőket és eladásokat</li></ul></div><div class="rv me"><h3>Én</h3><ul><li>Stratégia, kampánystruktúra, kulcsszó- vagy közönségkutatás</li><li>Konverziómérés beállítása és ellenőrzése</li><li>Hirdetésszöveg és kreatívok Metára (Growth és Scale)</li><li>Optimalizálás, tesztelés és havi riport</li></ul></div></div>
-    <div class="p-cost rv"><h3>Két külön költség, mindig átláthatóan</h3><div><p class="c0"><i aria-hidden="true">💳</i><b>Hirdetési költés</b>Közvetlenül te fizeted a Google-nek vagy a Metának. Te döntöd el a keretet, és minden forint hirdetésre megy.</p><span class="pl" aria-hidden="true">+</span><p class="c1"><i aria-hidden="true">🧾</i><b>Kezelési díjam</b>Fix havidíj a keretszinted alapján, én számlázom. 2 500 000 Ft alatt nincs rejtett százalék.</p></div></div>
+    <div class="p-rs"><span class="hs" aria-hidden="true">🤝</span><div class="rv you"><h3>Te</h3><ul><li>A hirdetési költést közvetlenül a Google-nek vagy a Metának fizeted a saját kártyádról</li><li>Hozzáférést adsz a hirdetési fiókokhoz, a weboldalhoz és az analitikához</li><li>Jóváhagyod a kampánytervet és a kreatívokat</li><li>Kezeled a hirdetésekből érkező érdeklődőket és eladásokat</li></ul></div><div class="rv me"><h3>Én</h3><ul><li>Stratégia, kampánystruktúra, kulcsszó- vagy közönségkutatás</li><li>Konverziómérés beállítása és ellenőrzése</li><li>Hirdetésszöveg és kreatívok Metára (Growth és Scale)</li><li>Optimalizálás, tesztelés és havi riport</li></ul></div></div>
+    <div class="p-cost rv"><h3>Két külön költség, mindig átláthatóan</h3><div><p class="c0"><i aria-hidden="true">💳</i><b>Hirdetési költés</b>Közvetlenül te fizeted a Google-nek vagy a Metának. Te döntöd el a keretet, és minden forint hirdetésre megy.</p><span class="pl" aria-hidden="true">+</span><p class="c1"><i aria-hidden="true">🧾</i><b>Kezelési díjam</b>Fix havidíj a keretszinted alapján, én számlázom. 2 500 000 Ft alatt nincs rejtett százalék.</p></div></div>
   </div>
 </section>
 <section class="band" id="proof" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv"><h2>Miért <b>velem</b></h2></div>
-    <div class="p-pf"><div class="rv ic"><i aria-hidden="true">🧠</i><strong>Marketing, nem csak hirdetés</strong><span>A hirdetéseket az ajánlatoddal, a landing oldallal és a tartalmaiddal együtt tervezem, nem elszigetelten.</span></div><div class="rv ic"><i aria-hidden="true">🏢</i><strong>Ügynökségi és belsős tapasztalat</strong><span>Marketing manager a Beasy Marketing Agencynél, és 2020 óta 15+ márka.</span></div><div class="rv ic"><i aria-hidden="true">🛠️</i><strong>Az eszközeim nap mint nap</strong><span>Google Ads, Meta Business Suite, Google Analytics 4 és Search Console.</span></div></div>
+    <div class="p-pf"><div class="rv ic"><i aria-hidden="true">🧠</i><strong>Marketing, nem csak hirdetés</strong><span>A hirdetéseket az ajánlatoddal, a landing oldallal és a tartalmaiddal együtt tervezem, nem elszigetelten.</span></div><div class="rv ic"><i aria-hidden="true">🏢</i><strong>Ügynökségi és belsős tapasztalat</strong><span>Marketing manager a Beasy Marketing Agencynél, és 2020 óta 15+ márka.</span></div><div class="rv ic"><i aria-hidden="true">🛠️</i><strong>Az eszközeim nap mint nap</strong><span>Google Ads, Meta Business Suite, Google Analytics 4 és Search Console.</span></div></div>
     
-    <p class="p-note rv">A hirdetési eredmény a piacodtól, az ajánlatodtól, a weboldaladtól és a keretedtől függ, ezért nem garantálok számokat. Az audit után reális tervet kapsz.</p>
+    <p class="p-note rv">A hirdetési eredmény a piacodtól, az ajánlatodtól, a weboldaladtól és a keretedtől függ, ezért nem garantálok számokat. Az audit után reális tervet kapsz.</p>
   </div>
 </section>
 <section class="band" id="extras" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv"><h2>Kiegészítők és <b>egyszeri munkák</b></h2></div>
-    <div class="p-ex"><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>PPC fiók audit</b><span>A meglévő kampányaid átnézése, rangsorolt javítási listával.</span><strong>69 000 Ft-tól</strong></div><div class="rv tag t1"><i class="hole" aria-hidden="true"></i><b>Csak mérés beállítása</b><span>GA4, Meta pixel és konverziós események, végig tesztelve.</span><strong>59 000 Ft-tól</strong></div><div class="rv tag t2"><i class="hole" aria-hidden="true"></i><b>Landing oldal átnézése</b><span>Mi akadályozza a konverziót, és hogyan javítsuk.</span><strong>39 000 Ft-tól</strong></div><div class="rv tag t3"><i class="hole" aria-hidden="true"></i><b>Óradíjas tanácsadás</b><span>Csapatoktatás, második vélemény, bármi, ami nem fér a csomagba.</span><strong>12 000 Ft / óra</strong></div></div>
+    <div class="p-ex"><div class="rv tag t0"><i class="hole" aria-hidden="true"></i><b>PPC-fiók átvilágítása</b><span>A meglévő kampányaid átnézése, rangsorolt javítási listával.</span><strong>69 000 Ft-tól</strong></div><div class="rv tag t1"><i class="hole" aria-hidden="true"></i><b>Csak mérés beállítása</b><span>GA4, Meta pixel és konverziós események, végig tesztelve.</span><strong>59 000 Ft-tól</strong></div><div class="rv tag t2"><i class="hole" aria-hidden="true"></i><b>Landing oldal átnézése</b><span>Mi akadályozza a konverziót, és hogyan javítsuk.</span><strong>39 000 Ft-tól</strong></div><div class="rv tag t3"><i class="hole" aria-hidden="true"></i><b>Óradíjas tanácsadás</b><span>Csapatoktatás, második vélemény, bármi, ami nem fér a csomagba.</span><strong>12 000 Ft / óra</strong></div></div>
   </div>
 </section>
 <section class="band" id="faq" style="padding-top:0;padding-bottom:clamp(80px,9vw,136px)">
   <div class="wrap">
     <div class="p-fq">
-      <div class="fql rv"><div class="sec-h"><h2>Jó <b>tudni</b></h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>Maradt kérdésed?</b><p>Kérdezz bátran, érthetően válaszolok.</p><a class="pill" href="#contact">Kérdezek →</a></div></div>
-      <div class="p-faq"><details class="rv"><summary><span class="qn" aria-hidden="true">01</span><span class="qt">Garantálsz eredményt?</span></summary><p>Nem. Aki a fiók megnézése előtt eredményt garantál, az csak tippel. Amit garantálok: átlátható munka, pontos mérés és rendszeres optimalizálás.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">02</span><span class="qt">Át tudsz venni egy meglévő fiókot?</span></summary><p>Igen. Audittal kezdek, megtartom, ami működik, és lépésenként javítom a többit.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">03</span><span class="qt">Benne van a hirdetési költség?</span></summary><p>Nem. A Google vagy a Meta közvetlenül a kártyádat terheli. Az én díjam csak a kezelést fedi.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">04</span><span class="qt">Hogyan dől el a csomag?</span></summary><p>A havi hirdetési kereted alapján. Ha nő a keret, a következő hónaptól lépünk szintet.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">05</span><span class="qt">Van minimális időtartam?</span></summary><p>Nincs. A hirdetéskezelés havonta, 30 napos felmondással működik.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">06</span><span class="qt">Jön az árakra ÁFA?</span></summary><p>Nem. Alanyi adómentes vagyok, így a feltüntetett ár a végösszeg, ennyit fizetsz.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">07</span><span class="qt">Mekkora keret kell?</span></summary><p>A legtöbb helyi szolgáltatónál havi legalább 150 000 Ft-tal van értelme tesztelni. Őszintén megmondom, ha még korai a hirdetés.</p></details></div>
+      <div class="fql rv"><div class="sec-h"><h2>Jó <b>tudni</b></h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>Maradt kérdésed?</b><p>Kérdezz bátran, érthetően válaszolok.</p><a class="pill" href="#contact">Kérdezz bátran →</a></div></div>
+      <div class="p-faq"><details class="rv"><summary><span class="qn" aria-hidden="true">01</span><span class="qt">Garantálsz eredményt?</span></summary><p>Nem. Aki a fiók megnézése előtt eredményt garantál, az csak tippel. Amit garantálok: átlátható munka, pontos mérés és rendszeres optimalizálás.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">02</span><span class="qt">Át tudsz venni egy meglévő fiókot?</span></summary><p>Igen. Audittal kezdek, megtartom, ami működik, és lépésenként javítom a többit.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">03</span><span class="qt">Benne van a hirdetési költség?</span></summary><p>Nem. A Google vagy a Meta közvetlenül a kártyádat terheli. Az én díjam csak a kezelést fedi.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">04</span><span class="qt">Hogyan dől el a csomag?</span></summary><p>A havi hirdetési kereted alapján. Ha nő a keret, a következő hónaptól lépünk szintet.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">05</span><span class="qt">Van minimális időtartam?</span></summary><p>Nincs. A hirdetéskezelés havonta, 30 napos felmondással működik.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">06</span><span class="qt">Jön az árakra ÁFA?</span></summary><p>Nem. Alanyi adómentes vagyok, így a feltüntetett ár a végösszeg, ennyit fizetsz.</p></details><details class="rv"><summary><span class="qn" aria-hidden="true">07</span><span class="qt">Mekkora keret kell?</span></summary><p>A legtöbb helyi szolgáltatónál havi legalább 150 000 Ft-tal van értelme tesztelni. Őszintén megmondom, ha még korai a hirdetés.</p></details></div>
     </div>
   </div>
 </section>
 <section class="band p-cta" id="contact">
   <div class="blobs" aria-hidden="true"><div class="blob b4" style="opacity:.5"></div></div>
   <div class="wrap">
-    <div><h2>Nézzük át <b>együtt</b> a hirdetéseidet</h2><p>Küldd el, mennyit költesz most és mit vársz tőle. Átnézem, és őszintén megmondom, mit változtatnék.</p><a class="sib" href="kozossegi-media.html">Közösségi média kezelés →</a></div>
+    <div><h2>Nézzük át <b>együtt</b> a hirdetéseidet</h2><p>Küldd el, mennyit költesz most és mit vársz tőle. Átnézem, és őszintén megmondom, mit változtatnék.</p><a class="sib" href="kozossegi-media.html">Közösségi média kezelés →</a></div>
     <div class="bt"><a class="pill" href="https://calendly.com/contentpoet/meeting" target="_blank" rel="noopener">15 perces hívás foglalása →</a><a class="pill gh" href="szolgaltatasok.html#contact">Üzenet küldése</a></div>
   </div>
 </section>

@@ -462,7 +462,7 @@ def page(L):
     <div class="s-pk rv"><div class="pkh"><span class="pke">{e(L['pk_eye'])}</span><h3>{L['pk_h']}</h3><span class="pks">⚖️ {e(L['pk_sub'])}</span></div><div class="pkg">{''.join(f'<a class="pkc c{i}" href="{h}"><span class="ic" aria-hidden="true">{ic}</span><b class="nm">{e(n)}</b><span class="ds">{e(d)}</span><span class="pr">{f'<small>{e(fr)}</small>' if fr else ''}<strong>{e(p)}</strong><small>{e(per)}</small></span><span class="go">{e(go)} <i aria-hidden="true">→</i></span></a>' for i,(h,ic,n,d,fr,p,per,go) in enumerate(L['pkc']))}</div></div>
     <h3 class="s-wh rv">{e(L['wy_h'])}</h3>
     <div class="s-ways">{ways}</div>
-    <figure class="kudos s-kud rv"><span class="lbl">{e(L['kud_lbl'])}</span><blockquote>{''.join(f'<p>{p}</p>' for p in L['kud'])}</blockquote><footer><div class="av" aria-hidden="true">KA</div><div><b>Khaled Adel</b><span>{e(L['kud_who'])} · <a href="https://bltdifferent.com" target="_blank" rel="noopener">bltdifferent.com</a></span></div></footer></figure>
+    <figure class="kudos s-kud rv"><span class="lbl">{e(L['kud_lbl'])}</span><blockquote lang="en">{''.join(f'<p>{p}</p>' for p in L['kud'])}</blockquote><footer><div class="av" aria-hidden="true">KA</div><div><b>Khaled Adel</b><span>{e(L['kud_who'])} · <a href="https://bltdifferent.com" target="_blank" rel="noopener">bltdifferent.com</a></span></div></footer></figure>
   </div>
 </section>
 
@@ -486,7 +486,7 @@ def page(L):
         </div>
         <div class="row">
           <label>{e(L['f_co'])}<input name="co" autocomplete="organization"></label>
-          <label>{e(L['f_web'])}<small>({e(L['opt'])})</small><input name="web" type="url" inputmode="url" placeholder="https://"></label>
+          <label>{e(L['f_web'])} <small>({e(L['opt'])})</small><input name="web" type="url" inputmode="url" placeholder="https://"></label>
         </div>
         <label>{e(L['f_biz'])} *<textarea name="biz" required placeholder="{e(L['f_biz_ph'])}"></textarea></label>
         <label>{e(L['f_ch'])}<textarea name="ch" placeholder="{e(L['f_ch_ph'])}"></textarea></label>

@@ -843,6 +843,74 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
  .s-hero h1{text-wrap:balance}
 }
 .s-mq{margin-left:0!important;margin-right:0!important;transform:skewY(-1.6deg)!important}
+
+/* nav: never compress or overlap (long HU labels) */
+nav.glass .logo,#navl a,.nav-r>*{flex-shrink:0}
+nav.glass .logo{overflow:visible}
+.nav-r .sbtn:has(~.qa) .st,.nav-r .sbtn:has(~.qa) kbd{display:none!important}
+.nav-r .sbtn:has(~.qa){width:44px;padding:0;justify-content:center}
+@media (min-width:1600px){nav.glass{width:min(1480px,calc(100% - 48px))}}
+
+@media (min-width:1181px){nav.glass{width:min(1480px,calc(100% - 32px))}}
+@media (min-width:1181px) and (max-width:1599px){html[lang=hu] #navl{gap:2px!important}html[lang=hu] #navl a{padding-inline:9px!important}html[lang=hu] nav.glass{padding-left:18px}}
+
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] .nav-r{gap:6px!important}html[lang=hu] .nav-r>.pill{padding-inline:15px!important}html[lang=hu] #navl a{padding-inline:7px!important}html[lang=hu] .nav-r .qa a{padding-inline:9px!important}}
+@media (min-width:1181px) and (max-width:1439px){html[lang=hu] #navl a{font-size:14px!important;padding-inline:6px!important}}
+
+/*HU*/
+/* Hungarian typography: natural hyphenation in running text, balanced headings, no mid-word breaks in display type */
+:lang(hu) body{overflow-wrap:break-word}
+/* hyphenation only inside narrow tiles, where a long compound would otherwise spill */
+:lang(hu) :is(.tstats span,.medal span,.cloth span,.badge .top span,.pbi b,.stats small,.tr .t b,.tag){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) h5,:lang(hu) .pill,:lang(hu) nav a,:lang(hu) .sec-h *,:lang(hu) h1 *,:lang(hu) h2 *,:lang(hu) h3 *{-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) h1,:lang(hu) h2,:lang(hu) h3,:lang(hu) h4,:lang(hu) summary,:lang(hu) summary>span,:lang(hu) .smp b,:lang(hu) .oc-a h3{text-wrap:balance}
+:lang(hu) p,:lang(hu) dd,:lang(hu) li{text-wrap:pretty}
+/* outlined / uppercase display type: room for Ő Ű accents */
+:lang(hu) .hero h1,:lang(hu) .s-hero h1,:lang(hu) .p-hero h1{line-height:.94;padding-top:.04em}
+:lang(hu) .sec-h h2{line-height:1.04}
+/* languages list: “Anyanyelv” is longer than “Native” */
+:lang(hu) .lang{grid-template-columns:96px minmax(0,1fr) auto}
+/* hero stats: Hungarian labels need two columns on phones */
+:lang(hu) .hero .stats small{letter-spacing:.02em!important}
+@media (max-width:767px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important;padding:18px 8px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+ :lang(hu) .hero .stats small{font-size:10px!important}
+}
+@media (min-width:901px) and (max-width:1279px){
+ :lang(hu) .hero .stats,:lang(hu) .hero .wrap>.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:16px!important}
+ :lang(hu) .hero .stats>div:nth-child(3){border-left:0!important}
+}
+@media (max-width:900px){.bizpath .bz{white-space:normal!important;font-size:14.5px!important}}
+/* services: problem cards and long service names */
+@media (max-width:767px){
+ :lang(hu) .pbi b{font-size:14.5px;line-height:1.25}
+ :lang(hu) .s-card h3{font-size:min(26px,7.4vw)}
+}
+@media (max-width:480px){:lang(hu) :is(.tr .t p,.smp.one span){-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+@media (max-width:900px){.hero .bizpath{width:100%;max-width:560px}}
+
+:lang(hu) .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+:lang(hu) .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+:lang(hu) .tstats b{min-width:22px;font-size:28px}
+:lang(hu) .tstats span{margin-top:0;font-size:13.5px;-webkit-hyphens:manual;hyphens:manual}
+:lang(hu) .cloth span{-webkit-hyphens:manual;hyphens:manual}
+@media (max-width:480px){:lang(hu) .cloth span{font-size:13.5px}}
+
+@media (min-width:901px){:lang(hu) .hero h1{font-size:clamp(54px,6.4vw,110px)!important}:lang(hu) .hero h1>span:first-child{white-space:nowrap}}
+
+:lang(hu) .cta h2{font-size:clamp(56px,7vw,112px)}
+@media (max-width:767px){:lang(hu) .cta h2{font-size:min(17vw,84px)}}
+:lang(hu) .pbi span,:lang(hu) .pbi p{text-wrap:pretty}
+
+@media (max-width:767px){
+ .tstats{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .tstats div{display:flex;align-items:center;gap:12px;padding:10px 14px}
+ .tstats b{min-width:22px;font-size:28px}
+ .tstats span{margin-top:0;font-size:13.5px}
+ :is(.medal span,.tr .t b,.tr .t p,.web .inf b){-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+}
+/*/HU*/
 /*/MOB*/
 
 
@@ -1447,7 +1515,7 @@ nav ul .mqa{display:none}
   <div class="wrap">
     <div class="sec-h rv"><h2>Proof, <b>not promises</b></h2></div>
     <div class="p-pf"><div class="rv"><b>3×</b><span>Dibook: site traffic tripled in four months, as a one-person marketing team</span></div><div class="rv"><b>310K</b><span>Pinterest impressions in 100 days, against a target of 10,000</span></div><div class="rv"><b>15+</b><span>brands managed since 2020, from e-commerce to events and travel</span></div></div>
-    <blockquote class="p-q rv"><span class="qm" aria-hidden="true">“</span><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” I can’t think of anyone I’d rather have in my corner than Reka.</p><cite>Khaled Adel, teammate at WebOrigo</cite></blockquote>
+    <blockquote class="p-q rv" lang="en"><span class="qm" aria-hidden="true">“</span><p>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” I can’t think of anyone I’d rather have in my corner than Reka.</p><cite>Khaled Adel, teammate at WebOrigo</cite></blockquote>
     <p class="p-note rv">Results depend on your market, offer and budget. I share realistic expectations after the first call.</p>
   </div>
 </section>

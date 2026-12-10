@@ -314,7 +314,7 @@ def page(L,TIERS,kind):
   <div class="wrap">
     <div class="sec-h rv"><h2>{L['pf_h']}</h2></div>
     <div class="p-pf">{''.join((f'<div class="rv"><b>{e(x[0])}</b><span>{e(x[1])}</span></div>' if len(x)==2 else f'<div class="rv ic"><i aria-hidden="true">{x[0]}</i><strong>{e(x[1])}</strong><span>{e(x[2])}</span></div>') for x in L['pf'])}</div>
-    {f'<blockquote class="p-q rv"><span class="qm" aria-hidden="true">“</span><p>{e(L["kud"])}</p><cite>{e(L["kud_who"])}</cite></blockquote>' if L.get('kud') else ''}
+    {f'<blockquote class="p-q rv" lang="en"><span class="qm" aria-hidden="true">“</span><p>{e(L["kud"])}</p><cite>{e(L["kud_who"])}</cite></blockquote>' if L.get('kud') else ''}
     <p class="p-note rv">{e(L['pf_note'])}</p>
   </div>
 </section>
@@ -327,7 +327,7 @@ def page(L,TIERS,kind):
 <section class="band" id="faq" style="padding-top:0;padding-bottom:clamp(80px,9vw,136px)">
   <div class="wrap">
     <div class="p-fq">
-      <div class="fql rv"><div class="sec-h"><h2>{L['faq_h']}</h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>{'Still have a question?' if lang=='en' else 'Maradt kérdésed?'}</b><p>{'Ask me directly, and I will answer in plain words.' if lang=='en' else 'Kérdezz bátran, érthetően válaszolok.'}</p><a class="pill" href="#contact">{'Ask me' if lang=='en' else 'Kérdezek'} →</a></div></div>
+      <div class="fql rv"><div class="sec-h"><h2>{L['faq_h']}</h2></div><div class="fqc"><span class="em" aria-hidden="true">💬</span><b>{'Still have a question?' if lang=='en' else 'Maradt kérdésed?'}</b><p>{'Ask me directly, and I will answer in plain words.' if lang=='en' else 'Kérdezz bátran, érthetően válaszolok.'}</p><a class="pill" href="#contact">{'Ask me' if lang=='en' else 'Kérdezz bátran'} →</a></div></div>
       <div class="p-faq">{faq}</div>
     </div>
   </div>
