@@ -150,3 +150,29 @@ PPC['hu'].update(pf=[('🧠','Marketing, nem csak hirdetés','A hirdetéseket az
 for L in (PPC['en'],PPC['hu']):
   L['steps']=[(a,b.replace(' (GA4, Tag Manager, Meta pixel)',' (GA4, Meta pixel)')) for a,b in L['steps']]
   L['extras']=[(a,b,c.replace('GA4, Google Tag Manager, Meta pixel and conversions','GA4, Meta pixel and conversion events').replace('GA4, Google Tag Manager, Meta pixel és konverziók','GA4, Meta pixel és konverziós események')) for a,b,c in L['extras']]
+
+# ===== HU copy pass 2026-12-10 =====
+_tf=lambda t:{k:(v[0],v[1].replace('akik','amelyek').replace('akiknél','amelyeknél').replace('két platformon akarnak nőni','két platformon szeretnének növekedni'),*v[2:]) for k,v in t.items()}
+SMM['hu']['tiers']=_tf(SMM['hu']['tiers'])
+SMM['hu']['tiers']={k:(v[0],v[1].replace('amelyeknél','amelyeknél'),*v[2:]) for k,v in SMM['hu']['tiers'].items()}
+SMM['hu'].update(
+ title='Közösségimédia-kezelés: árak és csomagok · Tóth Réka, Content Poet',
+ desc='Közösségimédia-kezelés kisvállalkozásoknak havi 79 000 Ft-tól: tartalomterv, szövegírás, design, közösségkezelés és havi riport Facebookon, Instagramon, TikTokon és LinkedInen. A hazai piaci átlaghoz igazított árak.',
+ eye='Közösségimédia-kezelés',
+ sub='Megtervezem és megírom a posztokat, elkészítem a vizuálokat, közzéteszem őket, és havonta riportot küldök. Így a közösségi médiád minden héten működik, és nem a te idődet viszi el. 2020 óta több mint 15 márkával dolgoztam, az áraim a hazai piaci átlaghoz igazodnak.',
+ cta1='Ingyenes 15 perces egyeztetés',cta2='Megnézem a csomagokat',ct1='Egyeztessünk 15 percben',ct2='Írok egy üzenetet',
+ inc=[('🎨','Design a márkád stílusában','10 éve dolgozom naponta Canvában, így minden poszt egységes arculatot kap.'),('✍️','Szöveg magyarul és angolul','Marketinges írja, nem fordító.'),('⚙️','Automatizálva, ahol érdemes','Az ütemezés és a riport rendszerben fut, így az időm a tartalomra jut.'),('📈','Átlátható számok','Mindig látod, mit posztoltunk, és mit hozott.')],
+ steps=[('Indító megbeszélés','45 perc a vállalkozásodról, az ügyfeleidről, az ajánlatodról és a céljaidról.')]+SMM['hu']['steps'][1:],
+ pf=[('3×','Dibook: háromszoros weboldalforgalom négy hónap alatt, egyszemélyes marketingcsapatként'),('310K','Pinterest-megjelenés 100 nap alatt, 10 000-es cél mellett'),('15+','márka 2020 óta, az e-kereskedelemtől a rendezvényeken át az utazásig')],
+)
+SMM['hu']['faq']=[(q.replace('Jön az árakra ÁFA?','Hozzájön az árakhoz az ÁFA?'),a.replace('Egy 45 perces kickoff','Egy 45 perces indító megbeszélés')) for q,a in SMM['hu']['faq']]
+PPC['hu']['tiers']={k:(v[0],v[1],[f.replace('Kulcsszó- / közönségkutatás','Kulcsszó- vagy közönségkutatás').replace('Korlátlan kampány, teljes funnel','Korlátlan kampány a teljes értékesítési tölcséren').replace('Heti több optimalizálás','Hetente többszöri optimalizálás') for f in v[2]],v[3]) for k,v in PPC['hu']['tiers'].items()}
+PPC['hu'].update(
+ desc='Google Ads- és Meta-hirdetéskezelés kisvállalkozásoknak havi 89 000 Ft-tól: beállítás, konverziómérés, optimalizálás és érthető riportok. A hazai piaci átlaghoz igazított árak.',
+ sib_lbl='Közösségimédia-kezelés →',
+ tag='Google Ads- és Meta-hirdetések, megtervezve, mérve és hetente optimalizálva.',
+ cta1='Ingyenes 15 perces egyeztetés',cta2='Megnézem a csomagokat',ct1='Egyeztessünk 15 percben',ct2='Írok egy üzenetet',
+ pf=[('🧠','Marketing, nem csak hirdetés','A hirdetéseket az ajánlatoddal, a landing oldallal és a tartalmaiddal együtt tervezem, nem elszigetelten.'),('🏢','Ügynökségi és belsős tapasztalat','Marketingmenedzser voltam a Beasy Marketing Agencynél, és 2020 óta több mint 15 márkával dolgoztam.'),('🛠️','Az eszközeim nap mint nap','Google Ads, Meta Business Suite, Google Analytics 4 és Search Console.')],
+)
+PPC['hu']['extras']=[(a.replace('Csak mérés beállítása','Csak a mérés beállítása'),b,c) for a,b,c in PPC['hu']['extras']]
+PPC['hu']['faq']=[(q.replace('Jön az árakra ÁFA?','Hozzájön az árakhoz az ÁFA?').replace('Mekkora keret kell?','Mekkora hirdetési keret kell?'),a.replace('a következő hónaptól lépünk szintet.','a következő hónaptól magasabb csomagra váltunk.')) for q,a in PPC['hu']['faq']]

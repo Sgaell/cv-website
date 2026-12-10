@@ -43,11 +43,11 @@ PAGES={
  'index.html':dict(title='Réka Tóth · Marketing, Project &amp; Event Manager | Content Poet',
   desc='Réka Tóth (Content Poet): marketer, project and event manager from Hungary. Social media, content, AI automation, rallies and events. Open to full-time or freelance work.',
   url=SITE,lang='en',locale='en_US'),
- 'hu.html':dict(title='Tóth Réka · Marketing, projekt- és rendezvényszervezés | Content Poet',
-  desc='Tóth Réka (Content Poet): marketinges, projekt- és rendezvényszervező. Social media, tartalom, AI automatizálás, rallyk és rendezvények. Nyitott teljes állásra és szabadúszó munkára.',
+ 'hu.html':dict(title='Tóth Réka · Marketing- és projektmenedzser, automatizáció | Content Poet',
+  desc='Tóth Réka (Content Poet) marketing- és projektmenedzser: marketingstratégia, social media, PPC, rendezvényszervezés és AI-alapú automatizáció. 6 év, 15+ márka. Nyitott főállásra és szabadúszó együttműködésre.',
   url=SITE+'hu.html',lang='hu',locale='hu_HU'),
 }
-H1={'index.html':'<span class="vh">Réka Tóth, marketing, project and event manager: </span>','hu.html':'<span class="vh">Tóth Réka, marketing-, projekt- és rendezvényszervező: </span>'}
+H1={'index.html':'<span class="vh">Réka Tóth, marketing, project and event manager: </span>','hu.html':'<span class="vh">Tóth Réka, marketing- és projektmenedzser: </span>'}
 VH='.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}'
 def main_page(t,name):
   p=PAGES[name]
