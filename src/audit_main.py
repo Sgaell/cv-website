@@ -78,7 +78,8 @@ def run(path,lang):
   # JS guards
   for k in ['also','whylist','salary','ways']: t=t.replace("$('%s').innerHTML="%k,"($('%s')||{}).innerHTML="%k)
   t=t.replace('<span>Anything creative</span>','<span>Creative roles</span>').replace('<span>Bármi kreatív</span>','<span>Kreatív szerepkörök</span>')
-  t=t.replace('<!-- HU switch hidden for now: <a class="lsw" href="hu.html" hreflang="hu" lang="hu" aria-label="Magyar verzió">HU</a> -->','<a class="lsw" href="hu.html" hreflang="hu" lang="hu" aria-label="Magyar verzió">HU</a>')
+  # HU version switched off (Dec 2026): keep the switch hidden.
+  # t=t.replace('<!-- HU switch hidden for now: <a class="lsw" href="hu.html" hreflang="hu" lang="hu" aria-label="Magyar verzió">HU</a> -->','<a class="lsw" href="hu.html" hreflang="hu" lang="hu" aria-label="Magyar verzió">HU</a>')
   open(path,'w').write(t)
   print(path,'ok')
 run('template.html','en');run('template_hu.html','hu')

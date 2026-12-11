@@ -2,6 +2,9 @@
 
 Réka Tóth's personal site (CV + business services), static HTML.
 
+## Hungarian version: switched off (Dec 2026)
+Only the English site is live. `hu.html`, `szolgaltatasok.html`, `kozossegi-media.html` and `hirdeteskezeles.html` are now redirects to their English pages, the HU switch is hidden and the sitemap lists English pages only. The Hungarian sources (`src/template_hu.html`, the `hu` copy in `svc_copy.py` / `price_copy.py`) are kept; to switch back, restore the four pages from git history and unhide the switch.
+
 ## Live files (repo root)
 - `index.html` / `hu.html`: main page EN / HU
 - `services.html` / `szolgaltatasok.html`: business services EN / HU

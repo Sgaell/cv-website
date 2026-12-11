@@ -380,7 +380,7 @@ def page(L):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(L['title'])}</title>
 <meta name="description" content="{e(L['desc'])}">
-<link rel="alternate" hreflang="{'hu' if L['lang']=='en' else 'en'}" href="{L['other']}">
+{'' if L['lang']=='en' else '<link rel="alternate" hreflang="en" href="'+L['other']+'">'}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 {st}
@@ -395,7 +395,7 @@ def page(L):
   <ul id="navl">{nav}</ul>
   <div class="nav-r">
     <a class="pill back" href="index.html">{e(L['back'])}</a>
-    <a class="lsw" href="{L['other']}" hreflang="{'hu' if L['lang']=='en' else 'en'}" aria-label="{e(L['other_aria'])}">{L['other_lbl']}</a>
+    {'<!-- HU switch hidden for now -->' if L['lang']=='en' else '<a class="lsw" href="'+L['other']+'" hreflang="en" aria-label="'+e(L['other_aria'])+'">'+L['other_lbl']+'</a>'}
     {QA}
     <a class="pill rose" href="#contact">{e(L['navcta'])}</a>
     <button class="burger" id="burger" type="button" aria-label="{e(L['menu_open'])}" aria-expanded="false" aria-controls="navl"><i></i><i></i></button>

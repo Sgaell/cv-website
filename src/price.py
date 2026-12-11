@@ -240,7 +240,7 @@ def page(L,TIERS,kind):
 <meta name="description" content="{e(L['desc'])}">
 <meta name="author" content="Réka Tóth"><meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="{lang}" href="{url}"><link rel="alternate" hreflang="{'hu' if lang=='en' else 'en'}" href="https://contentpoet.hu/{L['other']}">
+<link rel="alternate" hreflang="{lang}" href="{url}">{'' if lang=='en' else '<link rel="alternate" hreflang="en" href="https://contentpoet.hu/'+L['other']+'">'}
 <meta name="theme-color" content="#1C1C1E">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Content Poet"><meta property="og:title" content="{e(L['title'])}"><meta property="og:description" content="{e(L['desc'])}"><meta property="og:url" content="{url}"><meta property="og:image" content="https://contentpoet.hu/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
@@ -259,7 +259,7 @@ def page(L,TIERS,kind):
   <ul id="navl">{nav}</ul>
   <div class="nav-r">
     <a class="pill back" href="{L['svc']}">{'← All services' if lang=='en' else '← Összes szolgáltatás'}</a>
-    <a class="lsw" href="{L['other']}" hreflang="{'hu' if lang=='en' else 'en'}">{'HU' if lang=='en' else 'EN'}</a>
+    {'<!-- HU switch hidden for now -->' if lang=='en' else '<a class="lsw" href="'+L['other']+'" hreflang="en">EN</a>'}
     {QA}
     <a class="pill rose" href="#contact">{'Get in touch' if lang=='en' else 'Írj nekem'}</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navl"><i></i><i></i></button>

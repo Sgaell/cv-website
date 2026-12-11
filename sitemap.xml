@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://contentpoet.hu/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/hu.html"/></url>
-  <url><loc>https://contentpoet.hu/hu.html</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/hu.html"/></url>
-  <url><loc>https://contentpoet.hu/services.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/services.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/szolgaltatasok.html"/></url>
-  <url><loc>https://contentpoet.hu/szolgaltatasok.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/services.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/szolgaltatasok.html"/></url>
-  <url><loc>https://contentpoet.hu/social-media.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/social-media.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/kozossegi-media.html"/></url>
-  <url><loc>https://contentpoet.hu/kozossegi-media.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/social-media.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/kozossegi-media.html"/></url>
-  <url><loc>https://contentpoet.hu/ppc.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/ppc.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/hirdeteskezeles.html"/></url>
-  <url><loc>https://contentpoet.hu/hirdeteskezeles.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://contentpoet.hu/ppc.html"/>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://contentpoet.hu/hirdeteskezeles.html"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://contentpoet.hu/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+  <url><loc>https://contentpoet.hu/services.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://contentpoet.hu/social-media.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://contentpoet.hu/ppc.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
 </urlset>
