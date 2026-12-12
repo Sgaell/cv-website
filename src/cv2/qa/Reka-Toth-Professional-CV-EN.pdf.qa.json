@@ -79,57 +79,57 @@
   [
    "pdftotext: section reading order",
    true,
-   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+   "[327, 818, 1416, 2130, 4814, 5228, 5733, 5805, 6137]"
   ],
   [
    "pdftotext: job order and en-dash dates",
    true,
-   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+   "[2224, 2750, 2991, 3319, 3937, 4061, 4399, 4686]"
   ],
   [
    "pypdf: section reading order",
    true,
-   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+   "[327, 818, 1416, 2130, 4814, 5228, 5733, 5805, 6137]"
   ],
   [
    "pypdf: job order and en-dash dates",
    true,
-   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+   "[2224, 2750, 2991, 3319, 3937, 4061, 4399, 4686]"
   ],
   [
    "pdfminer: section reading order",
    true,
-   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+   "[327, 818, 1416, 2130, 4814, 5228, 5733, 5805, 6137]"
   ],
   [
    "pdfminer: job order and en-dash dates",
    true,
-   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+   "[2224, 2750, 2991, 3319, 3937, 4061, 4399, 4686]"
   ],
   [
    "pdfplumber: section reading order",
    true,
-   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+   "[327, 818, 1416, 2130, 4814, 5228, 5733, 5805, 6137]"
   ],
   [
    "pdfplumber: job order and en-dash dates",
    true,
-   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+   "[2224, 2750, 2991, 3319, 3937, 4061, 4399, 4686]"
   ],
   [
    "pymupdf: section reading order",
    true,
-   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+   "[327, 818, 1416, 2130, 4814, 5228, 5733, 5805, 6137]"
   ],
   [
    "pymupdf: job order and en-dash dates",
    true,
-   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+   "[2224, 2750, 2991, 3319, 3937, 4061, 4399, 4686]"
   ],
   [
    "pdftotext: word sequence matches source",
    true,
-   "ratio 0.979"
+   "ratio 0.980"
   ],
   [
    "pdftotext: no doubled words",
@@ -139,7 +139,7 @@
   [
    "pypdf: word sequence matches source",
    true,
-   "ratio 0.979"
+   "ratio 0.980"
   ],
   [
    "pypdf: no doubled words",
@@ -149,7 +149,7 @@
   [
    "pdfminer: word sequence matches source",
    true,
-   "ratio 0.979"
+   "ratio 0.980"
   ],
   [
    "pdfminer: no doubled words",
@@ -159,7 +159,7 @@
   [
    "pdfplumber: word sequence matches source",
    true,
-   "ratio 0.979"
+   "ratio 0.980"
   ],
   [
    "pdfplumber: no doubled words",
@@ -169,7 +169,7 @@
   [
    "pymupdf: word sequence matches source",
    true,
-   "ratio 0.979"
+   "ratio 0.980"
   ],
   [
    "pymupdf: no doubled words",
@@ -270,11 +270,11 @@
   "/Keywords": "Réka Tóth, CV, resume, marketing manager, project manager, marketing strategy, digital marketing, performance marketing, PPC campaign management, Meta Ads, Google Ads, social media management, content strategy, brand management, marketing automation, AI solutions, business process optimization, CRM systems, project management, data analysis, creative direction, business development, event marketing, Budapest, Hungary"
  },
  "struct": {
-  "/NonStruct": 121,
-  "/LI": 26,
-  "/Lbl": 26,
+  "/NonStruct": 122,
+  "/LI": 27,
+  "/Lbl": 27,
   "/P": 24,
-  "/L": 11,
+  "/L": 12,
   "/Art": 11,
   "/H3": 11,
   "/H2": 9,

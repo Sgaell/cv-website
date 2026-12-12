@@ -33,7 +33,7 @@ if ats:
              'Content Strategy', 'Brand Management', 'Marketing Automation', 'AI Solutions', 'Business Process Optimization',
              'CRM Systems', 'Project Management', 'Data Analysis', 'Creative Direction', 'Business Development', 'Event Marketing',
              'PROFESSIONAL SUMMARY', 'PROFESSIONAL EXPERIENCE', 'EDUCATION', 'LANGUAGES', 'TECHNICAL SKILLS',
-             'Marketing Specialist', 'Founder', 'Marketing Manager', 'Virtual Assistant', 'Junior Marketing Manager', 'Event Organiser']
+             'PR and Marketing Manager', 'Founder', 'Executive Manager', 'Virtual Assistant', 'Junior Marketing Manager', 'Event Organiser']
 for name, t in texts.items():
     n = norm(t)
     missing = [m for m in must if m not in n and m.upper() not in n]

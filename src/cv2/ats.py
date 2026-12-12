@@ -10,7 +10,7 @@ CSS = """
 @font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-600.ttf);font-weight:600}
 @font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-700.ttf);font-weight:700}
 @font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-400Italic.ttf);font-weight:400;font-style:italic}
-@page{size:A4;margin:12mm 15mm 12mm 15mm}
+@page{size:A4;margin:11mm 15mm 10mm 15mm}
 *{box-sizing:border-box}
 html{font-family:'DMSansCV',Arial,sans-serif;color:#1C1C1E;font-size:9.05pt;line-height:1.35;-webkit-print-color-adjust:exact;font-variant-ligatures:none;font-feature-settings:'liga' 0,'clig' 0}
 body{margin:0}
@@ -47,7 +47,7 @@ EN = dict(
   title='Réka Tóth: Professional CV (Marketing & Project Manager)',
   name='Réka Tóth',
   role='Marketing &amp; Project Manager',
-  focus='Digital Marketing | Performance Marketing | Marketing Automation | Event Marketing',
+  focus='Digital Marketing | PR | Performance Marketing | Marketing Automation | Event Marketing',
   contact=[
     ('Location','Hungary. Open to remote work or Budapest, Székesfehérvár, Dunaújváros'),
     ('Email','<a href="mailto:w.tothreka@outlook.hu">w.tothreka@outlook.hu</a>'),
@@ -66,28 +66,29 @@ EN = dict(
   ],
   h_comp='Core Competencies',
   comp=[
-    ('Marketing','Marketing Strategy, Digital Marketing, Content Strategy, Social Media Management, Brand Management, Copywriting (English and Hungarian), Email Marketing, Influencer Marketing, Event Marketing'),
+    ('Marketing','Marketing Strategy, Digital Marketing, Public Relations (PR), Content Strategy, Social Media Management, Brand Management, Copywriting (English and Hungarian), Email Marketing, Influencer Marketing, Event Marketing'),
     ('Performance and data','Performance Marketing, PPC Campaign Management, Google Ads, Meta Ads, Google Analytics 4, Google Search Console, SEO, Data Analysis, Reporting Dashboards'),
     ('Technology and process','Marketing Automation, AI Solutions, AI Agents, Business Process Optimization, CRM Systems, No-code App Development, WordPress'),
     ('Management','Project Management, Event Management, Creative Direction, Business Development, Partnerships, Stakeholder and Supplier Coordination'),
   ],
   h_exp='Professional Experience',
   jobs=[
-    ('Marketing Specialist (full-time)','Legend Rally, Balkan Trophy, Wenna, Routon','Jul 2025 – Present',[
-      'Manage social media and content strategy for several rally and GPS-adventure brands.',
+    ('PR and Marketing Manager','Legend Rally, Balkan Trophy, Wenna, Routon','Jul 2025 – Present',[
+      'Lead PR, social media and content strategy for several rally and GPS-adventure brands; also work as assistant to the CEO.',
       'Built and run the brand websites balkantrophy.hu, grandgt.eu and wenna.hu on WordPress.',
-      'Built a single analytics dashboard for all WordPress sites (Google Analytics and Search Console data, hourly refresh) and one content planning studio for every brand profile.',
+      'Built one analytics dashboard for all WordPress sites (Analytics and Search Console, hourly refresh) and one content planning studio for all brands.',
       'Organised events for up to 200 people over two days and the logistics of a 12-day offroad rally.']),
     ('Founder','M Event Management (meventmanagement.eu)','Nov 2026 – Present',[
-      'Designing an all-in-one event management platform for web and mobile: planning, registration, team, communication and GPS rally tools. Lead product, design and go-to-market; launch planned for spring 2027.']),
+      'Designing an all-in-one event management platform for web and mobile (planning, registration, team, communication, GPS rally tools). Lead product, design and go-to-market; launch in spring 2027.']),
     ('Founder','Along (along.hu)','Jul 2026 – Present',[
       'Conceived and launched GPS-guided walking dates for couples in Budapest, running on the Routon app. Built the concept, brand identity, bilingual copy, routes, website and partnerships from zero, including bundles, gift codes and a wedding kit.']),
     ('Self-employed Marketing Specialist','Content Poet (own business)','2020 – Present',[
       'Own the full marketing chain from strategy to reporting for 15+ brands: content, campaigns, creatives, client communication and deadlines.',
       'Plan and run paid social (Meta Ads) and Google Ads campaigns, email marketing and conversion pop-ups.',
-      'Built an own business management app (income, expenses, invoices, partners, communication) and AI agents for specific business tasks.',
+      'Built an own business management app (income, expenses, invoices, partners) and AI agents for specific business tasks.',
       'Clients include Weborigo (since Jan 2022), Zyntern (Aug 2024 – May 2025), Improwww Marketing Agency, Mark My Professor, Local Hero Tour (CIB Bank), Telemeteor, Albániamagyarul and MyFashion Debrecen.']),
-    ('Marketing Manager','Beasy Marketing Agency','Jan 2024 – May 2025',[]),
+    ('Executive Manager','Beasy Marketing Agency','Jan 2024 – May 2025',[
+      'Ran the agency end to end: marketing, client work and day-to-day operations.']),
     ('Virtual Assistant','Remote','Apr 2022 – Dec 2023',[
       'Administration, digital marketing and client support for remote clients.']),
     ('Junior Marketing Manager','Corvinus Innovation Research Centre','2021',[
@@ -124,7 +125,7 @@ EN = dict(
   h_add='Additional Information',
   add=[
     'Driving licence: category B.',
-    'Hungarian folk dancer for 24+ years; represented Hungary abroad, including an international contest in Zakopane (2017, 52 countries) and Paralia, Greece (2018).',
+    'Hungarian folk dancer for 24+ years; represented Hungary abroad (Zakopane 2017, 52 countries; Paralia, Greece 2018).',
   ],
   subject='Professional CV of Réka Tóth, marketing and project manager: digital marketing, performance marketing, marketing automation, AI solutions, project and event management.',
   keywords='Réka Tóth, CV, resume, marketing manager, project manager, marketing strategy, digital marketing, performance marketing, PPC campaign management, Meta Ads, Google Ads, social media management, content strategy, brand management, marketing automation, AI solutions, business process optimization, CRM systems, project management, data analysis, creative direction, business development, event marketing, Budapest, Hungary',

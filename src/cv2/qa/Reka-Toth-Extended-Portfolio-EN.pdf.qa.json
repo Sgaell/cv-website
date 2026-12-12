@@ -79,27 +79,27 @@
   [
    "pdftotext: section reading order",
    true,
-   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+   "[340, 1970, 3878, 5711, 6622, 8534, 10054, 12537]"
   ],
   [
    "pypdf: section reading order",
    true,
-   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+   "[340, 1970, 3878, 5711, 6622, 8534, 10054, 12537]"
   ],
   [
    "pdfminer: section reading order",
    true,
-   "[323, 1958, 3815, 5648, 6555, 8467, 9970, 12470]"
+   "[323, 1958, 3878, 5711, 6622, 8534, 10037, 12537]"
   ],
   [
    "pdfplumber: section reading order",
    true,
-   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+   "[340, 1970, 3878, 5711, 6622, 8534, 10054, 12537]"
   ],
   [
    "pymupdf: section reading order",
    true,
-   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+   "[340, 1970, 3878, 5711, 6622, 8534, 10054, 12537]"
   ],
   [
    "pdftotext: every source word present",
@@ -113,8 +113,8 @@
   ],
   [
    "pdfminer: every source word present",
-   false,
-   "hotels"
+   true,
+   ""
   ],
   [
    "pdfplumber: every source word present",
@@ -208,10 +208,9 @@
   ]
  ],
  "warn": [
-  "pypdf: adjacent repeated words (side-by-side labels): Agency,Corvinus",
-  "pdfminer: adjacent repeated words (side-by-side labels): Agency",
+  "pypdf: adjacent repeated words (side-by-side labels): Corvinus",
   "pdfplumber: adjacent repeated words (side-by-side labels): months,Content",
-  "pymupdf: adjacent repeated words (side-by-side labels): Agency,Corvinus"
+  "pymupdf: adjacent repeated words (side-by-side labels): Corvinus"
  ],
  "fonts": [
   "Anton-Regular",
@@ -228,7 +227,7 @@
   "/Keywords": "Réka Tóth, portfolio, marketing, performance marketing, case studies, event management, rally logistics, marketing automation, AI solutions, process optimization, entrepreneurship, Along, M Event Management, Content Poet, creative direction"
  },
  "struct": {
-  "/NonStruct": 569,
+  "/NonStruct": 568,
   "/P": 65,
   "/LI": 33,
   "/H3": 24,
