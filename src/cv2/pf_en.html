@@ -1,0 +1,333 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Réka Tóth: Extended Portfolio</title><meta name="author" content="Réka Tóth"><style>
+@font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-400.ttf);font-weight:400}
+@font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-500.ttf);font-weight:500}
+@font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-600.ttf);font-weight:600}
+@font-face{font-family:'DMSansCV';src:url(fonts/DMSansCV-700.ttf);font-weight:700}
+@font-face{font-family:'Anton';src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:'Serif';src:url(fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:'Serif';src:url(fonts/InstrumentSerif-Regular.ttf);font-style:normal}
+@page{size:A4;margin:0}
+:root{--ink:#1C1C1E;--paper:#F6F3EE;--rose:#D58A94;--roseD:#A9505D;--teal:#2BB5A8;--tealD:#17796F;--lilac:#B9A4F2;--peach:#F6B48F;--mint:#A8E6CF;--sun:#F7D070;--mute:#5E5E66;--line:#D9D3CA;--card:#EFEAE2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-family:'DMSansCV',Arial,sans-serif;color:var(--ink);font-size:9.3pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:manual;font-variant-ligatures:none;font-feature-settings:'liga' 0,'clig' 0}
+body{background:#777}
+a{color:inherit;text-decoration:none}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);break-after:page;page-break-after:always}
+.page:last-child{break-after:auto}
+.in{position:absolute;inset:17mm 16mm 16mm 16mm}
+.run{position:absolute;top:8.5mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7pt;color:var(--mute);border-bottom:.5pt solid var(--line);padding-bottom:2mm}
+.run b{font-weight:600;color:var(--ink)}
+.foot{position:absolute;bottom:8mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7pt;color:var(--mute)}
+.ch{font-family:'Anton';font-size:9pt;color:var(--roseD);display:block;margin-bottom:2mm}
+h1{font-family:'Anton';font-weight:400;font-size:33pt;line-height:1.02;text-transform:uppercase}
+h1 .s{font-family:'Serif';font-style:italic;text-transform:none;font-size:1.06em;color:var(--roseD)}
+h2{font-family:'Anton';font-weight:400;font-size:14pt;line-height:1.1;text-transform:uppercase;margin-bottom:1.6mm}
+h3{font-size:9.6pt;font-weight:700;line-height:1.25}
+.lede{font-family:'Serif';font-size:15pt;line-height:1.22;color:var(--ink)}
+.k{font-size:7pt;font-weight:600;text-transform:uppercase;color:var(--mute)}
+p+p{margin-top:2mm}
+.muted{color:var(--mute)}
+.rule{border-top:.6pt solid var(--line)}
+.big{font-family:'Anton';font-weight:400;line-height:.92}
+.nw{white-space:nowrap}
+.tag{display:inline-block;font-size:7pt;font-weight:600;padding:.7mm 2.2mm;border-radius:9mm;background:var(--card);margin:0 1mm 1.2mm 0}
+.fg{position:relative}
+.fg img{display:block;width:100%;height:100%;object-fit:cover}
+.cap{font-size:6.8pt;color:var(--mute);margin-top:1.2mm;line-height:1.3}
+ul.clean{list-style:none}
+ul.dots{padding-left:3.4mm}
+ul.dots li{margin-bottom:1mm}
+ul.dots li::marker{color:var(--rose)}
+
+/* COVER */
+.cover{background:linear-gradient(180deg,#AEB1B4 0%,#B8BBBE 30%,#BBBEC1 60%,#B5B8BB 100%)}
+.cover .ph{position:absolute;left:-42mm;bottom:0;width:300mm;height:200mm;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30mm);mask-image:linear-gradient(180deg,transparent 0,#000 30mm)}
+.cover .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .top{position:absolute;top:12mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7.5pt;font-weight:600}
+.cover h1.name{position:absolute;top:20mm;left:15mm;font-size:80pt;line-height:1.0;color:var(--ink);letter-spacing:-.005em}
+.cover .tagline{position:absolute;top:82mm;left:16mm;width:120mm;font-family:'Serif';font-style:italic;font-size:19pt;line-height:1.1}
+.cover .role{position:absolute;left:16mm;bottom:72mm;width:56mm;font-family:'Anton';font-size:13pt;line-height:1.1;text-transform:uppercase}
+.cover .idx{position:absolute;left:16mm;bottom:16mm;width:56mm;font-size:7.6pt;line-height:1.7}
+.cover .idx li{display:flex;gap:2.4mm;border-top:.5pt solid rgba(28,28,30,.25)}
+.cover .idx li span{font-family:'Anton';color:var(--roseD);width:6mm}
+.cover .stamp{position:absolute;right:14mm;top:78mm;width:30mm;height:30mm;border-radius:50%;background:var(--rose);color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Anton';font-size:8.6pt;line-height:1.05;transform:rotate(-8deg);text-transform:uppercase}
+
+/* P2 positioning */
+.pos-top{display:grid;grid-template-columns:72mm 1fr;gap:9mm;margin-top:8mm}
+.pos-top .lede{font-size:21pt;line-height:1.1}
+.pos-top p{font-size:9.4pt}
+.venn{display:grid;grid-template-columns:72mm 1fr;gap:7mm;margin-top:14mm;align-items:center}
+.venn svg{width:72mm;height:72mm;display:block}
+.vw{position:relative;width:72mm;height:72mm}
+.vn,.vc{position:absolute;transform:translate(-50%,-50%);font-family:'Anton';line-height:1;text-align:center}
+.vn{font-size:10pt}
+.vc{left:50%;top:50%;color:#fff;font-size:9pt;line-height:1.15}
+.vc em{font-style:normal;color:var(--rose)}
+.int{display:grid;grid-template-columns:1fr 1fr;gap:4.4mm 6mm}
+.int div{border-top:1.2pt solid var(--c);padding-top:1.6mm}
+.int b{display:block;font-size:9.2pt;line-height:1.2;margin-bottom:.8mm}
+.int span{font-size:8.3pt;color:var(--mute);line-height:1.35;display:block}
+.figs{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,1fr);border-top:.6pt solid var(--ink)}
+.figs div{padding:3mm 2.4mm 0 0}
+.figs b{font-family:'Anton';font-weight:400;font-size:28pt;line-height:1;display:block}
+.figs span{font-size:7.2pt;color:var(--mute);line-height:1.25;display:block;margin-top:1mm}
+.pull{margin-top:15mm;display:grid;grid-template-columns:8mm 1fr;gap:2mm;align-items:start}
+.pull i{font-family:'Serif';font-size:44pt;line-height:.8;color:var(--rose)}
+.pull p{font-family:'Serif';font-style:italic;font-size:19pt;line-height:1.15}
+.look{margin-top:13mm;display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;background:var(--card);border-radius:3mm;padding:4mm 5mm}
+.look b{font-size:7pt;text-transform:uppercase;color:var(--mute);font-weight:600;display:block;margin-bottom:.8mm}
+.look span{font-size:8.6pt;line-height:1.35;display:block}
+
+/* P3 timeline */
+.tl{position:relative;margin-top:9mm;height:78mm}
+.tl .ax{position:absolute;left:30mm;right:0;top:0;height:100%}
+.tl .yr{position:absolute;top:0;bottom:0;border-left:.5pt solid var(--line)}
+.tl .yr span{position:absolute;top:-4.2mm;left:-3.5mm;font-size:6.8pt;color:var(--mute);font-weight:600}
+.tl .now{position:absolute;top:-1mm;bottom:0;border-left:1pt dashed var(--roseD)}
+.tl .now span{position:absolute;bottom:-4.4mm;left:-3mm;font-size:6.6pt;color:var(--roseD);font-weight:700}
+.tl .lane{position:absolute;left:0;width:28mm;font-family:'Anton';font-size:9pt;text-transform:uppercase;line-height:1.1}
+.tl .lane small{display:block;font-family:'DMSansCV';font-size:6.6pt;color:var(--mute);text-transform:none}
+.tl .bar{position:absolute;height:5.6mm;border-radius:1.4mm;font-size:6.6pt;font-weight:600;line-height:5.6mm;padding:0 1.4mm;white-space:nowrap;overflow:hidden;color:var(--ink)}
+.tl .bar.lab{overflow:visible}
+.tl .bar.lab span{position:absolute;left:100%;margin-left:1.2mm}
+.tl .bar.labl{overflow:visible}
+.tl .bar.labl span{position:absolute;right:100%;margin-right:1.2mm}
+.tl .pin{position:absolute;width:2.6mm;height:2.6mm;border-radius:50%;background:var(--ink)}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:0 8mm;margin-top:12mm}
+.role-i{display:grid;grid-template-columns:23mm 1fr;gap:3mm;padding:3mm 0;border-top:.5pt solid var(--line);break-inside:avoid}
+.role-i time{font-size:7.4pt;font-weight:600;color:var(--roseD);line-height:1.3}
+.role-i h3{font-size:8.8pt}
+.role-i p{font-size:7.9pt;color:var(--mute);line-height:1.35;margin-top:.5mm}
+
+/* case layout */
+.cases{display:grid;gap:7.5mm;margin-top:8mm}
+.case{display:grid;grid-template-columns:58mm 1fr;gap:7mm;padding-top:4mm;border-top:.6pt solid var(--ink);break-inside:avoid}
+.case .vis{background:var(--card);border-radius:3mm;padding:4mm;min-height:40mm;position:relative}
+.case .cs{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:2mm}
+.case .cs b{display:block;font-size:6.8pt;text-transform:uppercase;color:var(--roseD);margin-bottom:.6mm}
+.case .cs span{font-size:8.2pt;line-height:1.38;display:block}
+.bars2{display:flex;align-items:flex-end;gap:5mm;height:30mm;margin-top:3mm;padding:0 3mm;border-bottom:.6pt solid var(--ink)}
+.bars2 div{flex:1;border-radius:1.6mm 1.6mm 0 0;position:relative}
+.bars2 div span{position:absolute;top:-5.2mm;left:0;right:0;text-align:center;font-family:'Anton';font-size:12pt}
+.bars2l{display:flex;gap:5mm;padding:1.2mm 3mm 0}
+.bars2l span{flex:1;text-align:center;font-size:6.6pt;color:var(--mute);line-height:1.2}
+.hb{margin-top:2.4mm}
+.hb .r{display:grid;grid-template-columns:15mm 1fr;align-items:center;gap:2mm;margin-bottom:2mm;font-size:6.8pt;color:var(--mute)}
+.hb .t{height:4.4mm;background:rgba(28,28,30,.08);border-radius:1mm;position:relative}
+.hb .t i{position:absolute;left:0;top:0;bottom:0;border-radius:1mm}
+.hb .t em{position:absolute;right:1.4mm;top:0;line-height:4.4mm;font-style:normal;font-weight:700;font-size:6.8pt;color:var(--ink)}
+.days{position:relative;height:9mm;margin-top:3mm;border-top:.6pt solid var(--ink)}
+.days span{position:absolute;top:1mm;font-size:6.4pt;color:var(--mute);transform:translateX(-50%)}
+.days i{position:absolute;top:-1.3mm;width:2.6mm;height:2.6mm;border-radius:50%;transform:translateX(-50%)}
+.toolkit{margin-top:6mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;padding:4mm 5mm;background:var(--ink);color:#F3EFE9;border-radius:3mm}
+.toolkit h2{color:#fff;font-size:11pt}
+.toolkit b{display:block;font-size:6.8pt;text-transform:uppercase;color:var(--rose);margin-bottom:.8mm}
+.toolkit span{font-size:8pt;line-height:1.38;display:block}
+.toolkit a{border-bottom:.5pt solid var(--rose)}
+
+/* events */
+.ev-hero{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:7mm}
+.roadbook{background:var(--ink);color:#F3EFE9;border-radius:3mm;padding:5mm;position:relative;overflow:hidden}
+.roadbook .k{color:var(--rose)}
+.rb-g{display:grid;grid-template-columns:1fr 1fr;gap:6mm 3mm;margin-top:5mm}
+.rb-g b{font-family:'Anton';font-weight:400;font-size:36pt;line-height:.95;display:block;color:#fff}
+.rb-g span{font-size:7.6pt;color:#CFCAC2;display:block}
+.route{margin-top:4mm;height:9mm;position:relative}
+.route svg{width:100%;height:100%}
+.ev-photos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:47mm 47mm;gap:3mm}
+.ev-photos .fg:first-child{grid-row:1/3}
+.ev-photos .fg{border-radius:2mm;overflow:hidden}
+.ev-photos .cap{position:absolute;left:0;right:0;bottom:0;padding:5mm 2mm 1.4mm;margin:0;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:6.4pt}
+.ev-list{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:9mm}
+.ev-list div{border-top:1.2pt solid var(--c);padding-top:2mm}
+.ev-list b.n{font-family:'Anton';font-weight:400;font-size:22pt;line-height:1;display:block;margin-bottom:1mm}
+.ev-list p{font-size:8.5pt;line-height:1.4}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:9mm}
+.strip .fg{height:52mm;border-radius:2mm;overflow:hidden}
+.strip .cap{position:absolute;left:0;right:0;bottom:0;padding:4mm 1.6mm 1.2mm;margin:0;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:6.2pt}
+
+/* tech */
+.tech-top{display:grid;grid-template-columns:56mm 1fr;gap:7mm;margin-top:7mm;align-items:stretch}
+.h25{background:var(--mint);border-radius:3mm;padding:5mm;position:relative}
+.h25 b.n{font-family:'Anton';font-weight:400;font-size:64pt;line-height:.9;display:block}
+.h25 b.n small{font-size:26pt}
+.h25 p{font-size:8.6pt;font-weight:600;margin-top:1mm}
+.h25 ul{margin-top:3mm;list-style:none;display:flex;flex-wrap:wrap;gap:1.2mm}
+.h25 li{font-size:6.8pt;font-weight:600;background:rgba(255,255,255,.6);border-radius:9mm;padding:.6mm 2mm}
+.flows{display:grid;gap:3.4mm}
+.flow{display:grid;grid-template-columns:47mm 7mm 1fr;align-items:center;gap:2mm;padding-bottom:3.4mm;border-bottom:.5pt solid var(--line)}
+.flow:last-child{border-bottom:0;padding-bottom:0}
+.flow .bf{display:flex;flex-wrap:wrap;gap:1mm}
+.flow .bf s{font-size:6.8pt;color:#6E6E75;background:#E8E3DB;border-radius:1mm;padding:.4mm 1.4mm;text-decoration-color:rgba(169,80,93,.7)}
+.flow .ar{font-family:'Anton';color:var(--roseD);font-size:12pt;text-align:center}
+.flow h3{font-size:9pt}
+.flow p{font-size:7.9pt;color:var(--mute);line-height:1.35}
+.motto{margin-top:7mm;display:grid;grid-template-columns:1fr 1fr;gap:8mm;padding-top:5mm;border-top:.6pt solid var(--ink)}
+.motto .lede{font-size:20pt;line-height:1.08}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:8mm}
+.steps div{position:relative;padding-top:9mm}
+.steps b.n{position:absolute;top:0;left:0;font-family:'Anton';font-weight:400;font-size:20pt;line-height:1;color:var(--roseD)}
+.steps div:not(:last-child)::after{content:'';position:absolute;top:4mm;left:11mm;right:-2mm;border-top:.8pt dashed var(--rose)}
+.steps h3{font-size:8.8pt}
+.steps p{font-size:7.9pt;color:var(--mute);line-height:1.38;margin-top:.6mm}
+.ai3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:7mm}
+.ai3 div{background:var(--card);border-radius:3mm;padding:4mm}
+.ai3 b.k{display:block;margin-bottom:1mm;color:var(--tealD)}
+.ai3 p{font-size:8.1pt;line-height:1.38}
+
+/* founder */
+.fd{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:7mm}
+.prod{border-radius:3mm;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.prod .pv{height:52mm;position:relative;display:flex;gap:2mm;padding:3mm;background:#22343A}
+.prod .pv img{flex:1;min-width:0;height:100%;object-fit:cover;border-radius:1.6mm}
+.prod .pv.m{background:var(--ink);color:#fff;flex-direction:column;justify-content:space-between;padding:5mm}
+.prod .pv.m b.lg{font-family:'Anton';font-weight:400;font-size:40pt;line-height:.9;color:var(--rose)}
+.prod .pv.m .mods{display:flex;flex-wrap:wrap;gap:1.2mm}
+.prod .pv.m .mods span{font-size:6.8pt;border:.5pt solid rgba(255,255,255,.4);border-radius:9mm;padding:.5mm 2mm;color:#E9E4DC}
+.prod .tx{padding:4mm}
+.prod .tx .k{color:var(--roseD)}
+.prod .tx p{font-size:8.2pt;line-height:1.4;margin-top:1mm}
+.prod .tx a{font-weight:600;border-bottom:.5pt solid var(--rose)}
+.cp{margin-top:6mm;display:grid;grid-template-columns:44mm 1fr;gap:6mm;padding-top:4mm;border-top:.6pt solid var(--ink)}
+.cp .big{font-size:40pt}
+.cp p{font-size:8.4pt;line-height:1.42}
+.cw{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm;margin-top:5mm}
+.cw .fg{height:44mm;border-radius:2mm;overflow:hidden;background:var(--card)}
+.cw .cap{font-size:6.4pt;margin-top:1mm}
+.cw .c{display:flex;flex-direction:column}
+.webs{margin-top:6mm;display:flex;flex-wrap:wrap;gap:2mm;align-items:center}
+.webs .k{margin-right:2mm}
+.webs a{font-size:8pt;font-weight:600;border:.6pt solid var(--ink);border-radius:9mm;padding:.8mm 3mm}
+
+/* credentials */
+.cr{display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:7mm}
+.blk{break-inside:avoid}
+.blk h2{padding-bottom:1.4mm;border-bottom:.6pt solid var(--ink);margin-bottom:2.4mm}
+.ed{margin-bottom:3mm}
+.ed h3{font-size:9pt}
+.ed time{font-size:7.4pt;font-weight:600;color:var(--roseD)}
+.ed p{font-size:8pt;color:var(--mute);line-height:1.38;margin-top:.4mm}
+.aw li{display:grid;grid-template-columns:11mm 1fr;gap:2mm;margin-bottom:2.4mm;font-size:8pt;line-height:1.38}
+.aw li b.big{font-size:15pt;color:var(--roseD)}
+.lg4 .l{display:grid;grid-template-columns:20mm 1fr 10mm;align-items:center;gap:2mm;margin-bottom:1.8mm;font-size:8.2pt}
+.lg4 .sc{display:grid;grid-template-columns:repeat(6,1fr);gap:.8mm}
+.lg4 .sc i{height:2.2mm;border-radius:.6mm;background:#E2DDD5}
+.lg4 .sc i.on{background:var(--teal)}
+.lg4 .l b{font-size:7.6pt;text-align:right}
+.eco{display:grid;grid-template-columns:30mm 1fr;gap:1.4mm 3mm;font-size:7.9pt;line-height:1.35}
+.eco b{font-size:7pt;text-transform:uppercase;color:var(--mute);font-weight:600;padding-top:.3mm}
+.spk{display:grid;grid-template-columns:1fr;gap:3mm}
+.spk .fg{height:50mm;border-radius:2mm;overflow:hidden}
+.spk li{font-size:8pt;line-height:1.38;margin-bottom:1.6mm}
+.clients{font-size:7.9pt;line-height:1.55;color:var(--ink)}
+.spk .fg img{object-position:70% 30%}
+.gtk li{font-size:8pt;line-height:1.4;margin-bottom:1.6mm}
+
+/* back */
+.back{background:var(--ink);color:#F3EFE9}
+.back .run,.back .foot{color:#A9A49C;border-color:#3A3A3E}
+.back .run b{color:#fff}
+.back h1{color:#fff}
+.quote{margin-top:7mm;display:grid;grid-template-columns:12mm 1fr;gap:3mm}
+.quote .qm{font-family:'Serif';font-size:60pt;line-height:.8;color:var(--rose)}
+.quote blockquote{font-family:'Serif';font-size:12.4pt;line-height:1.3;color:#F3EFE9}
+.quote blockquote mark{background:none;color:var(--rose)}
+.quote cite{display:block;font-style:normal;font-size:7.6pt;color:#A9A49C;margin-top:2.4mm}
+.bw{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:8mm}
+.bw .fg{height:50mm;border-radius:2mm;overflow:hidden;margin-bottom:3mm}
+.bw div{border-top:1.2pt solid var(--c);padding-top:3mm}
+.bw b.n{font-family:'Anton';font-weight:400;font-size:20pt;line-height:1;color:#fff;display:block}
+.bw p{font-size:7.9pt;color:#CFCAC2;line-height:1.4;margin-top:1mm}
+.cta{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:44mm 1fr 30mm;gap:7mm;align-items:end;padding-top:6mm;border-top:.6pt solid #3A3A3E}
+.cta .fg{height:55mm;border-radius:2.4mm;overflow:hidden}
+.cta h2{font-size:34pt;color:#fff;line-height:.95;margin-bottom:3mm}
+.cta ul{list-style:none;font-size:8.6pt;line-height:1.75}
+.cta ul a{border-bottom:.5pt solid var(--rose)}
+.cta ul b{display:inline-block;width:19mm;font-size:6.8pt;text-transform:uppercase;color:#A9A49C;font-weight:600}
+.cta .qr{background:#fff;padding:2.4mm;border-radius:2mm}
+.cta .qr svg{width:100%;height:auto;display:block}
+.cta .qr small{display:block;color:var(--ink);font-size:6pt;text-align:center;margin-top:1mm;font-weight:600}
+</style></head><body><section class="page cover" aria-label="Cover">
+<div class="ph"><img src="img/pro_cover.jpg" alt="Portrait of Réka Tóth"></div>
+<div class="top"><span>Extended Portfolio · 2026</span><span>contentpoet.hu</span></div>
+<h1 class="name">Réka <br>Tóth</h1>
+<p class="tagline">Marketing, projects and the systems behind them.</p>
+<p class="role">Marketing &amp; project manager</p>
+<nav class="idx" aria-label="Contents"><ul class="clean"><li><span>01</span>Positioning</li><li><span>02</span>Career</li><li><span>03</span>Growth &amp; performance</li><li><span>04</span>Events &amp; operations</li><li><span>05</span>Technology &amp; AI</li><li><span>06</span>Founder &amp; creative work</li><li><span>07</span>Credentials</li><li><span>08</span>Let’s talk</li></ul></nav>
+</section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>01 · Positioning</span></div><div class="in">
+<span class="ch">01 · Positioning</span>
+<h1>Not a traditional <span class="s">marketer</span></h1>
+<div class="pos-top"><p class="lede">I am a marketer who also runs the projects that marketing depends on.</p><div><p>Events, rallies, launches and the systems behind them: I connect strategy, execution and technology, so ideas turn into results.</p><p>Since 2020 I have worked as a <span class="nw">self-employed</span> marketer under the name Content Poet, owning the whole chain from strategy to reporting for 15+ brands. Since July 2025 I have worked full time on rally and <span class="nw">GPS-adventure</span> brands, and in 2026 I started building my own products.</p></div></div>
+<div class="venn"><div class="vw"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100.0" cy="62.0" r="46" fill="#D58A94" fill-opacity=".42" stroke="#D58A94" stroke-width="1"/><circle cx="132.9" cy="81.0" r="46" fill="#2BB5A8" fill-opacity=".42" stroke="#2BB5A8" stroke-width="1"/><circle cx="132.9" cy="119.0" r="46" fill="#B9A4F2" fill-opacity=".42" stroke="#B9A4F2" stroke-width="1"/><circle cx="100.0" cy="138.0" r="46" fill="#F6B48F" fill-opacity=".42" stroke="#F6B48F" stroke-width="1"/><circle cx="67.1" cy="119.0" r="46" fill="#A8E6CF" fill-opacity=".42" stroke="#A8E6CF" stroke-width="1"/><circle cx="67.1" cy="81.0" r="46" fill="#F7D070" fill-opacity=".42" stroke="#F7D070" stroke-width="1"/><circle cx="100" cy="100" r="24" fill="#1C1C1E"/></svg><span class="vc" aria-hidden="true">ONE<br><em>PROFILE</em></span><span class="vn" aria-hidden="true" style="left:50.0%;top:15.0%">01</span><span class="vn" aria-hidden="true" style="left:80.3%;top:32.5%">02</span><span class="vn" aria-hidden="true" style="left:80.3%;top:67.5%">03</span><span class="vn" aria-hidden="true" style="left:50.0%;top:85.0%">04</span><span class="vn" aria-hidden="true" style="left:19.7%;top:67.5%">05</span><span class="vn" aria-hidden="true" style="left:19.7%;top:32.5%">06</span></div><div><h2>Where I work: six intersections</h2><div class="int"><div style="--c:#D58A94"><b>01 · Marketing × business strategy</b><span>Strategy to reporting for 15+ brands, always tied to sales.</span></div><div style="--c:#2BB5A8"><b>02 · Technology × AI</b><span>AI agents, custom apps and dashboards for real business tasks.</span></div><div style="--c:#B9A4F2"><b>03 · Creative direction × communication</b><span>Brands built from zero: Along, M, campaigns and posters.</span></div><div style="--c:#F6B48F"><b>04 · Performance × data</b><span>3× site traffic for Dibook; 310,000 Pinterest impressions.</span></div><div style="--c:#A8E6CF"><b>05 · Efficiency × process optimisation</b><span>Up to 25 hours saved every week on a single project.</span></div><div style="--c:#F7D070"><b>06 · Entrepreneurship × digital products</b><span>Two own products since 2026, plus my own business since 2020.</span></div></div></div></div>
+<div class="pull"><i aria-hidden="true">“</i><p>If I do something twice by hand, the third time I build a system for it.</p></div>
+<div class="look"><div><b>Looking for</b><span><span class="nw">Full-time</span> or freelance roles</span></div><div><b>Roles</b><span>Marketing, project management, sales, event management, creative</span></div><div><b>Location</b><span>Remote, Budapest, Székesfehérvár, Dunaújváros</span></div></div>
+<div class="figs" role="list"><div role="listitem"><b>6</b><span>years of <span class="nw">hands-on</span> marketing</span></div><div role="listitem"><b>15+</b><span>brands in my portfolio</span></div><div role="listitem"><b>3x</b><span>site traffic growth for Dibook</span></div><div role="listitem"><b>25 h</b><span>saved every week through automation</span></div><div role="listitem"><b>1,000+</b><span>guests at company days I organised</span></div><div role="listitem"><b>4</b><span>languages: HU, EN, RU, HR</span></div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>02</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>02 · Career</span></div><div class="in">
+<span class="ch">02 · Career</span>
+<h1>Career <span class="s">at a glance</span></h1>
+<p class="lede" style="margin-top:3mm;max-width:150mm">Two universities at the same time, city events, agency work, clients and, since 2026, my own products.</p>
+<div class="tl" aria-hidden="true"><div class="ax"><div class="yr" style="left:0.00%"><span>2018</span></div><div class="yr" style="left:10.81%"><span>2019</span></div><div class="yr" style="left:21.62%"><span>2020</span></div><div class="yr" style="left:32.43%"><span>2021</span></div><div class="yr" style="left:43.24%"><span>2022</span></div><div class="yr" style="left:54.05%"><span>2023</span></div><div class="yr" style="left:64.86%"><span>2024</span></div><div class="yr" style="left:75.68%"><span>2025</span></div><div class="yr" style="left:86.49%"><span>2026</span></div><div class="yr" style="left:97.30%"><span>2027</span></div><div class="now" style="left:96.76%"><span>Now</span></div><div class="bar" style="left:5.41%;width:16.76%;top:2mm;background:#F7D070">Event organiser</div><div class="bar" style="left:22.59%;width:9.30%;top:2mm;background:#A8E6CF">OKTONDI</div><div class="bar" style="left:32.43%;width:10.27%;top:2mm;background:#F6B48F">Research</div><div class="bar" style="left:45.95%;width:18.38%;top:9mm;background:#B9A4F2">Virtual assistant</div><div class="bar" style="left:64.86%;width:15.14%;top:2mm;background:#9FD3E6">Beasy</div><div class="bar" style="left:81.08%;width:15.68%;top:2mm;background:#D58A94"><span class="nw">Full-time</span> marketing</div><div class="bar" style="left:21.62%;width:75.14%;top:23mm;background:#D58A94">Content Poet: <span class="nw">self-employed</span> marketer, 15+ brands</div><div class="bar labl" style="left:91.89%;width:4.86%;top:30mm;background:#2BB5A8"><span>Along</span></div><div class="bar labl" style="left:95.46%;width:1.30%;top:16mm;background:#1C1C1E"><span>M Event Management</span></div><div class="bar" style="left:7.57%;width:51.89%;top:39mm;background:#A8E6CF">BSc Tourism &amp; Catering · Corvinus</div><div class="bar" style="left:8.54%;width:40.11%;top:53mm;background:#F6B48F">Corvinus Tourism Club</div><div class="bar" style="left:28.86%;width:41.41%;top:46mm;background:#B9A4F2">BA Slavic Studies · ELTE</div><div class="bar lab" style="left:44.97%;width:5.41%;top:60mm;background:#9FD3E6"><span>CEEPUS+ Zagreb</span></div></div><div class="lane" style="top:2mm">Work<small>employed</small></div><div class="lane" style="top:23mm">Own business<small>since 2020</small></div><div class="lane" style="top:39mm">Studies<small>2 at once</small></div></div>
+<h2 style="margin-top:9mm">Roles</h2>
+<div class="roles" style="margin-top:2mm"><div class="role-i"><time>Jul 2025 – now</time><div><h3>Marketing (<span class="nw">full-time</span>) · Legend Rally, Balkan Trophy, Wenna, Routon</h3><p>Social media and content for several brands; balkantrophy.hu, grandgt.eu and wenna.hu; events and rally logistics.</p></div></div><div class="role-i"><time>Nov 2026 – now</time><div><h3>Founder · M Event Management</h3><p><span class="nw">All-in-one</span> event management platform for web and mobile. Product, design, <span class="nw">go-to-market</span>.</p></div></div><div class="role-i"><time>Jul 2026 – now</time><div><h3>Founder · Along</h3><p><span class="nw">GPS-guided</span> walking dates for couples in Budapest, built from zero.</p></div></div><div class="role-i"><time>2020 – now</time><div><h3><span class="nw">Self-employed</span> marketer · Content Poet</h3><p>The whole marketing chain for 15+ brands, from strategy to reporting.</p></div></div><div class="role-i"><time>Jan 2024 – May 2025</time><div><h3>Marketing manager · Beasy Marketing Agency</h3><p><span class="nw">Agency-side</span> marketing management.</p></div></div><div class="role-i"><time>Apr 2022 – Dec 2023</time><div><h3>Virtual assistant · Remote</h3><p>Administration, digital marketing and client support.</p></div></div><div class="role-i"><time>2021</time><div><h3>Junior marketing manager · Corvinus Innovation Research Centre</h3><p>Online and offline marketing, reports and a nationwide entrepreneurship competition.</p></div></div><div class="role-i"><time>2020</time><div><h3>Marketing · OKTONDI</h3><p>When COVID stopped live events, I moved into marketing work.</p></div></div><div class="role-i"><time>Jul 2018 – Jan 2020</time><div><h3>Event organiser · City of Székesfehérvár, events team</h3><p>City events and MOL Aréna Sóstó stadium; company days for 1,000+ guests.</p></div></div><div class="role-i"><time>Oct 2018 – 2022</time><div><h3>Marketing, then HR · Corvinus Tourism Club</h3><p>Led marketing for two years; a guerrilla campaign doubled membership.</p></div></div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>03</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>03 · Growth &amp; performance</span></div><div class="in">
+<span class="ch">03 · Growth &amp; performance</span>
+<h1>Growth you can <span class="s">measure</span></h1>
+<p class="lede" style="margin-top:3mm;max-width:155mm">Marketing that is judged by what changed: traffic, reach, members and sales.</p>
+<div class="cases"><article class="case"><div class="vis"><span class="k">Website traffic, year on year</span><div class="bars2"><div style="height:31%;background:#CFC8BE"><span>1x</span></div><div style="height:93%;background:var(--rose)"><span>3x</span></div></div><div class="bars2l"><span>Same four months, previous year</span><span>After four months of my work</span></div><p class="muted" style="font-size:6.6pt;margin-top:2mm">Index: <span class="nw">previous-year</span> traffic = 1×.</p></div><div><span class="k">Case study · <span class="nw">E-book</span> platform</span><h2 style="margin-top:.6mm">Dibook: marketing from zero</h2><div class="cs"><div><b>Challenge</b><span>An <span class="nw">e-book</span> platform with sales to grow and no marketing team.</span></div><div><b>What I did</b><span>Became the marketing team: built the content system from scratch, then a <span class="nw">micro-influencer</span> community that got people talking about the books.</span></div><div><b>Result</b><span>3× site traffic in four months, year on year. Sales grew too.</span></div></div></div></article><article class="case"><div class="vis"><span class="k">Pinterest impressions</span><div class="hb" style="margin-top:3mm"><div class="r"><span>Target</span><div class="t"><i style="width:3.2%;background:#1C1C1E"></i><em>10,000</em></div></div><div class="r"><span>Final</span><div class="t"><i style="width:100%;background:var(--teal)"></i><em>310,000</em></div></div></div><span class="k" style="display:block;margin-top:3mm">Days to reach the 10,000 target</span><div class="days"><i style="left:20%;background:var(--teal)"></i><span style="left:20%;top:2mm">Day 20: target reached</span><i style="left:100%;background:#CFC8BE"></i><span style="left:88%;top:2mm">Day 100: deadline</span></div></div><div><span class="k">Experiment · Organic reach</span><h2 style="margin-top:.6mm">Pinterest: 31x the target</h2><div class="cs"><div><b>Challenge</b><span>A goal of 10,000 impressions in 100 days.</span></div><div><b>What I did</b><span>Planned and ran a focused Pinterest content experiment.</span></div><div><b>Result</b><span>Target reached in 20 days; finished on 310,000 impressions.</span></div></div></div></article><article class="case"><div class="vis" style="display:flex;flex-direction:column;justify-content:space-between;background:#1F2B4A;color:#fff"><span class="k" style="color:#C9D3F2">Strategy</span><b class="big" style="font-size:40pt;color:#fff">ESA</b><span style="font-size:7.4pt;color:#C9D3F2;line-height:1.35">Communication plan on STEM careers for women, delivered to the European Space Agency.</span></div><div><span class="k">Strategy · Public sector</span><h2 style="margin-top:.6mm">ESA: STEM careers for girls</h2><div class="cs"><div><b>Challenge</b><span>Too few women choose STEM careers. How do you reach them while they are still deciding?</span></div><div><b>What I did</b><span>Wrote a communication plan built around reaching girls in secondary school, including school visits.</span></div><div><b>Result</b><span>A complete communication plan, delivered to the European Space Agency.</span></div></div></div></article></div>
+<div class="toolkit"><div><h2>Performance toolkit</h2><span>Paid, owned and earned channels, measured in one place. I also offer PPC and social media management as a service on <a href="https://contentpoet.hu/ppc.html">contentpoet.hu</a>.</span></div><div><b>Paid</b><span>Google Ads and Meta Ads campaigns, landing page copy, conversion <span class="nw">pop-ups</span> (OptiMonk)</span></div><div><b>Data</b><span>Google Analytics 4, Search Console, Semrush, Windsor.ai; one dashboard for all sites; monthly reporting</span></div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>04</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>04 · Events &amp; operations</span></div><div class="in">
+<span class="ch">04 · Events &amp; operations</span>
+<h1>Events that run <span class="s">to plan</span></h1>
+<p class="lede" style="margin-top:3mm;max-width:155mm">People, suppliers, routes and timings that all have to line up, on the day and across borders.</p>
+<div class="ev-hero"><div class="roadbook"><span class="k">Rally logistics</span><h2 style="color:#fff;margin-top:1mm">A <span class="nw">12-day</span> offroad rally</h2><div class="rb-g"><div><b>12&nbsp;</b><span>days on the road</span></div><div><b>80&nbsp;</b><span>participants</span></div><div><b>3&nbsp;</b><span>countries</span></div><div><b>10&nbsp;</b><span>hotels</span></div></div><div class="route"><svg viewBox="0 0 300 30" aria-hidden="true"><path d="M6 22 C60 4, 90 28, 150 14 S 250 6, 294 18" fill="none" stroke="#D58A94" stroke-width="2" stroke-dasharray="5 4"/><circle cx="6" cy="22" r="4" fill="#fff"/><circle cx="150" cy="14" r="4" fill="#2BB5A8"/><circle cx="294" cy="18" r="4" fill="#D58A94"/></svg></div><p style="font-size:7.8pt;color:#CFCAC2;margin-top:2mm">Every room, route and timetable in place, for the whole field.</p></div>
+<div class="ev-photos"><div class="fg"><img src="img/lrbg.jpg" alt="Rally car in smoke at a race event"><p class="cap">Legend Rally, on the job</p></div><div class="fg"><img src="img/ny2.jpg" alt="Red off-road car on a muddy track"><p class="cap"><span class="nw">Off-road</span> stage</p></div><div class="fg"><img src="img/lan2.jpg" alt="Balkan Trophy 2026 lanyards and badges"><p class="cap">Balkan Trophy 2026 badges, ready</p></div></div></div>
+<div class="ev-list"><div style="--c:#F7D070"><b class="n">1,000+</b><h3>City of Székesfehérvár</h3><p>Official events team, 2018–2020: city events and MOL Aréna Sóstó stadium, company days for 1,000+ guests, executive gatherings and workshops.</p></div><div style="--c:#D58A94"><b class="n">~200</b><h3><span class="nw">Two-day</span> events</h3><p>Events for nearly 200 people over two days, from registration to the last timetable.</p></div><div style="--c:#2BB5A8"><b class="n">1st</b><h3>Videostreamer Day</h3><p>I organised the first Videostreamer Day in Székesfehérvár.</p></div></div>
+<div class="strip"><div class="fg"><img src="img/tr0.jpg" alt="Red off-road car on a rocky mountain road"><p class="cap">Balkan Trophy 2026, car 067</p></div><div class="fg"><img src="img/tr5.jpg" alt="Mountain switchbacks in North Macedonia"><p class="cap">Switchbacks, North Macedonia</p></div><div class="fg"><img src="img/ohr.jpg" alt="Sunset over Lake Ohrid"><p class="cap">Lake Ohrid, North Macedonia</p></div><div class="fg"><img src="img/ny1.jpg" alt="Off-road vehicle at a rally start arch"><p class="cap">Rally start, Nyíregyháza</p></div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>05</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>05 · Technology &amp; AI</span></div><div class="in">
+<span class="ch">05 · Technology &amp; AI</span>
+<h1>Systems that give <span class="s">time back</span></h1>
+<p class="lede" style="margin-top:3mm;max-width:155mm">Messy processes are my favourite puzzle. I use AI tools and automation, and build AI agents, so the team has time for the work that matters.</p>
+<div class="tech-top"><div class="h25"><b class="n">25<small> h</small></b><p>saved every week on a single project</p><span class="k" style="display:block;margin-top:3mm">Automated so far</span><ul><li>Content production</li><li>Email sorting</li><li>Sales bot</li><li>CRM</li><li>Event <span class="nw">check-in</span></li><li>Event management</li></ul></div>
+<div class="flows"><h2>Before → after</h2><div class="flow"><div class="bf" aria-label="Before"><s>Analytics</s><s>Search Console</s><s>Site 1</s><s>Site 2</s><s>Site 3</s></div><span class="ar" aria-hidden="true">→</span><div><h3>One dashboard</h3><p>All WordPress sites in a single stats dashboard pulling Analytics and Search Console data, refreshed every hour.</p></div></div><div class="flow"><div class="bf" aria-label="Before"><s>Instagram</s><s>Facebook</s><s>TikTok</s><s>Brand A</s><s>Brand B</s></div><span class="ar" aria-hidden="true">→</span><div><h3>One planning studio</h3><p>Every profile of every brand planned and posted in one place.</p></div></div><div class="flow"><div class="bf" aria-label="Before"><s>Registration</s><s>Spreadsheets</s><s>Emails</s><s><span class="nw">Check-in</span></s><s>Roadbook</s></div><span class="ar" aria-hidden="true">→</span><div><h3>One event platform: M</h3><p>Planning, registration, team, communication and GPS rally tools in one product.</p></div></div><div class="flow"><div class="bf" aria-label="Before"><s>Income</s><s>Expenses</s><s>Invoices</s><s>Partners</s><s>Messages</s></div><span class="ar" aria-hidden="true">→</span><div><h3>My own business app</h3><p>I run my business on an app I built: income, expenses, invoices, partners and communication.</p></div></div></div></div>
+<h2 style="margin-top:8mm">How I approach a process</h2><div class="steps" style="margin-top:3mm"><div><b class="n" aria-hidden="true">01</b><h3>Discovery</h3><p>Understand the goal, the team and how the work really happens today.</p></div><div><b class="n" aria-hidden="true">02</b><h3>Process audit</h3><p>Map every step and find where time, money and attention leak.</p></div><div><b class="n" aria-hidden="true">03</b><h3>Solution design</h3><p>Choose the simplest tools that fit: automation, AI, a custom app or a better routine.</p></div><div><b class="n" aria-hidden="true">04</b><h3>Implementation</h3><p>Build it, train the team, measure, then <span class="nw">fine-tune</span>.</p></div></div>
+<div class="ai3"><div><b class="k">AI agents</b><p>Agents built for specific business tasks, alongside automations such as email sorting and a sales bot.</p></div><div><b class="k">Custom tools &amp; CRM</b><p><span class="nw">No-code</span> apps and CRM workflows that match how the team actually works.</p></div><div><b class="k">Product design</b><p>UX for event tools: itineraries, <span class="nw">check-in</span> and results, designed from years on the event floor.</p></div></div>
+<div class="motto"><p class="lede">Less clicking, more creating.</p><p style="font-size:8.6pt;line-height:1.45">Creative work gets my sharpest hours; systems and admin get the rest. That is why I automate: every hour a workflow saves goes back into ideas, campaigns and people.</p></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>06</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>06 · Founder &amp; creative work</span></div><div class="in">
+<span class="ch">06 · Founder &amp; creative work</span>
+<h1>Ideas I turned <span class="s">into products</span></h1>
+<div class="fd">
+<article class="prod"><div class="pv"><img src="img/al1.jpg" alt="Along brand visual: When was the last time you had a conversation that stayed with you?"><img src="img/al2.jpg" alt="Along social carousel with a walking-date question"></div><div class="tx"><span class="k">My own idea · since July 2026</span><h2 style="margin-top:.8mm">Along</h2><p><span class="nw">GPS-guided</span> walking dates for couples in Budapest: a question at every stop, a few hours that are only yours. Couples pick a route, open the free Routon app and hunt GPS stops across the city. I built it from zero: concept, brand, voice, bilingual copy, walks, website and partnerships, plus bundles, gift codes and a wedding kit.</p><p><a href="https://along.hu/">along.hu</a></p></div></article>
+<article class="prod"><div class="pv m"><b class="lg">M</b><div><span class="k" style="color:#CFCAC2">Modules</span><div class="mods" style="margin-top:1.4mm"><span>Planning</span><span>Registration</span><span>Team</span><span>Communication</span><span>Event day</span><span>GPS rally tools</span></div></div></div><div class="tx"><span class="k">My own product · launching spring 2027</span><h2 style="margin-top:.8mm">M Event Management</h2><p>The connected workspace for event teams: registration, participants, tasks, messages and the event day in one place, on web and mobile. I lead product, design and <span class="nw">go-to-market</span>, drawing on years of running events and rallies myself.</p><p><a href="https://www.meventmanagement.eu/">meventmanagement.eu</a></p></div></article>
+</div>
+<div class="cp"><div><span class="k">My business · since 2020</span><b class="big" style="display:block;margin-top:1mm">Content<br>Poet</b></div><div><h2>A <span class="nw">one-person</span> marketing agency</h2><p>Content, strategy, campaigns, creatives, clients and deadlines, all on one desk, for 15+ brands, including Dibook, Weborigo (since January 2022), Zyntern, Improwww Marketing Agency, Mark My Professor, Local Hero Tour (CIB Bank), Telemeteor, Albániamagyarul and MyFashion Debrecen.</p></div></div>
+<h2 style="margin-top:6mm">Selected creative work</h2>
+<div class="cw" style="margin-top:2mm"><div class="c"><div class="fg"><img src="img/tm1.jpg" alt="Telemeteor eSIM Instagram Story"></div><p class="cap"><b>Telemeteor eSIM</b><br><span class="nw">14-piece</span> Stories series</p></div><div class="c"><div class="fg"><img src="img/rt1.jpg" alt="Kiskunsági Kaland rally poster"></div><p class="cap"><b>Kiskunsági Kaland</b><br>OnRoad rally campaign, 2026</p></div><div class="c"><div class="fg"><img src="img/dv1.jpg" alt="Da Vinci Decoded event poster"></div><p class="cap"><b>Da Vinci Decoded</b><br>Event concept and campaign</p></div><div class="c"><div class="fg"><img src="img/dib.jpg" alt="Dibook TikTok visual for an e-book"></div><p class="cap"><b>Dibook</b><br><span class="nw">E-book</span> promo for TikTok</p></div><div class="c"><div class="fg"><img src="img/myf.jpg" alt="MyFashion winter collection ad"></div><p class="cap"><b>MyFashion</b><br>Winter collection ad</p></div></div>
+<div class="webs"><span class="k">Websites I built</span><a href="https://balkantrophy.hu/">balkantrophy.hu</a><a href="https://along.hu/">along.hu</a><a href="https://grandgt.eu/">grandgt.eu</a><a href="https://wenna.hu/">wenna.hu</a><a href="https://meventmanagement.eu/">meventmanagement.eu</a></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>07</span></div></section><section class="page"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>07 · Credentials</span></div><div class="in">
+<span class="ch">07 · Credentials</span>
+<h1>Credentials</h1>
+<div class="cr"><div>
+<div class="blk"><h2>Education</h2><div class="ed"><time>2020 – 2024</time><h3>BA Slavic Studies, Eötvös Loránd University (ELTE)</h3><p>Russian major, Croatian minor. Member of the Eötvös József Collegium, ELTE’s elite college for its top 1%: the only applicant admitted out of 30, and the only member among the 52 Russian majors in my year.</p></div><div class="ed"><time>2022</time><h3>CEEPUS+ scholarship, University of Zagreb</h3><p>One semester in Croatia, from February 2022.</p></div><div class="ed"><time>2018 – 2023</time><h3>BSc Tourism &amp; Catering, Corvinus University of Budapest</h3><p>Specialisation in event organising and tourism marketing. Studied at Corvinus and ELTE at the same time.</p></div></div>
+<div class="blk" style="margin-top:4mm"><h2>Awards</h2><ul class="clean aw"><li><b class="big">#1</b><span>Most creative product development award, Zyntern competition: a <span class="nw">swipe-style</span> job app for <span class="nw">blue-collar</span> workers.</span></li><li><b class="big">#3</b><span>3rd place, Student Professional Day, 2020 Utazás+ Kiállítás: my idea of one joint pavilion for all 52 MUISZ members.</span></li><li><b class="big">#1</b><span>Winner, hotel management simulation, Nov 2019 (team of 3, Hotel Karos Spa); we then got the hotel’s CEO to hold a workshop for our club.</span></li></ul></div>
+<div class="blk" style="margin-top:2mm"><h2>Public speaking</h2><div class="spk"><div class="fg"><img src="img/hvg2.jpg" alt="Réka Tóth speaking on stage at HVG Állásbörze"></div><ul class="dots"><li>Nov 2024: employer branding talk at HVG Állásbörze, one of Hungary’s biggest job fairs.</li><li>Dec 2024: „Karriertuning profilból”, a career talk commissioned by the European Parliament.</li></ul></div></div>
+</div><div>
+<div class="blk"><h2>Languages</h2><div class="lg4"><div class="l"><span>Hungarian</span><div class="sc" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i></div><b>Native</b></div><div class="l"><span>English</span><div class="sc" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i></div><b>C1</b></div><div class="l"><span>Russian</span><div class="sc" aria-hidden="true"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i></div><b>B2</b></div><div class="l"><span>Croatian</span><div class="sc" aria-hidden="true"><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i></div><b>A2</b></div></div><p class="muted" style="font-size:6.6pt">Scale: CEFR A1 to C2.</p></div>
+<div class="blk" style="margin-top:5mm"><h2>Software ecosystem</h2><div class="eco"><b>Ads &amp; data</b><span>Google Ads, Meta Business Suite, Google Analytics 4, Search Console, Semrush, Windsor.ai</span><b>Email &amp; CRM</b><span>Brevo, MailerLite, ActiveCampaign, OptiMonk</span><b>Social</b><span>Instagram, Facebook, TikTok, Pinterest</span><b>Web</b><span>WordPress, Elementor, Wix</span><b>Design &amp; video</b><span>Canva, Figma, Photoshop, CapCut</span><b>Work &amp; AI</b><span>Google Workspace, Notion, Trello, Claude, ChatGPT, Meow Apps, FLTR</span></div></div>
+<div class="blk" style="margin-top:5mm"><h2>Brands I have worked with</h2><p class="clients">Balkan Trophy · Legend Rally · Wenna · Routon · Grand GT · Dibook · Weborigo · Zyntern · Improwww Marketing Agency · Mark My Professor · Femik · Local Hero Tour (CIB Bank) · Cruise Plus · Albániamagyarul · Telemeteor · MyFashion Debrecen · Mineshow · Beasy Marketing Agency · Corvinus Innovation Research Centre · Telekom PlayIT Show · Snowattack · Budapest Comic Con · European Space Agency (communication plan)</p></div>
+<div class="blk" style="margin-top:5mm"><h2>Good to know</h2><ul class="dots gtk"><li>Driving licence, category B: happy to drive to the event, the client or the rally stage.</li><li>Corvinus Tourism Club: with successful events and competition results, we helped launch a tourism student organisation network that has since gone international.</li><li>At 14 I spent my Saturdays in my mum’s marketing and <span class="nw">e-commerce</span> lectures at EDUTUS. That is where it started.</li></ul></div>
+</div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>08</span></div></section><section class="page back"><div class="run" aria-hidden="true"><span><b>Réka Tóth</b> · Extended Portfolio</span><span>08 · Let’s talk</span></div><div class="in">
+<span class="ch" style="color:var(--rose)">08 · Let’s talk</span>
+<h1>Beyond the <span class="s">CV</span></h1>
+<div class="quote"><span class="qm" aria-hidden="true">“</span><div class="fg"><blockquote lang="en">I’ve worked with Reka as a teammate on a few projects, and I honestly haven’t met many people with her level of dedication. One example of many: while working with a client, she painted her nails the same color as the brand so that when she held the products in reels and posts, everything looked natural rather than photoshopped. No one asked her to do that—she simply cared enough to notice the detail. She’s constantly learning, engaging in creative discussions, and finding ways to get better. <mark>If you’re looking for someone who gets things done and never settles for “yeah, that’s good enough,” I can’t think of anyone I’d rather have in my corner than Reka.</mark></blockquote><p class="cap"><cite>Khaled Adel · teammate at WebOrigo and fellow freelancer</cite></p></div></div>
+<h2 style="margin-top:8mm;color:#fff">Beyond work</h2>
+<div class="bw" style="margin-top:2mm"><div style="--c:#D58A94"><div class="fg"><img src="img/fd1.jpg" alt="Hungarian folk dancers on stage in Zakopane"></div><b class="n">24+ years</b><p>Hungarian folk dancer. Represented Hungary abroad, including an international contest in Zakopane (2017, 52 countries) and Paralia, Greece (2018).</p></div><div style="--c:#2BB5A8"><div class="fg"><img src="img/horse2.jpg" alt="Réka with one of her horses"></div><b class="n">3 trotters</b><p>Two years as <span class="nw">part-owner</span> of a racing stable at Kincsem Park: several wins, one horse won three in a row.</p></div><div style="--c:#F7D070"><div class="fg"><img src="img/tr9.jpg" alt="Bougainvillea stairs in Albania"></div><b class="n">20 countries</b><p>Visited from France to Türkiye; lived in Zagreb and spent six weeks in Switzerland.</p></div></div>
+<div class="cta"><div class="fg"><img src="img/pro_portrait.jpg" alt="Portrait of Réka Tóth"></div>
+<div><h2>Let’s work together</h2><p style="font-size:8.4pt;color:#CFCAC2;margin-bottom:3mm">Open to <span class="nw">full-time</span> or freelance roles in marketing, project management, sales, event management and creative work.</p><ul>
+<li><b>Email</b><a href="mailto:w.tothreka@outlook.hu">w.tothreka@outlook.hu</a></li>
+<li><b>Phone</b><a href="tel:+36305291443">+36 30 529 1443</a></li>
+<li><b>LinkedIn</b><a href="https://www.linkedin.com/in/rekatoth11/">linkedin.com/in/rekatoth11</a></li>
+<li><b>Portfolio</b><a href="https://contentpoet.hu/">contentpoet.hu</a></li>
+<li><b>Book a call</b><a href="https://calendly.com/contentpoet/meeting">calendly.com/contentpoet/meeting</a></li></ul></div>
+<div class="qr"><svg role="img" aria-label="QR code: contentpoet.hu" width="25mm" height="25mm" version="1.1" viewBox="0 0 25 25" xmlns="http://www.w3.org/2000/svg"><path d="M0,0H1V1H0zM1,0H2V1H1zM2,0H3V1H2zM3,0H4V1H3zM4,0H5V1H4zM5,0H6V1H5zM6,0H7V1H6zM9,0H10V1H9zM10,0H11V1H10zM11,0H12V1H11zM12,0H13V1H12zM13,0H14V1H13zM14,0H15V1H14zM18,0H19V1H18zM19,0H20V1H19zM20,0H21V1H20zM21,0H22V1H21zM22,0H23V1H22zM23,0H24V1H23zM24,0H25V1H24zM0,1H1V2H0zM6,1H7V2H6zM8,1H9V2H8zM9,1H10V2H9zM10,1H11V2H10zM12,1H13V2H12zM14,1H15V2H14zM16,1H17V2H16zM18,1H19V2H18zM24,1H25V2H24zM0,2H1V3H0zM2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM6,2H7V3H6zM8,2H9V3H8zM9,2H10V3H9zM10,2H11V3H10zM11,2H12V3H11zM12,2H13V3H12zM14,2H15V3H14zM16,2H17V3H16zM18,2H19V3H18zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM24,2H25V3H24zM0,3H1V4H0zM2,3H3V4H2zM3,3H4V4H3zM4,3H5V4H4zM6,3H7V4H6zM8,3H9V4H8zM9,3H10V4H9zM10,3H11V4H10zM11,3H12V4H11zM12,3H13V4H12zM13,3H14V4H13zM15,3H16V4H15zM16,3H17V4H16zM18,3H19V4H18zM20,3H21V4H20zM21,3H22V4H21zM22,3H23V4H22zM24,3H25V4H24zM0,4H1V5H0zM2,4H3V5H2zM3,4H4V5H3zM4,4H5V5H4zM6,4H7V5H6zM10,4H11V5H10zM11,4H12V5H11zM14,4H15V5H14zM16,4H17V5H16zM18,4H19V5H18zM20,4H21V5H20zM21,4H22V5H21zM22,4H23V5H22zM24,4H25V5H24zM0,5H1V6H0zM6,5H7V6H6zM11,5H12V6H11zM14,5H15V6H14zM18,5H19V6H18zM24,5H25V6H24zM0,6H1V7H0zM1,6H2V7H1zM2,6H3V7H2zM3,6H4V7H3zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM16,6H17V7H16zM18,6H19V7H18zM19,6H20V7H19zM20,6H21V7H20zM21,6H22V7H21zM22,6H23V7H22zM23,6H24V7H23zM24,6H25V7H24zM8,7H9V8H8zM9,7H10V8H9zM10,7H11V8H10zM0,8H1V9H0zM6,8H7V9H6zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM13,8H14V9H13zM15,8H16V9H15zM16,8H17V9H16zM17,8H18V9H17zM18,8H19V9H18zM21,8H22V9H21zM22,8H23V9H22zM23,8H24V9H23zM1,9H2V10H1zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM7,9H8V10H7zM8,9H9V10H8zM10,9H11V10H10zM11,9H12V10H11zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM15,9H16V10H15zM19,9H20V10H19zM20,9H21V10H20zM21,9H22V10H21zM22,9H23V10H22zM23,9H24V10H23zM0,10H1V11H0zM1,10H2V11H1zM4,10H5V11H4zM6,10H7V11H6zM9,10H10V11H9zM13,10H14V11H13zM14,10H15V11H14zM15,10H16V11H15zM17,10H18V11H17zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM23,10H24V11H23zM24,10H25V11H24zM5,11H6V12H5zM7,11H8V12H7zM11,11H12V12H11zM12,11H13V12H12zM16,11H17V12H16zM17,11H18V12H17zM21,11H22V12H21zM24,11H25V12H24zM0,12H1V13H0zM3,12H4V13H3zM4,12H5V13H4zM5,12H6V13H5zM6,12H7V13H6zM8,12H9V13H8zM9,12H10V13H9zM10,12H11V13H10zM11,12H12V13H11zM12,12H13V13H12zM15,12H16V13H15zM18,12H19V13H18zM19,12H20V13H19zM24,12H25V13H24zM0,13H1V14H0zM2,13H3V14H2zM9,13H10V14H9zM13,13H14V14H13zM15,13H16V14H15zM16,13H17V14H16zM19,13H20V14H19zM23,13H24V14H23zM0,14H1V15H0zM3,14H4V15H3zM4,14H5V15H4zM6,14H7V15H6zM8,14H9V15H8zM9,14H10V15H9zM11,14H12V15H11zM12,14H13V15H12zM15,14H16V15H15zM17,14H18V15H17zM19,14H20V15H19zM20,14H21V15H20zM21,14H22V15H21zM23,14H24V15H23zM24,14H25V15H24zM0,15H1V16H0zM2,15H3V16H2zM10,15H11V16H10zM11,15H12V16H11zM14,15H15V16H14zM15,15H16V16H15zM19,15H20V16H19zM21,15H22V16H21zM22,15H23V16H22zM24,15H25V16H24zM0,16H1V17H0zM5,16H6V17H5zM6,16H7V17H6zM7,16H8V17H7zM9,16H10V17H9zM11,16H12V17H11zM13,16H14V17H13zM14,16H15V17H14zM16,16H17V17H16zM17,16H18V17H17zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM22,16H23V17H22zM8,17H9V18H8zM10,17H11V18H10zM12,17H13V18H12zM14,17H15V18H14zM16,17H17V18H16zM20,17H21V18H20zM0,18H1V19H0zM1,18H2V19H1zM2,18H3V19H2zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM11,18H12V19H11zM13,18H14V19H13zM16,18H17V19H16zM18,18H19V19H18zM20,18H21V19H20zM24,18H25V19H24zM0,19H1V20H0zM6,19H7V20H6zM9,19H10V20H9zM10,19H11V20H10zM12,19H13V20H12zM14,19H15V20H14zM15,19H16V20H15zM16,19H17V20H16zM20,19H21V20H20zM23,19H24V20H23zM0,20H1V21H0zM2,20H3V21H2zM3,20H4V21H3zM4,20H5V21H4zM6,20H7V21H6zM10,20H11V21H10zM12,20H13V21H12zM13,20H14V21H13zM15,20H16V21H15zM16,20H17V21H16zM17,20H18V21H17zM18,20H19V21H18zM19,20H20V21H19zM20,20H21V21H20zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM0,21H1V22H0zM2,21H3V22H2zM3,21H4V22H3zM4,21H5V22H4zM6,21H7V22H6zM13,21H14V22H13zM14,21H15V22H14zM15,21H16V22H15zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM23,21H24V22H23zM24,21H25V22H24zM0,22H1V23H0zM2,22H3V23H2zM3,22H4V23H3zM4,22H5V23H4zM6,22H7V23H6zM10,22H11V23H10zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM14,22H15V23H14zM17,22H18V23H17zM21,22H22V23H21zM22,22H23V23H22zM24,22H25V23H24zM0,23H1V24H0zM6,23H7V24H6zM9,23H10V24H9zM11,23H12V24H11zM14,23H15V24H14zM16,23H17V24H16zM17,23H18V24H17zM18,23H19V24H18zM19,23H20V24H19zM20,23H21V24H20zM24,23H25V24H24zM0,24H1V25H0zM1,24H2V25H1zM2,24H3V25H2zM3,24H4V25H3zM4,24H5V25H4zM5,24H6V25H5zM6,24H7V25H6zM8,24H9V25H8zM10,24H11V25H10zM12,24H13V25H12zM13,24H14V25H13zM14,24H15V25H14zM16,24H17V25H16zM17,24H18V25H17zM18,24H19V25H18zM21,24H22V25H21zM24,24H25V25H24z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg><small>contentpoet.hu</small></div></div>
+</div><div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>09</span></div></section></body></html>

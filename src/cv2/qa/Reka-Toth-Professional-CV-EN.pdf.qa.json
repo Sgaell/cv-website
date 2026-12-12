@@ -1,0 +1,304 @@
+{
+ "file": "../../Reka-Toth-Professional-CV-EN.pdf",
+ "checks": [
+  [
+   "pdftotext: required facts extracted (60)",
+   true,
+   ""
+  ],
+  [
+   "pdftotext: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdftotext: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pypdf: required facts extracted (60)",
+   true,
+   ""
+  ],
+  [
+   "pypdf: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pypdf: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdfminer: required facts extracted (60)",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdfplumber: required facts extracted (60)",
+   true,
+   ""
+  ],
+  [
+   "pdfplumber: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdfplumber: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pymupdf: required facts extracted (60)",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdftotext: section reading order",
+   true,
+   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+  ],
+  [
+   "pdftotext: job order and en-dash dates",
+   true,
+   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+  ],
+  [
+   "pypdf: section reading order",
+   true,
+   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+  ],
+  [
+   "pypdf: job order and en-dash dates",
+   true,
+   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+  ],
+  [
+   "pdfminer: section reading order",
+   true,
+   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+  ],
+  [
+   "pdfminer: job order and en-dash dates",
+   true,
+   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+  ],
+  [
+   "pdfplumber: section reading order",
+   true,
+   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+  ],
+  [
+   "pdfplumber: job order and en-dash dates",
+   true,
+   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+  ],
+  [
+   "pymupdf: section reading order",
+   true,
+   "[322, 813, 1411, 2102, 4732, 5146, 5651, 5723, 6055]"
+  ],
+  [
+   "pymupdf: job order and en-dash dates",
+   true,
+   "[2204, 2719, 2971, 3299, 3932, 3979, 4317, 4604]"
+  ],
+  [
+   "pdftotext: word sequence matches source",
+   true,
+   "ratio 0.979"
+  ],
+  [
+   "pdftotext: no doubled words",
+   true,
+   ""
+  ],
+  [
+   "pypdf: word sequence matches source",
+   true,
+   "ratio 0.979"
+  ],
+  [
+   "pypdf: no doubled words",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: word sequence matches source",
+   true,
+   "ratio 0.979"
+  ],
+  [
+   "pdfminer: no doubled words",
+   true,
+   ""
+  ],
+  [
+   "pdfplumber: word sequence matches source",
+   true,
+   "ratio 0.979"
+  ],
+  [
+   "pdfplumber: no doubled words",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: word sequence matches source",
+   true,
+   "ratio 0.979"
+  ],
+  [
+   "pymupdf: no doubled words",
+   true,
+   ""
+  ],
+  [
+   "fonts: all embedded",
+   true,
+   ""
+  ],
+  [
+   "fonts: no Type 3 fonts",
+   true,
+   ""
+  ],
+  [
+   "fonts: all have ToUnicode maps",
+   true,
+   ""
+  ],
+  [
+   "metadata: title/author/subject/keywords",
+   true,
+   ""
+  ],
+  [
+   "metadata: XMP dc:title",
+   true,
+   ""
+  ],
+  [
+   "document language set",
+   true,
+   "en-GB"
+  ],
+  [
+   "DisplayDocTitle",
+   true,
+   ""
+  ],
+  [
+   "tagged: MarkInfo/Marked",
+   true,
+   ""
+  ],
+  [
+   "tagged: StructTreeRoot",
+   true,
+   ""
+  ],
+  [
+   "tags: headings present",
+   true,
+   ""
+  ],
+  [
+   "tags: lists present",
+   true,
+   ""
+  ],
+  [
+   "tags: figures have alt text",
+   true,
+   "0 without /Alt"
+  ],
+  [
+   "bookmarks present",
+   true,
+   "10 entries"
+  ],
+  [
+   "links: all http(s)/mailto/tel",
+   true,
+   ""
+  ],
+  [
+   "links: email, phone, LinkedIn, website present",
+   true,
+   ""
+  ],
+  [
+   "bounds: all text inside a 6 mm safe area",
+   true,
+   "[]"
+  ]
+ ],
+ "warn": [],
+ "fonts": [
+  "DMSansCV-400",
+  "DMSansCV-600",
+  "DMSansCV-700"
+ ],
+ "meta": {
+  "/Title": "Réka Tóth: Professional CV (Marketing & Project Manager)",
+  "/Author": "Réka Tóth",
+  "/Subject": "Professional CV of Réka Tóth, marketing and project manager: digital marketing, performance marketing, marketing automation, AI solutions, project and event management.",
+  "/Keywords": "Réka Tóth, CV, resume, marketing manager, project manager, marketing strategy, digital marketing, performance marketing, PPC campaign management, Meta Ads, Google Ads, social media management, content strategy, brand management, marketing automation, AI solutions, business process optimization, CRM systems, project management, data analysis, creative direction, business development, event marketing, Budapest, Hungary"
+ },
+ "struct": {
+  "/NonStruct": 121,
+  "/LI": 26,
+  "/Lbl": 26,
+  "/P": 24,
+  "/L": 11,
+  "/Art": 11,
+  "/H3": 11,
+  "/H2": 9,
+  "/Link": 4,
+  "/Document": 1,
+  "/H1": 1
+ },
+ "outline": [
+  "Contact",
+  "Professional Summary",
+  "Key Achievements",
+  "Core Competencies",
+  "Professional Experience",
+  "Education",
+  "Awards and Public Speaking",
+  "Languages",
+  "Technical Skills",
+  "Additional Information"
+ ],
+ "links": [
+  "https://contentpoet.hu/",
+  "https://www.linkedin.com/in/rekatoth11/",
+  "mailto:w.tothreka@outlook.hu",
+  "tel:+36305291443"
+ ],
+ "pages": 2
+}

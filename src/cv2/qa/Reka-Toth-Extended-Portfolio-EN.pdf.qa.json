@@ -1,0 +1,272 @@
+{
+ "file": "../../Reka-Toth-Extended-Portfolio-EN.pdf",
+ "checks": [
+  [
+   "pdftotext: required facts extracted (33)",
+   true,
+   ""
+  ],
+  [
+   "pdftotext: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdftotext: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pypdf: required facts extracted (33)",
+   true,
+   ""
+  ],
+  [
+   "pypdf: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pypdf: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdfminer: required facts extracted (33)",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdfplumber: required facts extracted (33)",
+   false,
+   "missing: Corvinus University of Budapest, May 2025, Dec 2023, Jan 2020"
+  ],
+  [
+   "pdfplumber: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pdfplumber: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pymupdf: required facts extracted (33)",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: no letter-spaced fragments",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: no replacement or ligature characters",
+   true,
+   "[]"
+  ],
+  [
+   "pdftotext: section reading order",
+   true,
+   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+  ],
+  [
+   "pypdf: section reading order",
+   true,
+   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+  ],
+  [
+   "pdfminer: section reading order",
+   true,
+   "[323, 1958, 3815, 5648, 6555, 8467, 9970, 12470]"
+  ],
+  [
+   "pdfplumber: section reading order",
+   true,
+   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+  ],
+  [
+   "pymupdf: section reading order",
+   true,
+   "[340, 1970, 3815, 5648, 6559, 8471, 9991, 12474]"
+  ],
+  [
+   "pdftotext: every source word present",
+   true,
+   ""
+  ],
+  [
+   "pypdf: every source word present",
+   true,
+   ""
+  ],
+  [
+   "pdfminer: every source word present",
+   false,
+   "hotels"
+  ],
+  [
+   "pdfplumber: every source word present",
+   true,
+   ""
+  ],
+  [
+   "pymupdf: every source word present",
+   true,
+   ""
+  ],
+  [
+   "fonts: all embedded",
+   true,
+   ""
+  ],
+  [
+   "fonts: no Type 3 fonts",
+   true,
+   ""
+  ],
+  [
+   "fonts: all have ToUnicode maps",
+   true,
+   ""
+  ],
+  [
+   "metadata: title/author/subject/keywords",
+   true,
+   ""
+  ],
+  [
+   "metadata: XMP dc:title",
+   true,
+   ""
+  ],
+  [
+   "document language set",
+   true,
+   "en-GB"
+  ],
+  [
+   "DisplayDocTitle",
+   true,
+   ""
+  ],
+  [
+   "tagged: MarkInfo/Marked",
+   true,
+   ""
+  ],
+  [
+   "tagged: StructTreeRoot",
+   true,
+   ""
+  ],
+  [
+   "tags: headings present",
+   true,
+   ""
+  ],
+  [
+   "tags: lists present",
+   true,
+   ""
+  ],
+  [
+   "tags: figures have alt text",
+   true,
+   "0 without /Alt"
+  ],
+  [
+   "bookmarks present",
+   true,
+   "9 entries"
+  ],
+  [
+   "links: all http(s)/mailto/tel",
+   true,
+   ""
+  ],
+  [
+   "links: email, phone, LinkedIn, website present",
+   true,
+   ""
+  ],
+  [
+   "bounds: all text inside a 6 mm safe area",
+   true,
+   "[]"
+  ]
+ ],
+ "warn": [
+  "pypdf: adjacent repeated words (side-by-side labels): Agency,Corvinus",
+  "pdfminer: adjacent repeated words (side-by-side labels): Agency",
+  "pdfplumber: adjacent repeated words (side-by-side labels): months,Content",
+  "pymupdf: adjacent repeated words (side-by-side labels): Agency,Corvinus"
+ ],
+ "fonts": [
+  "Anton-Regular",
+  "DMSansCV-400",
+  "DMSansCV-600",
+  "DMSansCV-700",
+  "InstrumentSerif-Italic",
+  "InstrumentSerif-Regular"
+ ],
+ "meta": {
+  "/Title": "Réka Tóth: Extended Portfolio",
+  "/Author": "Réka Tóth",
+  "/Subject": "Extended portfolio of Réka Tóth: career timeline, growth and performance marketing case studies, events and operations, technology, AI and automation, own products, creative work and credentials.",
+  "/Keywords": "Réka Tóth, portfolio, marketing, performance marketing, case studies, event management, rally logistics, marketing automation, AI solutions, process optimization, entrepreneurship, Along, M Event Management, Content Poet, creative direction"
+ },
+ "struct": {
+  "/NonStruct": 569,
+  "/P": 65,
+  "/LI": 33,
+  "/H3": 24,
+  "/H2": 22,
+  "/Figure": 21,
+  "/Link": 13,
+  "/H1": 9,
+  "/L": 7,
+  "/Art": 5,
+  "/Lbl": 5,
+  "/Em": 2,
+  "/Document": 1,
+  "/BlockQuote": 1
+ },
+ "outline": [
+  "Cover",
+  "01 Positioning",
+  "02 Career",
+  "03 Growth and performance",
+  "04 Events and operations",
+  "05 Technology and AI",
+  "06 Founder and creative work",
+  "07 Credentials",
+  "08 Beyond the CV and contact"
+ ],
+ "links": [
+  "https://along.hu/",
+  "https://balkantrophy.hu/",
+  "https://calendly.com/contentpoet/meeting",
+  "https://contentpoet.hu/",
+  "https://contentpoet.hu/ppc.html",
+  "https://grandgt.eu/",
+  "https://meventmanagement.eu/",
+  "https://wenna.hu/",
+  "https://www.linkedin.com/in/rekatoth11/",
+  "https://www.meventmanagement.eu/",
+  "mailto:w.tothreka@outlook.hu",
+  "tel:+36305291443"
+ ],
+ "pages": 9
+}
