@@ -1,6 +1,7 @@
 # Extended Portfolio (English) -> pf_en.html, rendered by render.js (A4, tagged, bookmarks)
 import os, base64, io
 from pf_copy import EN
+from pf_copy_hu import HU
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def qr_svg(url):
@@ -334,7 +335,7 @@ def build(T):
     # 4 GROWTH
     G=T['p4']
     dib=f'''<div class="vis"><span class="k">{G["dib_vk"]}</span><div class="bars2"><div style="height:31%;background:#CFC8BE"><span>1x</span></div><div style="height:93%;background:var(--rose)"><span>3x</span></div></div><div class="bars2l"><span>{G["dib_b1"]}</span><span>{G["dib_b2"]}</span></div><p class="muted" style="font-size:6.6pt;margin-top:2mm">{G["dib_note"]}</p></div>'''
-    pin=f'''<div class="vis"><span class="k">{G["pin_vk"]}</span><div class="hb" style="margin-top:3mm"><div class="r"><span>{G["pin_t"]}</span><div class="t"><i style="width:3.2%;background:#1C1C1E"></i><em>10,000</em></div></div><div class="r"><span>{G["pin_f"]}</span><div class="t"><i style="width:100%;background:var(--teal)"></i><em>310,000</em></div></div></div><span class="k" style="display:block;margin-top:3mm">{G["pin_dk"]}</span><div class="days"><i style="left:20%;background:var(--teal)"></i><span style="left:20%;top:2mm">{G["pin_d20"]}</span><i style="left:100%;background:#CFC8BE"></i><span style="left:88%;top:2mm">{G["pin_d100"]}</span></div></div>'''
+    pin=f'''<div class="vis"><span class="k">{G["pin_vk"]}</span><div class="hb" style="margin-top:3mm"><div class="r"><span>{G["pin_t"]}</span><div class="t"><i style="width:3.2%;background:#1C1C1E"></i><em>{T.get("pin_n1","10,000")}</em></div></div><div class="r"><span>{G["pin_f"]}</span><div class="t"><i style="width:100%;background:var(--teal)"></i><em>{T.get("pin_n2","310,000")}</em></div></div></div><span class="k" style="display:block;margin-top:3mm">{G["pin_dk"]}</span><div class="days"><i style="left:20%;background:var(--teal)"></i><span style="left:20%;top:2mm">{G["pin_d20"]}</span><i style="left:100%;background:#CFC8BE"></i><span style="left:88%;top:2mm">{G["pin_d100"]}</span></div></div>'''
     esa=f'''<div class="vis" style="display:flex;flex-direction:column;justify-content:space-between;background:#1F2B4A;color:#fff"><span class="k" style="color:#C9D3F2">{G["esa_vk"]}</span><b class="big" style="font-size:40pt;color:#fff">ESA</b><span style="font-size:7.4pt;color:#C9D3F2;line-height:1.35">{G["esa_v"]}</span></div>'''
     vis={'dib':dib,'pin':pin,'esa':esa}
     o.append(f'''<section class="page">{run(T,"03",T["chapters"][2])}<div class="in">
@@ -423,10 +424,10 @@ def build(T):
     body=h[b:].replace('<figcaption>','<p class="cap">').replace('</figcaption>','</p>').replace('<figure>','<div class="fg">').replace('</figure>','</div>')
     import re as _re
     # keep hyphenated compounds on one line so extractors don't split them ("go-to- market")
-    body=_re.sub(r'>([^<]+)<', lambda m: '>'+_re.sub(r'(?<![\w/.@-])([A-Za-zÀ-ž0-9]+(?:-[A-Za-zÀ-ž0-9]+)+)(?![\w/@-]|\.\w)', r'<span class="nw">\1</span>', m.group(1))+'<', body)
+    body=_re.sub(r'>([^<]+)<', lambda m: '>'+_re.sub(r'(?<![\w/.@-])([A-Za-zÀ-ž0-9]+(?:-[A-Za-zÀ-ž0-9]+)+(?![\w/@-]|\.\w))([.,;:!?)]?)', r'<span class="nw">\1\2</span>', m.group(1))+'<', body)
     return h[:a]+css+body
 
 if __name__=='__main__':
-    for T in (EN,):
+    for T in (EN, HU):
         open(os.path.join(HERE,f'pf_{T["lang"]}.html'),'w',encoding='utf-8').write(build(T))
     print('ok')
