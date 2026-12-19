@@ -21,10 +21,10 @@ python3 ats_hu.py
 node render.js ats_hu.html /tmp/ats_hu.pdf
 node render.js pf_hu.html /tmp/pf_hu.pdf
 python3 meta.py /tmp/ats_hu.pdf $OUT/Toth-Reka-Oneletrajz-HU.pdf hu-HU \
-  "Tóth Réka: szakmai önéletrajz (marketing- és projektmenedzser)" "Tóth Réka" \
-  "Tóth Réka marketing- és projektmenedzser szakmai önéletrajza: digitális marketing, brand building, marketing automation és projektmenedzsment." \
-  "Tóth Réka, önéletrajz, CV, marketingmenedzser, projektmenedzser, PR- és marketingmenedzser, digitális marketing, brand building, marketing automation, marketingstratégia, social media, PR, content strategy, copywriting, e-mail marketing, influencer marketing, event marketing, performance marketing, PPC, Meta Ads, Google Ads, GA4, Search Console, SEO, data analytics, AI agentek, CRM, WordPress, no-code, projektmenedzsment, creative direction, üzletfejlesztés, Budapest, Székesfehérvár, Dunaújváros" \
-  "Elérhetőség|Munkavégzés helye:;;Szakmai profil|SZAKMAI PROFIL;;Kiemelt eredmények|KIEMELT EREDMÉNYEK;;Szakmai tapasztalat|SZAKMAI TAPASZTALAT;;Szakmai kompetenciák|SZAKMAI KOMPETENCIÁK;;Szakmai tapasztalat (folytatás)|FOLYTATÁS;;Saját termékprojektek|SAJÁT TERMÉKPROJEKTEK;;Tanulmányok|TANULMÁNYOK;;Szakmai elismerések és előadások|SZAKMAI ELISMERÉSEK;;Nyelvtudás és eszközismeret|NYELVTUDÁS ÉS"
+  "Tóth Réka: önéletrajz (célpozíció: CRM kampánymenedzser)" "Tóth Réka" \
+  "Tóth Réka önéletrajza, célpozíció: CRM kampánymenedzser. CRM, e-mail marketing, marketing automation, kampánymenedzsment és analytics." \
+  "Tóth Réka, önéletrajz, CV, CRM kampánymenedzser, CRM, e-mail marketing, hírlevél, marketing automation, customer segmentation, A/B testing, customer journey mapping, kampánytervezés, Brevo, MailerLite, ActiveCampaign, analytics, GA4, Search Console, PPC, Meta Ads, Google Ads, landing page, PR & Marketing Manager, projektmenedzsment, Budapest, Székesfehérvár, Dunaújváros" \
+  "Elérhetőség|Munkavégzés helye:;;Szakmai profil|SZAKMAI PROFIL;;Kiemelt eredmények|KIEMELT EREDMÉNYEK;;Szakmai tapasztalat|SZAKMAI TAPASZTALAT;;Szakmai tapasztalat (folytatás)|FOLYTATÁS;;Szakmai kompetenciák|SZAKMAI KOMPETENCIÁK;;Saját termékprojektek|SAJÁT TERMÉKPROJEKTEK;;Tanulmányok|TANULMÁNYOK;;Szakmai elismerések és előadások|SZAKMAI ELISMERÉSEK;;Nyelvtudás és eszközismeret|NYELVTUDÁS ÉS"
 python3 meta.py /tmp/pf_hu.pdf $OUT/Toth-Reka-Portfolio-HU.pdf hu-HU \
   "Tóth Réka: portfólió" "Tóth Réka" \
   "Tóth Réka portfóliója: szakmai profil, karrier, növekedési esettanulmányok, rendezvények és projektek, technológia és automatizáció, saját termékek, kreatív munkák, végzettség és szakmai elismerések." \

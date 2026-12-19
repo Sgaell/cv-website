@@ -23,7 +23,7 @@ HU = dict(
 .pos-top .lede{{font-size:15.5pt;line-height:1.18}}
 .venn{{margin-top:8mm}} .pull{{margin-top:8mm}} .look{{margin-top:7mm}}
 .in span.nw,.in .cs span.nw,.in .toolkit span.nw,.in .int span.nw{{display:inline;white-space:nowrap}}
-.role-i{{padding:2.2mm 0}} .roles{{margin-top:9mm}}
+.role-i{{padding:1.7mm 0}} .roles{{margin-top:7mm}}
 .cover .top span:last-child{{background:{GREEN};color:#fff;font-weight:700;padding:1mm 3.2mm;border-radius:99px}}
 .foot span:first-child{{background:{GREEN};color:#fff;font-weight:700;padding:.3mm 2.4mm;border-radius:99px}}
 .cta li a[href="https://contentpoet.hu/"]{{background:{GREEN};color:#fff;font-weight:700;padding:.3mm 2.4mm;border-radius:99px;border:0}}
@@ -47,7 +47,7 @@ HU = dict(
       ('Projektmenedzsment és hatékonyság','Összehangolt feladatok és egyszerűbb munkafolyamatok, akár heti 25 óra megtakarítással egy projekten.'),
       ('Product thinking','Saját termékek fejlesztése, az ötlettől a márkán és designon át a piacra lépésig.'),
     ],
-    look=[('Munkavégzés','Teljes munkaidős pozíció vagy projektalapú együttműködés.'),('Fókusz','Digitális marketing, brand &amp; content, marketing automation és projektmenedzsment.'),('Helyszín','Budapest, Székesfehérvár, Dunaújváros vagy távmunka.')],
+    look=[('Munkavégzés','Teljes munkaidős pozíció vagy projektalapú együttműködés.'),('Célpozíció','CRM kampánymenedzser: CRM, e-mail marketing, marketing automation és analytics.'),('Helyszín','Budapest, Székesfehérvár, Dunaújváros vagy távmunka.')],
     figs=[('6','év marketingtapasztalat'),('25','márka, amelynek marketingjén dolgoztam'),('3×','weboldalforgalom a DiBooknál, négy hónap alatt, éves összevetésben'),('25 ó','akár ennyi heti megtakarítás egyetlen projekten'),('1000+','résztvevő a szervezésünkben megvalósult céges eseményeken'),('4','nyelv: magyar, angol, orosz és horvát (különböző szinteken)')],
   ),
 
@@ -74,13 +74,13 @@ HU = dict(
     pins=[],
     h2='Szakmai állomások',
     roles=[
-      ('2025. július – jelenleg','PR- és marketingmenedzser · Legend Rally, Balkan Trophy, Wenna, Routon','Több márka marketingje és PR-ja, weboldalak fejlesztése, közös marketingrendszerek kialakítása, ügyvezetői támogatás és rendezvénylogisztika.'),
-      ('2026. november – jelenleg','Alapító · M Event Management','Rendezvénycsapatok munkáját támogató digitális platform: product strategy, design és go-to-market. Tervezett indulás: 2027 tavasza.'),
+      ('2025. július – jelenleg','PR &amp; Marketing Manager és a CEO személyi asszisztense · Intercontinental Management Kft.','Almárkák: Legend Rally, Balkan Trophy, The Grand GT, Wenna, Routon. Hírlevélrendszer, kampányok, weboldalak, CEO-asszisztencia, nemzetközi rallyk.'),
+      ('2026. november – jelenleg','Alapító · M Event Management','All-in-one webes és mobilplatform rendezvényekhez: product strategy, design és go-to-market. Tervezett indulás: 2027 tavasza.'),
       ('2026. július – jelenleg','Alapító · Along','GPS-alapú randiélmények Budapesten. A koncepciótól a kommunikáción és weboldalon át a termékcsomagokig.'),
-      ('2020 – jelenleg','Önálló marketingszakember · Content Poet','25 márka marketingjének támogatása, stratégia, kampányok, tartalmak, kreatívok és riportálás.'),
-      ('2024. január – 2025. május','Executive Manager · Beasy Marketing Agency','Ügyfélprojektek, marketing és az ügynökség napi működésének koordinálása.'),
-      ('2022. április – 2024. szeptember','Virtuális asszisztens','Adminisztráció, digitális marketing és ügyféltámogatás távoli ügyfeleknek.'),
-      ('2021','Junior marketingmenedzser · Corvinus Innovációs Kutatóközpont','Online és offline marketing, riportálás és egy országos vállalkozói verseny kommunikációja.'),
+      ('2020 – jelenleg','Önálló marketingszakember · Content Poet','E-mail marketing, landing page-ek, Meta és Google Ads, AI agentek; ügyfélprojektek 25 márkánál.'),
+      ('2024. január – 2025. május','Executive Manager · Beasy Marketing Agency','Az ügynökség napi működése és marketingje: ügyfélkampányok, feladatok és határidők koordinálása, kivitelezés.'),
+      ('2022. április – 2024. szeptember','Virtuális asszisztens','Távoli ügyfeleim napi adminisztrációja, digitális marketingje és ügyfélkommunikációja.'),
+      ('2021','Junior marketingmenedzser · Corvinus Innovációs Kutatóközpont','Online és offline kommunikáció, marketinganyagok, riportok és egy országos vállalkozói verseny marketingje.'),
       ('2020','Marketing · OKTONDI','A rendezvények leállása után a marketingben folytattam a szakmai pályámat.'),
       ('2018. július – 2020. január','Rendezvényszervező · Székesfehérvár városa','Városi események, stadionrendezvények, workshopok és 1000+ fős céges napok szervezése.'),
       ('2018. október – 2022','Marketingvezető, majd HR · Corvinus Tourism Club','Két év marketingvezetés; egyetemi gerillakampányunk megduplázta a taglétszámot. Később az onboardinggal foglalkoztam.'),
@@ -100,7 +100,7 @@ HU = dict(
       ('esa','Stratégia · Közszféra','ESA – kommunikáció a STEM-pályák népszerűsítésére','Hogyan lehet megszólítani a továbbtanulás előtt álló középiskolás lányokat, és közelebb hozni hozzájuk a természettudományos és műszaki pályákat?','Célcsoporthoz igazított kommunikációs terv kidolgozása, iskolalátogatásokat is magában foglaló koncepcióval.','Az Európai Űrügynökség (ESA) számára készített és átadott kommunikációs terv.'),
     ],
     tk_h='Marketingeszköztár', tk_p='<b>Csatornák</b>Organic és paid social, valamint owned és earned media összehangolása.',
-    tk=[('Konverzió','Google Ads, Meta Ads, landing page copy, e-mail marketing és OptiMonk pop-upok.'),('Mérés','GA4, Search Console, Semrush, Windsor.ai; közös dashboard és rendszeres riportálás.')],
+    tk=[('CRM és konverzió','Hírlevélrendszerek, e-mail marketing, customer segmentation, A/B testing, landing page-ek, OptiMonk pop-upok; Google Ads és Meta Ads.'),('Mérés','GA4, Search Console, Semrush, Windsor.ai; közös dashboard és rendszeres riportálás.')],
   ),
 
   p5=dict(
@@ -108,11 +108,11 @@ HU = dict(
     lede='Egy rendezvényen rengeteg apró részletnek kell a megfelelő pillanatban találkoznia. Szeretem azokat a projekteket, amelyek egyszerre igényelnek precíz tervezést, gyors döntéseket és jó együttműködést.',
     rb_k='Rally-logisztika', rb_h='12 napos nemzetközi offroad rally',
     rb=[('12','nap'),('80','résztvevő'),('3','ország'),('10','szálloda')],
-    rb_p='A szállások, útvonalak és menetrendek összehangolása, valamint a több országot érintő mezőny logisztikájának koordinálása.',
+    rb_p='Egyeztetek a szállodákkal és a helyszínekkel, összehangolom a programokat, útvonalakat és a résztvevők tájékoztatását, valamint tolmácsolok.',
     photos=[('lrbg.jpg','Raliautó füstben egy versenyen','Legend Rally – a helyszínen'),('ny2.jpg','Piros terepjáró sáros pályán','Offroad szakasz'),('lan2.jpg','Balkan Trophy 2026 nyakpántok és kitűzők','Balkan Trophy 2026 – kitűzők')],
     list=[
       ('#F7D070','1000+','Résztvevő','Székesfehérvár hivatalos rendezvénycsapatában városi események, a MOL Aréna Sóstó rendezvényei, nagyvállalati napok, vezetői találkozók és workshopok szervezésén dolgoztam (2018–2020).'),
-      ('#D58A94','~200','Közel 200 fő','Kétnapos rendezvények szervezése, a regisztrációtól a lebonyolítási menetrendig.'),
+      ('#D58A94','10–12','Napos nemzetközi rallyk','2–3 országot érintő rallyk szervezése, valamint akár 200 fős, kétnapos rendezvények a regisztrációtól a lebonyolításig.'),
       ('#2BB5A8','1.','Első Videostreamer Nap','Én szerveztem meg Székesfehérvár első ilyen rendezvényét.'),
     ],
     strip=[('tr0.jpg','Piros terepjáró sziklás hegyi úton','067-es autó'),('tr5.jpg','Hajtűkanyarok Észak-Macedóniában','Hajtűkanyarok, Észak-Macedónia'),('ohr.jpg','Naplemente az Ohridi-tó felett','Ohridi-tó'),('ny1.jpg','Terepjáró egy rali rajtkapujánál','Nyíregyházi rajt')],
@@ -122,7 +122,7 @@ HU = dict(
     h1='Több idő az <span class="s">értékteremtő munkára</span>',
     lede='Nem önmagáért használom a technológiát. Először azt nézem meg, hol akad el a munka, és csak utána választok eszközt. AI agenteket, automatizációkat és egyedi felületeket építek olyan feladatokra, amelyek ma több időt visznek el, mint amennyit kellene.',
     h25='akár ennyi heti megtakarítás egyetlen projekten', auto_k='Automatizált területek',
-    auto=['Tartalomgyártás','E-mailek szortírozása','Sales bot','CRM-folyamatok','Rendezvényes beléptetés','Szervezés'],
+    auto=['CRM- és sales-folyamatok','E-mailek szortírozása','Tartalomgyártás','Rendezvénybeléptetés'],
     fl_h='Széttagolt folyamatok helyett közös rendszer', before='Előtte',
     flows=[
       (['GA4','Search Console','1. oldal','2. oldal','3. oldal'],'Analytics','Az összes kezelt WordPress-oldal adatai egy helyen: GA4 és Search Console, óránkénti frissítéssel.'),
@@ -147,7 +147,7 @@ HU = dict(
     m_k='Saját termékem · tervezett indulás: 2027 tavasza',
     m_p='Rendezvényszervezőként megtapasztaltam, milyen nehéz több táblázat, kommunikációs csatorna és különálló eszköz között dolgozni. Az M erre a problémára készül megoldást adni: a tervezéstől és regisztrációtól a csapatszervezésig és a rendezvénynapig.</p><p>Saját hozzájárulásom: product strategy, design és go-to-market tervezése. Fejlesztés alatt.',
     cp_k='Saját vállalkozásom · 2020 óta', cp_h='Önálló marketingszakmai vállalkozás',
-    cp_p='2020 óta 25 márka marketingjén dolgozom. Stratégiát tervezek, tartalmat készítek, kreatív anyagokat és kampányokat építek, majd az eredményeket is elemzem. Válogatott együttműködések: DiBook, Weborigo (2022 óta), Zyntern, Improwww Marketing Agency, Mark My Professor, Local Hero Tour (CIB Bank), Telemeteor, Albániamagyarul és MyFashion Debrecen.',
+    cp_p='2020 óta 25 márka marketingjén dolgozom. Stratégiát tervezek, tartalmat készítek, kreatív anyagokat és kampányokat építek, majd az eredményeket is elemzem. Válogatott együttműködések: DiBook, Weborigo (2022 óta), Zyntern, Improwww Marketing Agency, Mark My Professor, Local Hero Tour, Telemeteor, Albániamagyarul és MyFashion Debrecen.',
     cw_h='Válogatott kreatív munkák',
     cw=[
       ('tm1.jpg','Telemeteor eSIM Instagram-story','Telemeteor eSIM','14 részes Instagram Story-sorozat'),
@@ -179,7 +179,7 @@ HU = dict(
     gtk_h='Két személyes adalék',
     gtk=['A Corvinus Tourism Clubban rendezvényeinkkel és versenyeredményeinkkel egy ma már nemzetközi turisztikai hallgatói hálózat létrejöttét is segítettük.','A marketing iránti kíváncsiságom jóval az egyetem előtt kezdődött: 14 évesen szombatonként anyukám marketing- és e-kereskedelmi óráira jártam az EDUTUS-on. A B kategóriás jogosítványommal a helyszíni projektekre is mobilisan tudok érkezni.'],
     cl_h='Márkák és projektek',
-    clients='Balkan Trophy · Legend Rally · Wenna · Routon · Grand GT · DiBook · Weborigo · Zyntern · Improwww Marketing Agency · Mark My Professor · Femik · Local Hero Tour (CIB Bank) · Cruise Plus · Albániamagyarul · Telemeteor · MyFashion Debrecen · Mineshow · Beasy Marketing Agency · Corvinus Innovációs Kutatóközpont · Telekom PlayIT Show · Snowattack · Budapest Comic Con · ESA (kommunikációs terv)',
+    clients='Balkan Trophy · Legend Rally · Wenna · Routon · The Grand GT · DiBook · Weborigo · Zyntern · Improwww Marketing Agency · Mark My Professor · Femik · Local Hero Tour · Cruise Plus · Albániamagyarul · Telemeteor · MyFashion Debrecen · Mineshow · Beasy Marketing Agency · Corvinus Innovációs Kutatóközpont · Telekom PlayIT Show · Snowattack · Budapest Comic Con · ESA (kommunikációs terv)',
   ),
 
   p9=dict(
@@ -189,7 +189,7 @@ HU = dict(
     bw_h='A munkán túl',
     bw=[('#D58A94','24+ év néptánc','A magyar néptánc gyermekkorom óta része az életemnek. Magyarországot nemzetközi rendezvényeken is képviseltem, többek között Zakopanéban (2017) és a görögországi Paraliában (2018).','fd1.jpg','Magyar néptáncosok a színpadon Zakopanéban'),('#2BB5A8','3 ügetőló','Két évig résztulajdonos voltam egy Kincsem parki versenyistállóban. Az egyik lovunk egymás után három versenyt nyert.','horse2.jpg','Réka az egyik lovával'),('#F7D070','20 ország','Szeretek idegen kultúrákat felfedezni. Éltem Zágrábban, és hat hetet töltöttem Svájcban is.','tr9.jpg','Bougainvillea-lépcső Albániában')],
     cta_h='Dolgozzunk együtt',
-    cta_p='Olyan csapatot keresek, ahol a marketing a vállalkozás céljainak része, ahol van tér az ötletekre, és ahol a jó együttműködésből kézzelfogható eredmények születnek. Digitális marketing, content strategy, brand building és MarTech területén keresek teljes munkaidős vagy projektalapú lehetőséget.',
+    cta_p='Olyan csapatot keresek, ahol a marketing a vállalkozás céljainak része, ahol van tér az ötletekre, és ahol a jó együttműködésből kézzelfogható eredmények születnek. CRM- és kampánymenedzsment, e-mail marketing és marketing automation területén keresek teljes munkaidős vagy projektalapú lehetőséget.',
     l_mail='E-mail', l_phone='Telefon', l_web='Portfólió', l_call='Időpont',
   ),
 )
