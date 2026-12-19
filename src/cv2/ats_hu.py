@@ -10,8 +10,8 @@ CSS = BASE_CSS.replace('#D58A94', GREEN) + f"""
 p,li{{text-align:justify;text-align-last:left}}
 .contact,.org,.focus,.role{{text-align:left}}
 .head{{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm}}
-.web{{display:inline-block;background:{GREEN};color:{NAVY};font-weight:700;font-size:11pt;padding:2.2pt 9pt;border-radius:99px;border:0;margin-top:4pt;white-space:nowrap}}
-.contact a.w{{background:{GREEN};color:{NAVY};font-weight:700;padding:0 4pt;border-radius:99px;border:0}}
+.web{{display:inline-block;background:{GREEN};color:#fff;font-weight:700;font-size:11pt;padding:2.2pt 9pt;border-radius:99px;border:0;margin-top:4pt;white-space:nowrap}}
+.contact a.w{{background:{GREEN};color:#fff;font-weight:700;padding:0 4pt;border-radius:99px;border:0}}
 .org .d{{color:{GREEN_D}}}
 .kv b{{font-weight:600}}
 .proj p{{margin:0 0 3.5pt}}

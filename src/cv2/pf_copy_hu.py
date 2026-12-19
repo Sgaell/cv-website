@@ -24,9 +24,9 @@ HU = dict(
 .venn{{margin-top:8mm}} .pull{{margin-top:8mm}} .look{{margin-top:7mm}}
 .in span.nw,.in .cs span.nw,.in .toolkit span.nw,.in .int span.nw{{display:inline;white-space:nowrap}}
 .role-i{{padding:2.2mm 0}} .roles{{margin-top:9mm}}
-.cover .top span:last-child{{background:{GREEN};color:{NAVY};font-weight:700;padding:1mm 3.2mm;border-radius:99px}}
-.foot span:first-child{{background:{GREEN};color:{NAVY};font-weight:700;padding:.3mm 2.4mm;border-radius:99px}}
-.cta li a[href="https://contentpoet.hu/"]{{background:{GREEN};color:{NAVY};font-weight:700;padding:.3mm 2.4mm;border-radius:99px;border:0}}
+.cover .top span:last-child{{background:{GREEN};color:#fff;font-weight:700;padding:1mm 3.2mm;border-radius:99px}}
+.foot span:first-child{{background:{GREEN};color:#fff;font-weight:700;padding:.3mm 2.4mm;border-radius:99px}}
+.cta li a[href="https://contentpoet.hu/"]{{background:{GREEN};color:#fff;font-weight:700;padding:.3mm 2.4mm;border-radius:99px;border:0}}
 """,
 
   p2=dict(

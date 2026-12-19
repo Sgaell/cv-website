@@ -266,7 +266,7 @@ def run(T, n, chap):
     return f'<div class="run" aria-hidden="true"><span><b>{T["name"]}</b> · {T["pf"]}</span><span>{n} · {chap}</span></div>'
 
 def foot(T, n):
-    return f'<div class="foot" aria-hidden="true"><span>contentpoet.hu</span><span>{n:02d}</span></div>'
+    return f'<div class="foot"><a href="https://contentpoet.hu/"><span>contentpoet.hu</span></a><span>{n:02d}</span></div>'
 
 def img(f):
     return f'img/{f}'
@@ -277,7 +277,7 @@ def build(T):
     # 1 COVER
     o.append(f'''<section class="page cover" aria-label="{T["cover_aria"]}">
 <div class="ph"><img src="{img("pro_cover.jpg")}" alt="{T["photo_alt"]}"></div>
-<div class="top"><span>{T["pf"]} · 2026</span><span>contentpoet.hu</span></div>
+<div class="top"><span>{T["pf"]} · 2026</span><a href="https://contentpoet.hu/"><span>contentpoet.hu</span></a></div>
 <h1 class="name">{T["name_cover"]}</h1>
 <p class="tagline">{T["tagline"]}</p>
 <p class="role">{T["role"]}</p>
