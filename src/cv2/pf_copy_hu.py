@@ -112,7 +112,7 @@ HU = dict(
     photos=[('lrbg.jpg','Raliautó füstben egy versenyen','Legend Rally – a helyszínen'),('ny2.jpg','Piros terepjáró sáros pályán','Offroad szakasz'),('lan2.jpg','Balkan Trophy 2026 nyakpántok és kitűzők','Balkan Trophy 2026 – kitűzők')],
     list=[
       ('#F7D070','1000+','Résztvevő','Székesfehérvár hivatalos rendezvénycsapatában városi események, a MOL Aréna Sóstó rendezvényei, nagyvállalati napok, vezetői találkozók és workshopok szervezésén dolgoztam (2018–2020).'),
-      ('#D58A94','10–12','Napos nemzetközi rallyk','2–3 országot érintő rallyk szervezése, valamint akár 200 fős, kétnapos rendezvények a regisztrációtól a lebonyolításig.'),
+      ('#D58A94','2–12','Napos rendezvények','Számtalan többnapos rendezvény koordinációja, a 2–3 napos versenyektől a 10–12 napos, 2–3 országot érintő nemzetközi rallykig.'),
       ('#2BB5A8','1.','Első Videostreamer Nap','Én szerveztem meg Székesfehérvár első ilyen rendezvényét.'),
     ],
     strip=[('tr0.jpg','Piros terepjáró sziklás hegyi úton','067-es autó'),('tr5.jpg','Hajtűkanyarok Észak-Macedóniában','Hajtűkanyarok, Észak-Macedónia'),('ohr.jpg','Naplemente az Ohridi-tó felett','Ohridi-tó'),('ny1.jpg','Terepjáró egy rali rajtkapujánál','Nyíregyházi rajt')],

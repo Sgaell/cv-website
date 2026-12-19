@@ -47,7 +47,7 @@ def build():
       'Egy projekten akár heti 25 munkaóra megtakarítását értem el a CRM- és sales-folyamatok, az e-mailek szortírozása, a tartalomgyártás és a rendezvénybeléptetés automatizálásával.',
       '<b>DiBook:</b> négy hónap alatt háromszorosára nőtt a weboldal forgalma az előző év azonos időszakához képest. A nulláról építettem fel a tartalomrendszert és a micro-influencer közösséget. Az eladások is növekedtek.',
       '<b>Pinterest:</b> egy 100 napos kampányhoz 10&nbsp;000 megjelenés volt a kitűzött cél. Ezt 20 nap alatt elértem, a kampány végére pedig 310&nbsp;000 organikus megjelenést hoztam.',
-      '<b>Nemzetközi projektkoordináció:</b> egy 12 napos offroad rally logisztikája, 80 résztvevő, 3 ország, 10 szálloda. Korábban 1000 fő feletti céges rendezvényeken is dolgoztam.',
+      '<b>Nemzetközi projektkoordináció:</b> számtalan többnapos rendezvény koordinációja, a 2–3 napos versenyektől a 10–12 naposakig. Korábban 1000 fő feletti céges rendezvényeken is dolgoztam.',
     ])+'</section>')
     o.append('<section><h2>Szakmai tapasztalat</h2>')
     o.append('<article class="job"><h3>PR &amp; Marketing Manager és a CEO személyi asszisztense</h3><p class="org">Intercontinental Management Kft. | <span class="d">2025. július – jelenleg</span></p>'
