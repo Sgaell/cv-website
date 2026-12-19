@@ -29,7 +29,7 @@ BODY = [
 ]
 
 def build():
-    o=['<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>Tóth Réka: motivációs levél (Szerencsejáték Zrt., CRM kampánymenedzser)</title>',
+    o=['<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>Tóth Réka: cover letter (Szerencsejáték Zrt., CRM kampánymenedzser)</title>',
        f'<meta name="author" content="Tóth Réka"><style>{CSS}</style></head><body><main>']
     o.append('<header><div class="head"><div><h1>Tóth Réka</h1><p class="role">CRM kampánymenedzser</p></div>'
              '<a class="web" href="https://contentpoet.hu/">contentpoet.hu</a></div>'
