@@ -47,7 +47,7 @@ HU = dict(
       ('Projektmenedzsment és hatékonyság','Összehangolt feladatok és egyszerűbb munkafolyamatok, akár heti 25 óra megtakarítással egy projekten.'),
       ('Product thinking','Saját termékek fejlesztése, az ötlettől a márkán és designon át a piacra lépésig.'),
     ],
-    look=[('Munkavégzés','Teljes munkaidős pozíció vagy projektalapú együttműködés.'),('Célpozíció','CRM kampánymenedzser: CRM, e-mail marketing, marketing automation és analytics.'),('Helyszín','Budapest, Székesfehérvár, Dunaújváros vagy távmunka.')],
+    look=[('Munkavégzés','Teljes munkaidős pozíció vagy projektalapú együttműködés.'),('Fókusz','CRM kampánymenedzsment, e-mail marketing, marketing automation és analytics.'),('Helyszín','Budapest, Székesfehérvár, Dunaújváros vagy távmunka.')],
     figs=[('6','év marketingtapasztalat'),('25','márka, amelynek marketingjén dolgoztam'),('3×','weboldalforgalom a DiBooknál, négy hónap alatt, éves összevetésben'),('25 ó','akár ennyi heti megtakarítás egyetlen projekten'),('1000+','résztvevő a szervezésünkben megvalósult céges eseményeken'),('4','nyelv: magyar, angol, orosz és horvát (különböző szinteken)')],
   ),
 

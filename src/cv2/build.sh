@@ -21,8 +21,8 @@ python3 ats_hu.py
 node render.js ats_hu.html /tmp/ats_hu.pdf
 node render.js pf_hu.html /tmp/pf_hu.pdf
 python3 meta.py /tmp/ats_hu.pdf $OUT/Toth-Reka-Oneletrajz-HU.pdf hu-HU \
-  "Tóth Réka: önéletrajz (célpozíció: CRM kampánymenedzser)" "Tóth Réka" \
-  "Tóth Réka önéletrajza, célpozíció: CRM kampánymenedzser. CRM, e-mail marketing, marketing automation, kampánymenedzsment és analytics." \
+  "Tóth Réka: önéletrajz (CRM kampánymenedzser)" "Tóth Réka" \
+  "Tóth Réka önéletrajza: CRM kampánymenedzser. CRM, e-mail marketing, marketing automation, kampánymenedzsment és analytics." \
   "Tóth Réka, önéletrajz, CV, CRM kampánymenedzser, CRM, e-mail marketing, hírlevél, marketing automation, customer segmentation, A/B testing, customer journey mapping, kampánytervezés, Brevo, MailerLite, ActiveCampaign, analytics, GA4, Search Console, PPC, Meta Ads, Google Ads, landing page, PR & Marketing Manager, projektmenedzsment, Budapest, Székesfehérvár, Dunaújváros" \
   "Elérhetőség|Munkavégzés helye:;;Szakmai profil|SZAKMAI PROFIL;;Kiemelt eredmények|KIEMELT EREDMÉNYEK;;Szakmai tapasztalat|SZAKMAI TAPASZTALAT;;Szakmai tapasztalat (folytatás)|FOLYTATÁS;;Szakmai kompetenciák|SZAKMAI KOMPETENCIÁK;;Saját termékprojektek|SAJÁT TERMÉKPROJEKTEK;;Tanulmányok|TANULMÁNYOK;;Szakmai elismerések és előadások|SZAKMAI ELISMERÉSEK;;Nyelvtudás és eszközismeret|NYELVTUDÁS ÉS"
 python3 meta.py /tmp/pf_hu.pdf $OUT/Toth-Reka-Portfolio-HU.pdf hu-HU \

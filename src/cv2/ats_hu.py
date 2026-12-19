@@ -25,8 +25,8 @@ def li(items): return '<ul>'+''.join(f'<li>{x}</li>' for x in items)+'</ul>'
 def job(t, org, d, bul): return f'<article class="job"><h3>{t}</h3><p class="org">{org} | <span class="d">{d}</span></p>{li(bul)}</article>'
 
 T = dict(
-  title='Tóth Réka: önéletrajz (célpozíció: CRM kampánymenedzser)',
-  subject='Tóth Réka önéletrajza, célpozíció: CRM kampánymenedzser. CRM, e-mail marketing, marketing automation, kampánymenedzsment és analytics.',
+  title='Tóth Réka: önéletrajz (CRM kampánymenedzser)',
+  subject='Tóth Réka önéletrajza: CRM kampánymenedzser. CRM, e-mail marketing, marketing automation, kampánymenedzsment és analytics.',
   keywords='Tóth Réka, önéletrajz, CV, CRM kampánymenedzser, CRM, e-mail marketing, hírlevél, marketing automation, customer segmentation, A/B testing, customer journey mapping, kampánytervezés, Brevo, MailerLite, ActiveCampaign, analytics, GA4, Search Console, PPC, Meta Ads, Google Ads, landing page, konverziós pop-up, PR & Marketing Manager, projektmenedzsment, Budapest, Székesfehérvár, Dunaújváros',
 )
 
@@ -34,7 +34,7 @@ def build():
     o=[f'<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>{T["title"]}</title>',
        f'<meta name="author" content="Tóth Réka"><meta name="description" content="{T["subject"]}"><meta name="keywords" content="{T["keywords"]}">',
        f'<style>{CSS}</style></head><body><main>']
-    o.append('<header><div class="head"><div><h1>Tóth Réka</h1><p class="role">Célpozíció: CRM kampánymenedzser</p></div>'
+    o.append('<header><div class="head"><div><h1>Tóth Réka</h1><p class="role">CRM kampánymenedzser</p></div>'
              '<a class="web" href="https://contentpoet.hu/">contentpoet.hu</a></div>'
              '<p class="focus">CRM | E-mail marketing | Marketing automation | Brevo, MailerLite, ActiveCampaign | Analytics</p>'
              '<p class="contact"><b>Munkavégzés helye:</b> Budapest, Székesfehérvár, Dunaújváros vagy távmunka<br>'
