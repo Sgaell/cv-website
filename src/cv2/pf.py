@@ -363,7 +363,7 @@ def build(T):
 <span class="ch">05 · {T["chapters"][4]}</span>
 <h1>{Q["h1"]}</h1>
 <p class="lede" style="margin-top:3mm;max-width:155mm">{Q["lede"]}</p>
-<div class="tech-top"><div class="h25"><b class="n">25<small> h</small></b><p>{Q["h25"]}</p><span class="k" style="display:block;margin-top:3mm">{Q["auto_k"]}</span><ul>{"".join(f"<li>{x}</li>" for x in Q["auto"])}</ul></div>
+<div class="tech-top"><div class="h25"><b class="n">25<small>{T.get("h25_unit"," h")}</small></b><p>{Q["h25"]}</p><span class="k" style="display:block;margin-top:3mm">{Q["auto_k"]}</span><ul>{"".join(f"<li>{x}</li>" for x in Q["auto"])}</ul></div>
 <div class="flows"><h2>{Q["fl_h"]}</h2>{"".join(f'<div class="flow"><div class="bf" aria-label="{Q["before"]}">{"".join(f"<s>{x}</s>" for x in bf)}</div><span class="ar" aria-hidden="true">→</span><div><h3>{h}</h3><p>{p}</p></div></div>' for bf,h,p in Q["flows"])}</div></div>
 <h2 style="margin-top:8mm">{Q["st_h"]}</h2><div class="steps" style="margin-top:3mm">{"".join(f'<div><b class="n" aria-hidden="true">{i+1:02d}</b><h3>{a}</h3><p>{b}</p></div>' for i,(a,b) in enumerate(Q["steps"]))}</div>
 <div class="ai3">{"".join(f'<div><b class="k">{a}</b><p>{b}</p></div>' for a,b in Q["ai3"])}</div>
@@ -375,8 +375,8 @@ def build(T):
 <span class="ch">06 · {T["chapters"][5]}</span>
 <h1>{F["h1"]}</h1>
 <div class="fd">
-<article class="prod"><div class="pv"><img src="{img("al1.jpg")}" alt="{F["al_alt1"]}"><img src="{img("al2.jpg")}" alt="{F["al_alt2"]}"></div><div class="tx"><span class="k">{F["al_k"]}</span><h2 style="margin-top:.8mm">Along</h2><p>{F["al_p"]}</p><p><a href="https://along.hu/">along.hu</a></p></div></article>
-<article class="prod"><div class="pv m"><b class="lg">M</b><div><span class="k" style="color:#CFCAC2">{F["m_mk"]}</span><div class="mods" style="margin-top:1.4mm">{"".join(f"<span>{x}</span>" for x in F["m_mods"])}</div></div></div><div class="tx"><span class="k">{F["m_k"]}</span><h2 style="margin-top:.8mm">M Event Management</h2><p>{F["m_p"]}</p><p><a href="https://www.meventmanagement.eu/">meventmanagement.eu</a></p></div></article>
+<article class="prod"><div class="pv"><img src="{img("al1.jpg")}" alt="{F["al_alt1"]}"><img src="{img("al2.jpg")}" alt="{F["al_alt2"]}"></div><div class="tx"><span class="k">{F["al_k"]}</span><h2 style="margin-top:.8mm">{F.get("al_h","Along")}</h2><p>{F["al_p"]}</p><p><a href="https://along.hu/">along.hu</a></p></div></article>
+<article class="prod"><div class="pv m"><b class="lg">M</b><div><span class="k" style="color:#CFCAC2">{F["m_mk"]}</span><div class="mods" style="margin-top:1.4mm">{"".join(f"<span>{x}</span>" for x in F["m_mods"])}</div></div></div><div class="tx"><span class="k">{F["m_k"]}</span><h2 style="margin-top:.8mm">{F.get("m_h","M Event Management")}</h2><p>{F["m_p"]}</p><p><a href="https://www.meventmanagement.eu/">meventmanagement.eu</a></p></div></article>
 </div>
 <div class="cp"><div><span class="k">{F["cp_k"]}</span><b class="big" style="display:block;margin-top:1mm">Content<br>Poet</b></div><div><h2>{F["cp_h"]}</h2><p>{F["cp_p"]}</p></div></div>
 <h2 style="margin-top:6mm">{F["cw_h"]}</h2>
@@ -419,6 +419,8 @@ def build(T):
 </div>{foot(T,9)}</section>''')
     o.append('</body></html>')
     h=''.join(o)
+    for x,y in T.get('theme',[]): h=h.replace(x,y)
+    if T.get('css_extra'): h=h.replace('</style>',T['css_extra']+'</style>',1)
     a=h.index('<style>'); b=h.index('</style>')
     css=h[a:b].replace('figcaption','.cap').replace('figure','.fg')
     body=h[b:].replace('<figcaption>','<p class="cap">').replace('</figcaption>','</p>').replace('<figure>','<div class="fg">').replace('</figure>','</div>')

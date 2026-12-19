@@ -131,94 +131,6 @@ EN = dict(
   keywords='Réka Tóth, CV, resume, marketing manager, project manager, marketing strategy, digital marketing, performance marketing, PPC campaign management, Meta Ads, Google Ads, social media management, content strategy, brand management, marketing automation, AI solutions, business process optimization, CRM systems, project management, data analysis, creative direction, business development, event marketing, Budapest, Hungary',
 )
 
-HU = dict(
-  lang='hu', file='Toth-Reka-Oneletrajz-HU.pdf',
-  title='Tóth Réka: szakmai önéletrajz (marketing- és projektmenedzser)',
-  name='Tóth Réka',
-  role='Marketing- és projektmenedzser',
-  focus='Digitális marketing | PR | Performance marketing | Marketingautomatizáció | Rendezvénymarketing',
-  contact=[
-    ('Munkavégzés helye','Magyarország. Távmunka, illetve Budapest, Székesfehérvár, Dunaújváros'),
-    ('E-mail','<a href="mailto:w.tothreka@outlook.hu">w.tothreka@outlook.hu</a>'),
-    ('Telefon','<a href="tel:+36305291443">+36 30 529 1443</a>'),
-    ('LinkedIn','<a href="https://www.linkedin.com/in/rekatoth11/">linkedin.com/in/rekatoth11</a>'),
-    ('Portfólió','<a href="https://contentpoet.hu/">contentpoet.hu</a>'),
-  ],
-  h_sum='Szakmai összefoglaló',
-  summary='Marketing- és projektmenedzser vagyok, hatéves gyakorlati tapasztalattal a digitális marketing, a tartalomstratégia és a rendezvénymarketing területén, több mint 15 márkánál. A marketingstratégiát összekötöm a projektmenedzsmenttel, a marketingautomatizációval és az AI-megoldásokkal. Jelenleg rali- és GPS-kalandmárkák csoportjának marketingjét vezetem, és saját rendezvényszervező platformot építek. Teljes munkaidős vagy szabadúszó lehetőséget keresek marketing, projektmenedzsment, értékesítés, rendezvényszervezés vagy kreatív munka területén.',
-  h_ach='Kiemelt eredmények',
-  ach=[
-    'Négy hónap alatt megháromszoroztam (3×, éves összevetésben) a Dibook weboldalának forgalmát: a nulláról felépítettem a marketingrendszert és egy mikroinfluenszer-közösséget, az eladások is nőttek.',
-    'Akár heti 25 munkaórát takarítottam meg egyetlen projekten a tartalomgyártás, az e-mailek szortírozása, egy értékesítési bot, a CRM-folyamatok és a rendezvényes beléptetés automatizálásával.',
-    'Egy 12 napos offroad rali logisztikáját vezettem 80 résztvevővel, 3 országban és 10 szállodában; 1000+ vendéges céges napokat szerveztem.',
-    'Egy Pinterest-kampány 100 napos, 10&nbsp;000 megjelenéses célját 20 nap alatt teljesítettem, a kampányt 310&nbsp;000 megjelenéssel zártam.',
-  ],
-  h_comp='Kompetenciák',
-  comp=[
-    ('Marketing','marketingstratégia, digitális marketing, PR, tartalomstratégia, közösségimédia-menedzsment, márkaépítés, szövegírás (magyarul és angolul), e-mail-marketing, influenszermarketing, rendezvénymarketing'),
-    ('Performance és adatok','performance marketing, PPC-kampánymenedzsment, Google Ads, Meta Ads, Google Analytics 4, Google Search Console, SEO, adatelemzés, riportdashboardok'),
-    ('Technológia és folyamatok','marketingautomatizáció, AI-megoldások, AI-ügynökök, üzleti folyamatok optimalizálása, CRM-rendszerek, no-code alkalmazásfejlesztés, WordPress'),
-    ('Menedzsment','projektmenedzsment, rendezvényszervezés, kreatív irányítás, üzletfejlesztés, partnerkapcsolatok, kapcsolattartás az érintettekkel és a beszállítókkal'),
-  ],
-  h_exp='Szakmai tapasztalat',
-  jobs=[
-    ('PR- és marketingmenedzser','Legend Rally, Balkan Trophy, Wenna, Routon','2025. július – jelenleg',[
-      'Több rali- és GPS-kalandmárka PR-, közösségimédia- és tartalomstratégiáját vezetem, emellett az ügyvezető asszisztenseként is dolgozom.',
-      'Felépítettem és üzemeltetem a balkantrophy.hu, a grandgt.eu és a wenna.hu márkaoldalt WordPressen.',
-      'Közös analitikai dashboardot készítettem az összes WordPress-oldalhoz (Analytics és Search Console, óránkénti frissítéssel), és egy közös tartalomtervező felületet az összes márkának.',
-      'Legfeljebb 200 fős, kétnapos rendezvényeket szerveztem, és egy 12 napos offroad rali logisztikáját vezettem.']),
-    ('Alapító','M Event Management (meventmanagement.eu)','2026. november – jelenleg',[
-      'All-in-one rendezvényszervező platformot tervezek webre és mobilra (tervezés, regisztráció, csapat, kommunikáció, GPS-es raliesközök). Én vezetem a terméket, a designt és a piacra lépést; az indulás 2027 tavaszán várható.']),
-    ('Alapító','Along (along.hu)','2026. július – jelenleg',[
-      'Kitaláltam és elindítottam a GPS-es páros sétarandevúkat Budapesten, amelyek a Routon alkalmazásban futnak. A nulláról építettem fel a koncepciót, az arculatot, a kétnyelvű szövegeket, az útvonalakat, a weboldalt és a partnerkapcsolatokat, a csomagajánlatokkal, ajándékkódokkal és esküvői csomaggal együtt.']),
-    ('Önálló marketingszakember (egyéni vállalkozó)','Content Poet (saját vállalkozás)','2020 – jelenleg',[
-      'Több mint 15 márkánál viszem a teljes marketingfolyamatot a stratégiától a riportig: tartalom, kampányok, kreatívok, ügyfélkommunikáció és határidők.',
-      'Fizetett közösségi (Meta Ads) és Google Ads-kampányokat, e-mail-marketinget és konverziós pop-upokat tervezek és futtatok.',
-      'Saját vállalkozásirányítási alkalmazást építettem (bevételek, kiadások, számlák, partnerek), valamint AI-ügynököket konkrét üzleti feladatokra.',
-      'Ügyfeleim többek között: Weborigo (2022 januárja óta), Zyntern (2024. augusztus – 2025. május), Improwww Marketing Agency, Mark My Professor, Local Hero Tour (CIB Bank), Telemeteor, Albániamagyarul és MyFashion Debrecen.']),
-    ('Executive Manager (ügynökségvezető)','Beasy Marketing Agency','2024. január – 2025. május',[
-      'Teljes egészében én vittem az ügynökséget: marketing, ügyfélmunka és a napi működés.']),
-    ('Virtuális asszisztens','Távmunka','2022. április – 2023. december',[
-      'Adminisztráció, digitális marketing és ügyféltámogatás távoli ügyfeleknek.']),
-    ('Junior marketingmenedzser','Corvinus Innovációs Kutatóközpont','2021',[
-      'Online és offline marketing, valamint riportok a kutatóközpontnak és egy országos vállalkozói versenynek.']),
-    ('Rendezvényszervező','Székesfehérvár városa, hivatalos rendezvényszervező csapat','2018. július – 2020. január',[
-      'Városi rendezvényeket és a MOL Aréna Sóstó stadion rendezvényeit szerveztem, köztük 1000+ vendéges céges napokat, vezetői találkozókat és workshopokat.',
-      'Megszerveztem az első székesfehérvári Videostreamer Napot.']),
-    ('Marketingvezető, majd HR (hallgatói szervezet)','Corvinus Tourism Club','2018. október – 2022',[
-      'Két évig vezettem a marketinget: egy egyetemi gerillakampánnyal megdupláztuk a taglétszámot. Ezután HR-területre váltottam (onboarding).']),
-  ],
-  h_edu='Tanulmányok',
-  edu=[
-    ('BA, szlavisztika (orosz szak, horvát minor)','Eötvös Loránd Tudományegyetem (ELTE), Budapest','2020 – 2024','Az Eötvös József Collegium, az ELTE elitkollégiumának tagja (30 jelentkezőből egyedül engem vettek fel). CEEPUS+ ösztöndíjas félév a Zágrábi Egyetemen, 2022.'),
-    ('BSc, turizmus-vendéglátás','Budapesti Corvinus Egyetem','2018 – 2023','Szakirány: rendezvényszervezés és turisztikai marketing.'),
-  ],
-  h_aw='Díjak és előadások',
-  aw=[
-    'Legkreatívabb termékfejlesztés díja, Zyntern-verseny: swipe-alapú álláskereső alkalmazás fizikai munkavállalóknak.',
-    '3. hely, Szakmai Diáknap, Utazás+ Kiállítás 2020: közös pavilonkoncepció a MUISZ 52 tagjának.',
-    '1. hely, szállodamenedzsment-szimulációs verseny (3 fős csapat, Hotel Karos Spa), 2019. november.',
-  ],
-  h_sp='Előadások',
-  sp=[
-    'Előadó (employer branding), HVG Állásbörze, 2024. november.',
-    '„Karriertuning profilból”: karrierelőadás az Európai Parlament megbízásából, 2024. december.',
-  ],
-  h_lang='Nyelvtudás',
-  lang_line='magyar (anyanyelv), angol (C1), orosz (B2), horvát (A2)',
-  h_tools='Szoftverismeret',
-  tools=[
-    ('Hirdetés, analitika és e-mail','Google Ads, Meta Business Suite, Google Analytics 4, Google Search Console, Semrush, Windsor.ai, Brevo, MailerLite, ActiveCampaign, OptiMonk'),
-    ('Web, design és produktivitás','WordPress, Elementor, Wix, Canva, Figma, Photoshop, CapCut, Google Workspace, Notion, Trello, Claude, ChatGPT'),
-  ],
-  h_add='Egyéb információk',
-  add=[
-    'Jogosítvány: B kategória.',
-    'Több mint 24 év magyar néptánc; külföldön is képviseltem Magyarországot (Zakopane 2017, 52 ország; Paralia, Görögország 2018).',
-  ],
-  subject='Tóth Réka marketing- és projektmenedzser szakmai önéletrajza: digitális marketing, performance marketing, marketingautomatizáció, AI-megoldások, projekt- és rendezvényszervezés.',
-  keywords='Tóth Réka, önéletrajz, CV, marketingmenedzser, projektmenedzser, marketingstratégia, digitális marketing, performance marketing, PPC, Meta Ads, Google Ads, közösségimédia-menedzsment, tartalomstratégia, márkaépítés, PR, marketingautomatizáció, AI-megoldások, folyamatoptimalizálás, CRM, projektmenedzsment, adatelemzés, kreatív irányítás, üzletfejlesztés, rendezvényszervezés, rendezvénymarketing, Budapest, Székesfehérvár',
-)
 
 def build(L):
     o=[f'<!DOCTYPE html><html lang="{L["lang"]}"><head><meta charset="utf-8"><title>{L["title"]}</title>',
@@ -245,6 +157,6 @@ def build(L):
     return ''.join(o)
 
 if __name__=='__main__':
-    for L in (EN, HU):
+    for L in (EN,):
         open(os.path.join(HERE,f'ats_{L["lang"]}.html'),'w',encoding='utf-8').write(build(L))
     print('ok')
