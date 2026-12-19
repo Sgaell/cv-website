@@ -15,7 +15,7 @@ html{font-size:9.05pt;line-height:1.36}
 .sign b{font-weight:700;font-size:11pt}
 """
 
-BODY = [
+CRM_BODY = [
  'Tisztelt Hölgyem/Uram!',
  'Az elmúlt hat évben 25 különböző márka marketingkommunikációján dolgoztam, és ez idő alatt a kreatív tervezéstől a kampánymenedzsmenten át az üzleti folyamatok automatizálásáig számos területen szereztem tapasztalatot. Szakmai pályám során egyre inkább azok a feladatok kezdtek érdekelni, amelyekben a kreatív gondolkodás, az adatelemzés és a technológiai megoldások egyaránt fontos szerepet kapnak. Éppen ezért keltette fel a figyelmemet a CRM kampánymenedzseri pozíciójuk.',
  'Saját vállalkozásom építése során, valamint az Intercontinental Management Kft.-nél és a MEEX rendezvényeihez kapcsolódó marketingfeladatokban is rendszeresen dolgoztam eltérő igényű és érdeklődésű célcsoportokkal. Az ügyfélszegmentálás, az A/B tesztelés, a customer journey tervezése és az e-mail marketing területén nem csupán meglévő rendszerekkel dolgoztam, hanem számos esetben én kezdeményeztem ezek bevezetését, alakítottam ki a szükséges folyamatokat és építettem be az adatvezérelt, automatizációra épülő gondolkodásmódot a vállalati működésbe.',
@@ -28,22 +28,42 @@ BODY = [
  'Örömmel mutatkoznék be személyesen is, és beszélgetnék arról, hogyan tudnék hozzájárulni a csapat munkájához.',
 ]
 
-def build():
-    o=['<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>Tóth Réka: cover letter (Szerencsejáték Zrt., CRM kampánymenedzser)</title>',
+def build(title, role, subject, body):
+    o=[f'<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>{title}</title>',
        f'<meta name="author" content="Tóth Réka"><style>{CSS}</style></head><body><main>']
-    o.append('<header><div class="head"><div><h1>Tóth Réka</h1><p class="role">CRM kampánymenedzser</p></div>'
+    o.append('<header><div class="head"><div><h1>Tóth Réka</h1><p class="role">'+role+'</p></div>'
              '<a class="web" href="https://contentpoet.hu/">contentpoet.hu</a></div>'
              '<p class="contact"><b>E-mail:</b> <a href="mailto:w.tothreka@outlook.hu">w.tothreka@outlook.hu</a> <span class="s">|</span> '
              '<b>Telefon:</b> <a href="tel:+36305291443">+36 30 529 1443</a><br>'
              '<b>LinkedIn:</b> <a href="https://www.linkedin.com/in/rekatoth11/">linkedin.com/in/rekatoth11</a> <span class="s">|</span> '
              '<b>Portfólió:</b> <a class="w" href="https://contentpoet.hu/">contentpoet.hu</a></p></header>')
     o.append('<div class="meta"><span><b>Szerencsejáték Zrt.</b><br>HR / Toborzás</span><span>Budapest, 2026. december 19.</span></div>')
-    o.append('<p class="subj">Tárgy: Jelentkezés a CRM kampánymenedzser pozícióra</p>')
-    o.append('<section class="body">'+''.join(f'<p>{p}</p>' for p in BODY)+'</section>')
+    o.append('<p class="subj">Tárgy: '+subject+'</p>')
+    o.append('<section class="body">'+''.join(f'<p>{p}</p>' for p in body)+'</section>')
     o.append('<p class="sign">Üdvözlettel,<br><b>Tóth Réka</b></p>')
     o.append('</main></body></html>')
     return ''.join(o)
 
+ASSIST_BODY = [
+ 'Tisztelt Hölgyem/Uram!',
+ 'Szeretném benyújtani jelentkezésemet a Szerencsejáték Zrt. kereskedelmi igazgatóságán meghirdetett asszisztensi pozícióra, amelyben a többéves szervezési, vezetői asszisztensi és projektmenedzsment-tapasztalatomat egy stabil nagyvállalati környezetben kamatoztathatnám.',
+ 'Jelenleg az Intercontinental Management Kft.-nél dolgozom PR &amp; Marketing Managerként, valamint a CEO személyi asszisztenseként. A marketingfeladatok mellett az ügyvezető napi munkáját is támogatom, részt veszek a vállalat operatív működésében, adminisztratív és szervezési feladatokat látok el, koordinálom a folyamatban lévő projekteket, valamint kapcsolatot tartok a hazai és nemzetközi partnerekkel.',
+ 'Korábban több mint két éven keresztül virtuális asszisztensként dolgoztam, emellett egy marketingügynökség napi működésének és ügyfélprojektjeinek koordinálásáért is feleltem. Ezek a munkakörök megtanítottak arra, hogyan kezeljek párhuzamosan több feladatot, hogyan állítsak fel prioritásokat, és miként biztosítsam a különböző munkafolyamatok gördülékeny működését.',
+ 'Szervezőkészségemet a nemzetközi rendezvényszervezés területén is volt alkalmam próbára tenni. Jelenlegi munkám során akár 10–12 napos, több országot érintő rendezvények előkészítésében és lebonyolításában veszek részt, ahol a szállodákkal, helyszínekkel és partnerekkel való egyeztetéstől a logisztikai és adminisztratív feladatokig számos területet kell összehangolnom. Ezekben a helyzetekben különösen fontos a precizitás, a gyors problémamegoldás, a felelősségvállalás és a megfelelő kommunikáció, akár fokozott stresszhelyzetben is.',
+ 'Mindig is olyan ember voltam, aki magas elvárásokat támaszt önmagával szemben, odafigyel a részletekre, és nem elégszik meg azzal, hogy egy feladat egyszerűen elkészüljön. Szeretem átlátni a folyamatok mögötti összefüggéseket, előre gondolkodni, és olyan rendszereket kialakítani, amelyek megkönnyítik a saját és a kollégáim munkáját.',
+ 'A technológia iránti érdeklődésem az asszisztensi feladatok ellátásában is előnyt jelent. Magabiztosan használom a digitális munkaszervezési eszközöket, előszeretettel ismerkedem meg új szoftverekkel, automatizációs lehetőségekkel, és saját használatra is fejlesztek olyan alkalmazásokat, amelyek hatékonyabbá teszik a mindennapi munkafolyamatokat. Egy új rendszer vagy munkamódszer elsajátítását nem akadályként, hanem fejlődési lehetőségként élem meg.',
+ 'Marketinges hátteremnek köszönhetően az adminisztratív feladatok mellett azok üzleti és kommunikációs hátterét is jól értem. Úgy gondolom, hogy ez a szemlélet különösen értékes lehet egy kereskedelmi igazgató mellett, ahol a szervezési készségek mellett az üzleti folyamatok megértése, a diszkréció és az önálló gondolkodás is fontos.',
+ 'Karrierem jelenlegi szakaszában egy kiszámítható, professzionális munkakörnyezetet keresek, ahol egy nagyobb szakmai közösség tagjaként dolgozhatok. Fontos számomra a nyílt kommunikáció, a konstruktív együttműködés és az, hogy a munkámmal valódi támogatást nyújtsak a vezetőmnek és a kollégáimnak.',
+ 'A Szerencsejáték Zrt. stabil nagyvállalati háttere, erős munkáltatói márkája és összetett szervezeti működése egyaránt vonzó számomra. Bízom abban, hogy sokrétű tapasztalatommal, rendszerszemléletemmel, megbízhatóságommal és proaktív hozzáállásommal értékes támogatást nyújthatnék a kereskedelmi igazgatóság munkájához.',
+ 'Örömmel mutatkoznék be személyesen is, és beszélgetnék a közös munka lehetőségeiről.',
+]
+
+LETTERS = {
+ 'letter_hu.html': ('Tóth Réka: cover letter (Szerencsejáték Zrt., CRM kampánymenedzser)', 'CRM kampánymenedzser', 'Jelentkezés a CRM kampánymenedzser pozícióra', CRM_BODY),
+ 'letter_hu_assist.html': ('Tóth Réka: cover letter (Szerencsejáték Zrt., kereskedelmi igazgatósági asszisztens)', 'Vezetői asszisztens', 'Jelentkezés a kereskedelmi igazgatóság asszisztensi pozíciójára', ASSIST_BODY),
+}
+
 if __name__=='__main__':
-    open(os.path.join(HERE,'letter_hu.html'),'w',encoding='utf-8').write(build())
+    for fn,args in LETTERS.items():
+        open(os.path.join(HERE,fn),'w',encoding='utf-8').write(build(*args))
     print('ok')
